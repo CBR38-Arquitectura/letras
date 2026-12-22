@@ -1,0 +1,39 @@
+{
+  "artista": "Black Sabbath",
+  "cancion": "Heaven and Hell",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "heaven and hell",
+      "significado": "cielo e infierno",
+      "nota": "Opuestos."
+    },
+    {
+      "frase": "it's on and on",
+      "significado": "sigue y sigue",
+      "nota": "'on and on' = sin parar."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "fool",
+      "tipo": "sust.",
+      "es": "tonto",
+      "ejemplo": "Don't be a fool."
+    },
+    {
+      "palabra": "rainbow",
+      "tipo": "sust.",
+      "es": "arcoíris",
+      "ejemplo": "A bright rainbow."
+    },
+    {
+      "palabra": "evil",
+      "tipo": "sust.",
+      "es": "el mal",
+      "ejemplo": "Good and evil."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

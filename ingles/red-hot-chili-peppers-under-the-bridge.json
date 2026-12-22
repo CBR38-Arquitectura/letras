@@ -1,0 +1,40 @@
+{
+  "artista": "Red Hot Chili Peppers",
+  "cancion": "Under the Bridge",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "sometimes I feel like I don't have a partner",
+      "significado": "a veces siento que no tengo compañera"
+    },
+    {
+      "frase": "under the bridge downtown",
+      "significado": "bajo el puente del centro"
+    },
+    {
+      "frase": "the city I live in",
+      "significado": "la ciudad en la que vivo"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "partner",
+      "tipo": "sust.",
+      "es": "pareja, compañero",
+      "ejemplo": "my partner"
+    },
+    {
+      "palabra": "lonely",
+      "tipo": "adj.",
+      "es": "solitario",
+      "ejemplo": "lonely as I am"
+    },
+    {
+      "palabra": "downtown",
+      "tipo": "adv.",
+      "es": "en el centro",
+      "ejemplo": "I work downtown."
+    }
+  ],
+  "traducciones": {}
+}

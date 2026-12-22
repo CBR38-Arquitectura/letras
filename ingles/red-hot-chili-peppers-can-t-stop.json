@@ -1,0 +1,39 @@
+{
+  "artista": "Red Hot Chili Peppers",
+  "cancion": "Can't Stop",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "can't stop",
+      "significado": "no puedo parar",
+      "nota": "'can't' + infinitivo sin 'to'."
+    },
+    {
+      "frase": "the world I love",
+      "significado": "el mundo que amo",
+      "nota": "Relativo sin 'that'."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "addicted",
+      "tipo": "adj.",
+      "es": "adicto",
+      "ejemplo": "Addicted to the shine."
+    },
+    {
+      "palabra": "fire",
+      "tipo": "sust.",
+      "es": "fuego",
+      "ejemplo": "Light the fire."
+    },
+    {
+      "palabra": "choose",
+      "tipo": "verbo",
+      "es": "elegir",
+      "ejemplo": "Choose not to fight."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

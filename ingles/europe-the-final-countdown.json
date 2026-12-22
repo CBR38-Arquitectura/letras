@@ -1,0 +1,40 @@
+{
+  "artista": "Europe",
+  "cancion": "The Final Countdown",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "it's the final countdown",
+      "significado": "es la cuenta atrás final"
+    },
+    {
+      "frase": "we're leaving together",
+      "significado": "nos vamos juntos"
+    },
+    {
+      "frase": "will things ever be the same again?",
+      "significado": "¿volverán las cosas a ser como antes?"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "countdown",
+      "tipo": "sust.",
+      "es": "cuenta atrás",
+      "ejemplo": "the countdown to New Year"
+    },
+    {
+      "palabra": "Venus",
+      "tipo": "sust.",
+      "es": "Venus",
+      "ejemplo": "heading for Venus"
+    },
+    {
+      "palabra": "leave",
+      "tipo": "verbo",
+      "es": "irse",
+      "ejemplo": "We're leaving."
+    }
+  ],
+  "traducciones": {}
+}

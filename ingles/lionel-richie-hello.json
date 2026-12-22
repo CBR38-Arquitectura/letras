@@ -1,0 +1,39 @@
+{
+  "artista": "Lionel Richie",
+  "cancion": "Hello",
+  "nivel": "A2",
+  "expresiones": [
+    {
+      "frase": "is it me you're looking for",
+      "significado": "¿es a mí a quien buscas?",
+      "nota": "'look for' = buscar."
+    },
+    {
+      "frase": "I can see it in your eyes",
+      "significado": "lo veo en tus ojos",
+      "nota": "'can see' = ver."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "smile",
+      "tipo": "sust.",
+      "es": "sonrisa",
+      "ejemplo": "A big smile."
+    },
+    {
+      "palabra": "eyes",
+      "tipo": "sust.",
+      "es": "ojos",
+      "ejemplo": "Blue eyes."
+    },
+    {
+      "palabra": "wonder",
+      "tipo": "verbo",
+      "es": "preguntarse",
+      "ejemplo": "I wonder why."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

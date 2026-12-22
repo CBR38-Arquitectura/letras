@@ -1,0 +1,39 @@
+{
+  "artista": "Dolly Parton",
+  "cancion": "Jolene",
+  "nivel": "A2",
+  "expresiones": [
+    {
+      "frase": "please don't take him",
+      "significado": "por favor, no te lo lleves",
+      "nota": "Imperativo negativo."
+    },
+    {
+      "frase": "just because you can",
+      "significado": "solo porque puedes",
+      "nota": "'just because' = solo porque."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "beauty",
+      "tipo": "sust.",
+      "es": "belleza",
+      "ejemplo": "Your beauty."
+    },
+    {
+      "palabra": "flaming",
+      "tipo": "adj.",
+      "es": "ardiente",
+      "ejemplo": "Flaming red."
+    },
+    {
+      "palabra": "cry",
+      "tipo": "verbo",
+      "es": "llorar",
+      "ejemplo": "I cry."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

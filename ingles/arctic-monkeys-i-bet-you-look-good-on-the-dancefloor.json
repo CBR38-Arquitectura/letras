@@ -1,0 +1,37 @@
+{
+  "artista": "Arctic Monkeys",
+  "cancion": "I Bet You Look Good on the Dancefloor",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "I bet you look good on the dancefloor",
+      "significado": "seguro que estás genial en la pista de baile",
+      "nota": "'I bet' = apuesto a que, seguro que."
+    },
+    {
+      "frase": "dancing to electro-pop like a robot from 1984",
+      "significado": "bailando electropop como un robot de 1984"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "bet",
+      "tipo": "verbo",
+      "es": "apostar",
+      "ejemplo": "I bet you're right."
+    },
+    {
+      "palabra": "dancefloor",
+      "tipo": "sust.",
+      "es": "pista de baile",
+      "ejemplo": "on the dancefloor"
+    },
+    {
+      "palabra": "robot",
+      "tipo": "sust.",
+      "es": "robot",
+      "ejemplo": "like a robot"
+    }
+  ],
+  "traducciones": {}
+}

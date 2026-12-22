@@ -1,0 +1,41 @@
+{
+  "artista": "Aerosmith",
+  "cancion": "Dream On",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "dream on",
+      "significado": "sigue soñando"
+    },
+    {
+      "frase": "dream until your dreams come true",
+      "significado": "sueña hasta que tus sueños se cumplan",
+      "nota": "'come true' = hacerse realidad."
+    },
+    {
+      "frase": "sing with me",
+      "significado": "canta conmigo"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "dream",
+      "tipo": "sust./verbo",
+      "es": "sueño; soñar",
+      "ejemplo": "Dream on!"
+    },
+    {
+      "palabra": "tear",
+      "tipo": "sust.",
+      "es": "lágrima",
+      "ejemplo": "Sing for the tears."
+    },
+    {
+      "palabra": "laughter",
+      "tipo": "sust.",
+      "es": "risa",
+      "ejemplo": "Sing for the laughter."
+    }
+  ],
+  "traducciones": {}
+}

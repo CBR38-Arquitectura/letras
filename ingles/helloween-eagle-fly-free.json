@@ -1,0 +1,39 @@
+{
+  "artista": "Helloween",
+  "cancion": "Eagle Fly Free",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "eagle fly free",
+      "significado": "águila, vuela libre",
+      "nota": "Imperativo poético."
+    },
+    {
+      "frase": "see the light",
+      "significado": "ver la luz",
+      "nota": "Comprender algo."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "eagle",
+      "tipo": "sust.",
+      "es": "águila",
+      "ejemplo": "A golden eagle."
+    },
+    {
+      "palabra": "free",
+      "tipo": "adj.",
+      "es": "libre",
+      "ejemplo": "Set it free."
+    },
+    {
+      "palabra": "wings",
+      "tipo": "sust.",
+      "es": "alas",
+      "ejemplo": "Spread your wings."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

@@ -1,0 +1,41 @@
+{
+  "artista": "U2",
+  "cancion": "I Still Haven't Found What I'm Looking For",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "I still haven't found what I'm looking for",
+      "significado": "aún no he encontrado lo que busco",
+      "nota": "'still' + negativa = todavía no."
+    },
+    {
+      "frase": "I have climbed highest mountains",
+      "significado": "he escalado las montañas más altas"
+    },
+    {
+      "frase": "I have run",
+      "significado": "he corrido"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "climb",
+      "tipo": "verbo",
+      "es": "escalar",
+      "ejemplo": "Climb the mountain."
+    },
+    {
+      "palabra": "kingdom",
+      "tipo": "sust.",
+      "es": "reino",
+      "ejemplo": "the kingdom come"
+    },
+    {
+      "palabra": "chains",
+      "tipo": "sust.",
+      "es": "cadenas",
+      "ejemplo": "You broke the chains."
+    }
+  ],
+  "traducciones": {}
+}

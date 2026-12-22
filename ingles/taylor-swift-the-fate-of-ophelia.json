@@ -1,0 +1,34 @@
+{
+  "artista": "Taylor Swift",
+  "cancion": "The Fate of Ophelia",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "the fate of Ophelia",
+      "significado": "el destino de Ofelia",
+      "nota": "Ofelia, personaje de Hamlet que se ahoga."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "fate",
+      "tipo": "sust.",
+      "es": "destino",
+      "ejemplo": "It was fate."
+    },
+    {
+      "palabra": "drown",
+      "tipo": "verbo",
+      "es": "ahogarse",
+      "ejemplo": "He nearly drowned."
+    },
+    {
+      "palabra": "save",
+      "tipo": "verbo",
+      "es": "salvar",
+      "ejemplo": "You saved me."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

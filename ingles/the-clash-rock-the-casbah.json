@@ -1,0 +1,36 @@
+{
+  "artista": "The Clash",
+  "cancion": "Rock the Casbah",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "rock the Casbah",
+      "significado": "rockea la casba"
+    },
+    {
+      "frase": "Sharif don't like it",
+      "significado": "al jerife no le gusta"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "casbah",
+      "tipo": "sust.",
+      "es": "ciudadela, barrio antiguo árabe",
+      "ejemplo": "the old casbah"
+    },
+    {
+      "palabra": "ban",
+      "tipo": "verbo",
+      "es": "prohibir",
+      "ejemplo": "They banned the music."
+    },
+    {
+      "palabra": "boogie",
+      "tipo": "verbo",
+      "es": "bailar",
+      "ejemplo": "Let's boogie."
+    }
+  ],
+  "traducciones": {}
+}

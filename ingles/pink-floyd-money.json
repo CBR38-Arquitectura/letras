@@ -1,0 +1,39 @@
+{
+  "artista": "Pink Floyd",
+  "cancion": "Money",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "get a good job",
+      "significado": "consigue un buen trabajo",
+      "nota": "'get' = conseguir."
+    },
+    {
+      "frase": "it's a crime",
+      "significado": "es un crimen",
+      "nota": "Expresión de queja."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "money",
+      "tipo": "sust.",
+      "es": "dinero",
+      "ejemplo": "Make money."
+    },
+    {
+      "palabra": "share",
+      "tipo": "sust.",
+      "es": "parte",
+      "ejemplo": "Your fair share."
+    },
+    {
+      "palabra": "grab",
+      "tipo": "verbo",
+      "es": "agarrar",
+      "ejemplo": "Grab the cash."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

@@ -1,0 +1,39 @@
+{
+  "artista": "Guns N' Roses",
+  "cancion": "Civil War",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "civil war",
+      "significado": "guerra civil",
+      "nota": "Sustantivo compuesto."
+    },
+    {
+      "frase": "what we've got here",
+      "significado": "lo que tenemos aquí",
+      "nota": "'have got' = tener."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "war",
+      "tipo": "sust.",
+      "es": "guerra",
+      "ejemplo": "A long war."
+    },
+    {
+      "palabra": "hunger",
+      "tipo": "sust.",
+      "es": "hambre",
+      "ejemplo": "World hunger."
+    },
+    {
+      "palabra": "feed",
+      "tipo": "verbo",
+      "es": "alimentar",
+      "ejemplo": "Feed the rich."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

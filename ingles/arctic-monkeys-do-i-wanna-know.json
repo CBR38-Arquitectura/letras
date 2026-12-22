@@ -1,0 +1,41 @@
+{
+  "artista": "Arctic Monkeys",
+  "cancion": "Do I Wanna Know?",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "do I wanna know?",
+      "significado": "¿quiero saberlo?"
+    },
+    {
+      "frase": "crawling back to you",
+      "significado": "volviendo a ti arrastrándome",
+      "nota": "'crawl back' = volver humillado."
+    },
+    {
+      "frase": "been wondering if your heart's still open",
+      "significado": "me pregunto si tu corazón sigue abierto"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "crawl",
+      "tipo": "verbo",
+      "es": "arrastrarse",
+      "ejemplo": "crawling back"
+    },
+    {
+      "palabra": "wonder",
+      "tipo": "verbo",
+      "es": "preguntarse",
+      "ejemplo": "I wonder why."
+    },
+    {
+      "palabra": "three-quarters",
+      "tipo": "sust.",
+      "es": "tres cuartos",
+      "ejemplo": "three-quarters full"
+    }
+  ],
+  "traducciones": {}
+}

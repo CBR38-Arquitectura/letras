@@ -1,0 +1,40 @@
+{
+  "artista": "The Beatles",
+  "cancion": "Let It Be",
+  "nivel": "A2",
+  "expresiones": [
+    {
+      "frase": "let it be",
+      "significado": "déjalo estar, déjalo ser"
+    },
+    {
+      "frase": "speaking words of wisdom",
+      "significado": "diciendo palabras sabias"
+    },
+    {
+      "frase": "times of trouble",
+      "significado": "tiempos difíciles"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "wisdom",
+      "tipo": "sust.",
+      "es": "sabiduría",
+      "ejemplo": "words of wisdom"
+    },
+    {
+      "palabra": "brokenhearted",
+      "tipo": "adj.",
+      "es": "con el corazón roto",
+      "ejemplo": "the brokenhearted people"
+    },
+    {
+      "palabra": "cloudy",
+      "tipo": "adj.",
+      "es": "nublado",
+      "ejemplo": "a cloudy night"
+    }
+  ],
+  "traducciones": {}
+}

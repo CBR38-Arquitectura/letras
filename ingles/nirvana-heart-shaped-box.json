@@ -1,0 +1,39 @@
+{
+  "artista": "Nirvana",
+  "cancion": "Heart-Shaped Box",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "heart-shaped box",
+      "significado": "caja con forma de corazón",
+      "nota": "Adjetivo compuesto: '-shaped' = con forma de."
+    },
+    {
+      "frase": "I've been locked inside",
+      "significado": "he estado encerrado dentro",
+      "nota": "Presente perfecto pasivo."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "box",
+      "tipo": "sust.",
+      "es": "caja",
+      "ejemplo": "A small box."
+    },
+    {
+      "palabra": "locked",
+      "tipo": "adj.",
+      "es": "cerrado con llave",
+      "ejemplo": "The door was locked."
+    },
+    {
+      "palabra": "advice",
+      "tipo": "sust.",
+      "es": "consejo",
+      "ejemplo": "Good advice."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

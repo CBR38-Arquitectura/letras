@@ -1,0 +1,44 @@
+{
+  "artista": "The Animals",
+  "cancion": "House of the Rising Sun",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "there is a house in New Orleans",
+      "significado": "hay una casa en Nueva Orleans",
+      "nota": "'there is' = hay (singular)."
+    },
+    {
+      "frase": "it's been the ruin",
+      "significado": "ha sido la ruina",
+      "nota": "'the ruin of' = la perdición de."
+    },
+    {
+      "frase": "one foot on the platform",
+      "significado": "un pie en el andén",
+      "nota": "'platform' = andén de estación."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "ruin",
+      "tipo": "sust.",
+      "es": "ruina, perdición",
+      "ejemplo": "Gambling was his ruin."
+    },
+    {
+      "palabra": "tailor",
+      "tipo": "sust.",
+      "es": "sastre",
+      "ejemplo": "My father was a tailor."
+    },
+    {
+      "palabra": "gambler",
+      "tipo": "sust.",
+      "es": "jugador (de apuestas)",
+      "ejemplo": "He was a gambler."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

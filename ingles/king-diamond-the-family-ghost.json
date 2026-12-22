@@ -1,0 +1,39 @@
+{
+  "artista": "King Diamond",
+  "cancion": "The Family Ghost",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "the family ghost",
+      "significado": "el fantasma de la familia",
+      "nota": "Sustantivo como adjetivo."
+    },
+    {
+      "frase": "on the stairs",
+      "significado": "en las escaleras",
+      "nota": "'stairs' en plural."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "ghost",
+      "tipo": "sust.",
+      "es": "fantasma",
+      "ejemplo": "A friendly ghost."
+    },
+    {
+      "palabra": "stairs",
+      "tipo": "sust.",
+      "es": "escaleras",
+      "ejemplo": "Climb the stairs."
+    },
+    {
+      "palabra": "haunt",
+      "tipo": "verbo",
+      "es": "rondar (un fantasma)",
+      "ejemplo": "A haunted house."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

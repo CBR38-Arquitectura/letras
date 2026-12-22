@@ -1,0 +1,41 @@
+{
+  "artista": "Toto",
+  "cancion": "Africa",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "bless the rains down in Africa",
+      "significado": "bendigo las lluvias de África"
+    },
+    {
+      "frase": "it's gonna take a lot",
+      "significado": "va a hacer falta mucho",
+      "nota": "'take' = requerir."
+    },
+    {
+      "frase": "hurry, boy",
+      "significado": "date prisa, chico"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "rains",
+      "tipo": "sust.",
+      "es": "lluvias (la estación de lluvias)",
+      "ejemplo": "The rains come in April."
+    },
+    {
+      "palabra": "wild dog",
+      "tipo": "sust.",
+      "es": "perro salvaje",
+      "ejemplo": "wild dogs cry out in the night"
+    },
+    {
+      "palabra": "solitary",
+      "tipo": "adj.",
+      "es": "solitario",
+      "ejemplo": "a solitary company"
+    }
+  ],
+  "traducciones": {}
+}

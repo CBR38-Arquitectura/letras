@@ -1,0 +1,36 @@
+{
+  "artista": "Kings of Leon",
+  "cancion": "Sex on Fire",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "you, your sex is on fire",
+      "significado": "tú, tu sexo está en llamas"
+    },
+    {
+      "frase": "hot as a fever",
+      "significado": "caliente como la fiebre"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "fever",
+      "tipo": "sust.",
+      "es": "fiebre",
+      "ejemplo": "I have a fever."
+    },
+    {
+      "palabra": "fire",
+      "tipo": "sust.",
+      "es": "fuego",
+      "ejemplo": "on fire"
+    },
+    {
+      "palabra": "shiver",
+      "tipo": "sust.",
+      "es": "escalofrío",
+      "ejemplo": "shivers"
+    }
+  ],
+  "traducciones": {}
+}

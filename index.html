@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#111111">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Karaoke">
+<link rel="preconnect" href="https://www.youtube.com"><link rel="preconnect" href="https://www.google.com"><link rel="preconnect" href="https://i.ytimg.com"><link rel="preconnect" href="https://lrclib.net" crossorigin><link rel="preconnect" href="https://translate.googleapis.com" crossorigin><link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icono-192.png"><link rel="apple-touch-icon" href="icono-192.png">
+<title>Karaoke</title>
+<style>
+:root{--acc:#ffd84d;--bg:#111;--card:#1c1c22;--btn:#2c2c35;--barh:76px}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:#eee;font:17px/1.35 system-ui,Segoe UI,Roboto,Arial,sans-serif;-webkit-tap-highlight-color:transparent;overscroll-behavior:none}
+button{border:0;border-radius:14px;background:var(--btn);color:#eee;font:inherit;font-weight:700;cursor:pointer;touch-action:manipulation;padding:14px 8px}
+button:active{filter:brightness(1.4)}
+button.on{background:var(--acc);color:#111}button.on::after{content:' ✓'}
+.hit{outline:3px solid var(--acc);outline-offset:-3px}
+#app{height:100dvh;display:grid;grid-template-rows:minmax(0,1fr) auto}
+#stage{display:flex;flex-direction:column;min-height:0;padding:max(8px,env(safe-area-inset-top)) 8px 0}
+#pw{position:relative;aspect-ratio:16/9;width:100%;background:#000;border-radius:12px;overflow:hidden;flex:none}
+#pw iframe,#player{position:absolute;inset:0;width:100%;height:100%;border:0}
+#tapa{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-align:center;padding:16px;background:#000;font-size:16px;opacity:.9}
+#tapa b{font-size:20px;color:var(--acc)}
+#info{padding:8px 4px 4px;flex:none}
+#nt{display:block;font-size:18px;color:var(--acc);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#ns{font-size:14px;opacity:.7}
+#prog{height:6px;background:#333;border-radius:3px;margin-top:-2px;cursor:pointer;background-clip:content-box;padding:8px 0;margin-bottom:-8px}#prog i{border-radius:3px}#prog i{display:block;height:100%;width:0;background:var(--acc)}
+#sync{display:grid;grid-template-columns:1fr 1.25fr 1fr .9fr;gap:6px;margin-top:8px}#sync button{font-size:14px;padding:9px 4px;font-weight:600}#sync #mal.on{background:#e8644a;color:#fff}#sync #mal.on::after{content:""}
+#prac{display:none;grid-template-columns:1fr 1fr 1fr;gap:6px;margin-top:6px}body.prac #prac{display:grid}#prac button{font-size:14px;padding:9px 4px;font-weight:600;background:#23364a}#prac button.on{background:var(--acc);color:#111}#prac button.on::after{content:""}
+#lyr .h{border-bottom:.08em solid var(--acc);cursor:pointer}#lyr .h.v{border-bottom-style:dashed}
+#nota{display:none;margin:6px 0 0;padding:8px 12px;border-left:4px solid var(--acc);background:#1f1f27;border-radius:6px;font-size:15px;flex:none}
+#nota b{color:var(--acc)}
+#lyr{position:relative;flex:1;min-height:0;overflow-y:auto;overflow-x:hidden;margin-top:8px;padding:14px;background:#1a1a20;border-radius:12px;scroll-behavior:smooth;
+ font-size:calc(var(--fsb,26px) * var(--fsk,1));line-height:1.3;font-weight:700}
+#lyr::after{content:"";display:block;height:35vh}
+#lyr.plain{white-space:pre-wrap;font-size:18px;font-weight:400}
+#lyr .ln{opacity:.35;padding:.22em 0;cursor:pointer;transition:opacity .3s,transform .3s;transform-origin:left}
+#lyr .ln.past{color:#7fd0ff;opacity:.55}
+#lyr .ln.on{opacity:1;transform:scale(1.08);width:calc(100% / 1.08)}
+#lyr .ln.on>span{background:linear-gradient(90deg,var(--acc) var(--p,0%),#fff var(--p,0%));-webkit-background-clip:text;background-clip:text;color:transparent}
+#lyr mark{background:none;color:inherit;border-bottom:.08em dashed var(--acc)}
+#lyr small.es{display:none;font-size:.55em;font-weight:400;font-style:italic;color:#9fb3c8;margin-top:.1em}
+body.es #lyr small.es{display:block}
+@media (max-width:899px){#lyr small.es{font-size:.8em;line-height:1.2;color:#b9c9da;margin-top:.15em}}#lyr .ln.on small.es{color:#ffe9a3}
+#lyr .vacio{font-size:17px;font-weight:400;opacity:.7}
+#bar{display:grid;grid-template-columns:1fr 1fr 1.3fr 1fr 1fr;gap:6px;padding:8px 8px max(8px,env(safe-area-inset-bottom));background:var(--bg)}
+#bar button{font-size:24px;padding:8px 0;line-height:1.1}#bar button small{display:block;font-size:11px;font-weight:600;opacity:.8}
+#bar #pp{background:var(--acc);color:#111}
+#bar button.on::after{content:''}
+/* Lista de canciones: hoja a pantalla completa en el móvil, columna a la derecha en pantallas anchas */
+#lista{position:fixed;inset:0 0 var(--barh) 0;z-index:10;background:var(--bg);display:none;flex-direction:column;padding:max(10px,env(safe-area-inset-top)) 10px 0}
+body.verlista #lista{display:flex}
+#lista .top{display:flex;gap:8px}
+#q{flex:1;min-width:0;padding:14px 16px;border:0;border-radius:14px;background:#2a2a33;color:#fff;font-size:17px}
+#q::placeholder{color:#999}
+#cerrar{padding:0 16px}
+#yt{display:none;margin-top:8px;background:var(--acc);color:#111}
+#chips{display:flex;gap:8px;overflow-x:auto;padding:10px 0 4px;scrollbar-width:none;flex:none}#chips::-webkit-scrollbar{display:none}
+.chip{flex:none;padding:9px 14px;border-radius:999px;background:var(--btn);font-size:14px;font-weight:600;cursor:pointer;white-space:nowrap}
+.chip.on{background:var(--acc);color:#111}
+#cnt{font-size:13px;opacity:.6;margin:6px 4px}
+#li{flex:1;min-height:0;overflow-y:auto;display:grid;gap:6px;align-content:start;padding-bottom:12px}
+.it{display:flex;align-items:center;gap:12px;background:var(--card);border-radius:12px;padding:12px 14px;cursor:pointer}
+.it i{font-style:normal;opacity:.35;font-size:18px;width:22px;text-align:center}
+.it span{flex:1;min-width:0}.it small{display:block;opacity:.55;font-size:13px}
+.it.cur{background:#3a3320;color:var(--acc);font-weight:700}.it.cur i,.it.pend i{opacity:1}
+.it.pend{background:#2f2a1a;color:var(--acc)}
+/* Hojas inferiores: ajustes y vocabulario */
+.sheet{position:fixed;inset:0;z-index:20;background:#000a;display:none;align-items:flex-end;justify-content:center}
+.sheet.on{display:flex}
+.sheet .in{background:var(--card);width:100%;max-width:560px;max-height:85dvh;overflow-y:auto;border-radius:20px 20px 0 0;padding:16px 14px max(20px,env(safe-area-inset-bottom))}
+.sheet h3{margin:0 0 10px;font-size:18px;display:flex;justify-content:space-between;align-items:center}
+.sheet h3 button{padding:6px 14px;font-size:15px}
+.grp{margin-top:12px}.grp h4{margin:0 0 6px;font-size:13px;font-weight:600;opacity:.6}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.grp button{font-size:15px;width:100%}
+.fila{display:flex;gap:8px}.fila input{flex:1;min-width:0;padding:12px;border:0;border-radius:12px;background:#2a2a33;color:#fff;font-size:16px}
+.help{font-size:13px;opacity:.65;line-height:1.45;margin:8px 2px 0}
+#voc dt{font-weight:700;margin-top:8px}#voc dd{margin:0;opacity:.85}#voc h4{color:var(--acc);margin:14px 0 4px}
+#msg{position:fixed;left:50%;bottom:calc(var(--barh) + 14px);transform:translateX(-50%);background:#000e;color:#fff;padding:10px 18px;border-radius:999px;font-size:15px;opacity:0;transition:opacity .3s;pointer-events:none;max-width:90vw;text-align:center;z-index:30}
+/* Móvil en horizontal: vídeo a la izquierda, letra a la derecha */
+@media (orientation:landscape) and (max-height:560px){
+ #stage{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto auto minmax(0,1fr);gap:0 10px;padding-left:max(8px,env(safe-area-inset-left));padding-right:max(8px,env(safe-area-inset-right))}
+ #pw{grid-row:1/3;align-self:start}#info{grid-column:1;grid-row:3}#nota{grid-column:1}
+ #lyr{grid-column:2;grid-row:1/4;margin-top:0;--fsb:22px}
+ :root{--barh:58px}#bar button small{display:none}#bar button{font-size:20px;padding:6px 0}
+}
+/* Ordenador (ratón): lista fija a la derecha */
+@media (min-width:900px) and (pointer:fine){
+ #app{grid-template-columns:minmax(0,1fr) 400px;grid-template-rows:minmax(0,1fr) auto}
+ #stage{grid-column:1;grid-row:1;padding:12px}
+ #pw{max-height:48vh;width:auto}
+ #lyr{--fsb:34px}
+ #lista{position:static;display:flex;grid-column:2;grid-row:1/3;padding:12px 12px 0 0}
+ #cerrar,#bar #bl{display:none}
+ #bar{grid-column:1;grid-template-columns:1fr 1.3fr 1fr 1fr;padding:0 12px 12px}
+ #msg{bottom:90px}
+}
+/* Tablet vertical: vídeo más bajo, la letra ocupa casi toda la pantalla */
+@media (min-width:600px) and (orientation:portrait){
+ #pw{height:26vh;width:auto;max-width:100%;align-self:center}
+ #lyr{--fsb:30px}
+}
+/* Tablet horizontal (táctil): vídeo y botones a la izquierda, letra a la derecha; la lista se abre con «Canciones» */
+@media (min-width:900px) and (pointer:coarse) and (orientation:landscape){
+ #stage{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);grid-template-rows:auto auto minmax(0,1fr);gap:0 12px;padding:12px max(12px,env(safe-area-inset-right)) 0 max(12px,env(safe-area-inset-left))}
+ #pw{grid-column:1;grid-row:1}#info{grid-column:1;grid-row:2}#nota{grid-column:1;grid-row:3;align-self:start}
+ #lyr{grid-column:2;grid-row:1/4;margin-top:0;--fsb:32px}
+}
+#gate{position:fixed;inset:0;z-index:50;background:var(--bg);display:none;align-items:center;justify-content:center;padding:20px}#gate form{width:min(340px,100%);text-align:center;display:flex;flex-direction:column;gap:12px}#gate b{font-size:30px;color:var(--acc)}#gate input{font:inherit;font-size:20px;padding:12px;border-radius:10px;border:1px solid #444;background:#1a1a20;color:#eee;text-align:center}#gate button{font:inherit;font-size:18px;padding:12px;border:0;border-radius:10px;background:var(--acc);color:#111;font-weight:700}#gm{min-height:1.4em;color:#ff8a80;margin:0}
+</style></head><body class="verlista">
+<div id="gate"><form id="gf" autocomplete="on"><b>🎤 Karaoke</b><label for="gk">Escriba la clave de acceso</label><input id="gk" type="password" autocomplete="current-password" enterkeyhint="go"><button>Entrar</button><p id="gm"></p></form></div>
+<div id="app">
+ <section id="stage">
+  <div id="pw"><div id="player"></div><div id="tapa"><b>🎤 Karaoke</b><span id="tapat">Elija una canción de la lista.</span></div></div>
+  <div id="info"><b id="nt">Nada sonando</b><span id="ns"></span><div id="prog"><i id="pi"></i></div>
+  <div id="sync"><button data-off="-0.5">⏪ −0,5 s</button><button id="mk2">🎯 Ya canta</button><button data-off="0.5">+0,5 s ⏩</button><button id="mal" title="Marcar que la letra va desfasada">⚠ Va mal</button></div>
+  <div id="prac"><button id="ploop">🔁 Repetir línea</button><button id="prate">🐢 Velocidad 1×</button><button id="phue">✏️ Huecos</button></div></div>
+  <div id="nota"></div>
+  <div id="lyr"><p class="vacio">Aquí aparecerá la letra, sincronizada con la canción.</p></div>
+ </section>
+ <aside id="lista">
+  <div class="top"><input id="q" type="search" placeholder="🔍 Buscar canción o pegar enlace de YouTube" autocomplete="off"><button id="cerrar" aria-label="Cerrar lista">✕</button></div>
+  <button id="yt">▶ Poner este vídeo</button>
+  <div id="chips"></div>
+  <div id="cnt"></div>
+  <div id="li"></div>
+ </aside>
+ <nav id="bar">
+  <button id="bl">☰<small>Canciones</small></button>
+  <button id="prev">⏮<small>Anterior</small></button>
+  <button id="pp">▶<small>Pausa / seguir</small></button>
+  <button id="next">⏭<small>Siguiente</small></button>
+  <button id="ba">⚙<small>Ajustes</small></button>
+ </nav>
+</div>
+
+<div class="sheet" id="ajustes"><div class="in">
+ <h3>Ajustes <button data-cierra>Cerrar</button></h3>
+ <div class="grp"><h4>La letra va… <span id="offv"></span></h4><div class="g2"><button data-off="-0.5">⏪ Retrasarla</button><button data-off="0.5">Adelantarla ⏩</button></div>
+  <button id="mk" style="margin-top:8px">🎯 Marcar 1ª línea <small style="font-weight:400;opacity:.7">(púlselo cuando empiece a cantar)</small></button></div>
+ <div class="grp"><h4>Tamaño de la letra</h4><div class="g2"><button data-fs="-1">A− Más pequeña</button><button data-fs="1">A+ Más grande</button></div></div>
+ <div class="grp"><h4>Mover la canción</h4><div class="g2"><button data-seek="-10">−10 s</button><button data-seek="10">+10 s</button></div></div>
+ <div class="grp"><h4>Inglés</h4><div class="g2"><button id="bes">🇪🇸 Traducción</button><button id="bvoc">📖 Vocabulario</button></div>
+  <button id="bprac" style="margin-top:8px">🎓 Modo práctica <small style="font-weight:400;opacity:.7">(repetir línea, más despacio, huecos)</small></button></div>
+ <div class="grp"><h4>¿La letra no es la correcta?</h4><div class="fila"><input id="lq" placeholder="Artista y canción"><button id="lb" style="width:auto;padding:0 16px">Buscar</button></div></div>
+ <div class="grp"><h4>Mi lista (se guarda en este móvil)</h4><div class="g2"><button id="sv">★ Guardar lo que suena</button><button id="rm">✕ Quitar lo que suena</button></div>
+  <button id="rest" style="margin-top:8px">↺ Recuperar las canciones quitadas</button></div>
+ <div class="grp"><h4>Letras desfasadas <span id="nmal"></span></h4><div class="g2"><button id="envmal">📤 Enviar la lista</button><button id="borrmal">✕ Borrar marcas</button></div>
+  <p class="help">Pulse «⚠ Va mal» mientras suena una canción cuya letra no va a tiempo. Luego envíe la lista (por WhatsApp, correo o copiándola) para corregirlas. También se envían los ajustes que haya hecho con −0,5 / +0,5 / Ya canta.</p></div>
+ <div class="grp" id="ginst"><h4>Instalar</h4><button id="inst">📲 Instalar como app</button>
+  <p class="help" id="insth">En iPhone: botón Compartir de Safari → «Añadir a pantalla de inicio». En Android: menú ⋮ de Chrome → «Instalar app».</p></div>
+ <p class="help">Los ajustes de cada canción (desfase de la letra, canciones añadidas o quitadas) se guardan en este dispositivo.</p>
+</div></div>
+
+<div class="sheet" id="vocab"><div class="in"><h3><span id="vt">Vocabulario</span> <button data-cierra>Cerrar</button></h3><div id="voc"></div></div></div>
+<div id="msg"></div>
+<script src="app.js"></script>
+</body></html>

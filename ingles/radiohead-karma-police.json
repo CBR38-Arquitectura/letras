@@ -1,0 +1,40 @@
+{
+  "artista": "Radiohead",
+  "cancion": "Karma Police",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "arrest this man",
+      "significado": "arresten a este hombre"
+    },
+    {
+      "frase": "this is what you get",
+      "significado": "esto es lo que te ganas"
+    },
+    {
+      "frase": "for a minute there, I lost myself",
+      "significado": "por un momento, me perdí"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "arrest",
+      "tipo": "verbo",
+      "es": "arrestar",
+      "ejemplo": "The police arrested him."
+    },
+    {
+      "palabra": "buzz",
+      "tipo": "verbo",
+      "es": "zumbar",
+      "ejemplo": "He buzzes like a fridge."
+    },
+    {
+      "palabra": "fridge",
+      "tipo": "sust.",
+      "es": "nevera",
+      "ejemplo": "Put it in the fridge."
+    }
+  ],
+  "traducciones": {}
+}

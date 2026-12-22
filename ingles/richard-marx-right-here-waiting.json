@@ -1,0 +1,39 @@
+{
+  "artista": "Richard Marx",
+  "cancion": "Right Here Waiting",
+  "nivel": "A2",
+  "expresiones": [
+    {
+      "frase": "I will be right here waiting",
+      "significado": "estaré aquí esperando",
+      "nota": "'right here' = justo aquí."
+    },
+    {
+      "frase": "wherever you go",
+      "significado": "vayas donde vayas",
+      "nota": "'wherever' = dondequiera."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "ocean",
+      "tipo": "sust.",
+      "es": "océano",
+      "ejemplo": "Across the ocean."
+    },
+    {
+      "palabra": "wait",
+      "tipo": "verbo",
+      "es": "esperar",
+      "ejemplo": "Wait for me."
+    },
+    {
+      "palabra": "whatever",
+      "tipo": "pron.",
+      "es": "lo que sea",
+      "ejemplo": "Whatever it takes."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

@@ -1,0 +1,41 @@
+{
+  "artista": "Lynyrd Skynyrd",
+  "cancion": "Sweet Home Alabama",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "sweet home Alabama",
+      "significado": "dulce hogar, Alabama"
+    },
+    {
+      "frase": "where the skies are so blue",
+      "significado": "donde el cielo es tan azul"
+    },
+    {
+      "frase": "turn it up",
+      "significado": "súbelo (el volumen)",
+      "nota": "'turn up' = subir; 'turn down' = bajar."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "wheels",
+      "tipo": "sust.",
+      "es": "ruedas",
+      "ejemplo": "Big wheels keep on turning."
+    },
+    {
+      "palabra": "kin",
+      "tipo": "sust.",
+      "es": "familia, parientes",
+      "ejemplo": "to see my kin"
+    },
+    {
+      "palabra": "governor",
+      "tipo": "sust.",
+      "es": "gobernador",
+      "ejemplo": "the governor of Alabama"
+    }
+  ],
+  "traducciones": {}
+}

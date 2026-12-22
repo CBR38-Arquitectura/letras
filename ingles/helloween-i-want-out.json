@@ -1,0 +1,39 @@
+{
+  "artista": "Helloween",
+  "cancion": "I Want Out",
+  "nivel": "A2",
+  "expresiones": [
+    {
+      "frase": "I want out",
+      "significado": "quiero salir",
+      "nota": "Informal: 'want out' = querer salirse."
+    },
+    {
+      "frase": "leave me alone",
+      "significado": "déjame en paz",
+      "nota": "Imperativo."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "alone",
+      "tipo": "adj.",
+      "es": "solo",
+      "ejemplo": "Leave me alone."
+    },
+    {
+      "palabra": "live",
+      "tipo": "verbo",
+      "es": "vivir",
+      "ejemplo": "Live my life."
+    },
+    {
+      "palabra": "tell",
+      "tipo": "verbo",
+      "es": "decir",
+      "ejemplo": "Don't tell me."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

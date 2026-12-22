@@ -1,0 +1,40 @@
+{
+  "artista": "Coldplay",
+  "cancion": "Fix You",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "I will try to fix you",
+      "significado": "intentaré arreglarte (curarte)"
+    },
+    {
+      "frase": "when you try your best but you don't succeed",
+      "significado": "cuando lo intentas al máximo y no lo consigues"
+    },
+    {
+      "frase": "lights will guide you home",
+      "significado": "las luces te guiarán a casa"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "fix",
+      "tipo": "verbo",
+      "es": "arreglar",
+      "ejemplo": "Fix the car."
+    },
+    {
+      "palabra": "succeed",
+      "tipo": "verbo",
+      "es": "tener éxito, conseguir",
+      "ejemplo": "You will succeed."
+    },
+    {
+      "palabra": "ignite",
+      "tipo": "verbo",
+      "es": "encender",
+      "ejemplo": "ignite your bones"
+    }
+  ],
+  "traducciones": {}
+}

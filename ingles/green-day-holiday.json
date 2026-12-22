@@ -1,0 +1,39 @@
+{
+  "artista": "Green Day",
+  "cancion": "Holiday",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "hear the sound",
+      "significado": "oye el sonido",
+      "nota": "Imperativo."
+    },
+    {
+      "frase": "on holiday",
+      "significado": "de vacaciones",
+      "nota": "'holiday' = vacaciones (GB) o festivo."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "drum",
+      "tipo": "sust.",
+      "es": "tambor",
+      "ejemplo": "Beat the drum."
+    },
+    {
+      "palabra": "flag",
+      "tipo": "sust.",
+      "es": "bandera",
+      "ejemplo": "Wave the flag."
+    },
+    {
+      "palabra": "lie",
+      "tipo": "sust.",
+      "es": "mentira",
+      "ejemplo": "Tell no lies."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

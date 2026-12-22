@@ -1,0 +1,44 @@
+{
+  "artista": "U2",
+  "cancion": "Sunday Bloody Sunday",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "I can't believe the news today",
+      "significado": "no me puedo creer las noticias de hoy",
+      "nota": "'news' es incontable en inglés."
+    },
+    {
+      "frase": "how long must we sing this song?",
+      "significado": "¿cuánto tiempo tendremos que cantar esta canción?",
+      "nota": "'must' = obligación."
+    },
+    {
+      "frase": "wipe your tears away",
+      "significado": "sécate las lágrimas",
+      "nota": "'wipe away' = enjugar, limpiar."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "news",
+      "tipo": "sust.",
+      "es": "noticias",
+      "ejemplo": "Did you hear the news?"
+    },
+    {
+      "palabra": "tears",
+      "tipo": "sust.",
+      "es": "lágrimas",
+      "ejemplo": "Tears of joy."
+    },
+    {
+      "palabra": "trench",
+      "tipo": "sust.",
+      "es": "trinchera",
+      "ejemplo": "They dug a trench."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

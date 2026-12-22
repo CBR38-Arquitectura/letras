@@ -1,0 +1,47 @@
+{
+  "artista": "Queen",
+  "cancion": "Don't Stop Me Now",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "having a good time",
+      "significado": "pasándolo bien"
+    },
+    {
+      "frase": "don't stop me now",
+      "significado": "no me pares ahora"
+    },
+    {
+      "frase": "I'm having such a good time",
+      "significado": "me lo estoy pasando genial",
+      "nota": "'such a' + adjetivo + sustantivo = tan…"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "shooting star",
+      "tipo": "sust.",
+      "es": "estrella fugaz",
+      "ejemplo": "Make a wish on a shooting star."
+    },
+    {
+      "palabra": "gravity",
+      "tipo": "sust.",
+      "es": "gravedad",
+      "ejemplo": "Defy the laws of gravity."
+    },
+    {
+      "palabra": "tiger",
+      "tipo": "sust.",
+      "es": "tigre",
+      "ejemplo": "a tiger defying the laws of gravity"
+    },
+    {
+      "palabra": "burning",
+      "tipo": "adj.",
+      "es": "ardiendo",
+      "ejemplo": "I'm burning through the sky."
+    }
+  ],
+  "traducciones": {}
+}

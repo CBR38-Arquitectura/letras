@@ -1,0 +1,39 @@
+{
+  "artista": "Pink Floyd",
+  "cancion": "Learning to Fly",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "learning to fly",
+      "significado": "aprendiendo a volar",
+      "nota": "'learn to' + verbo."
+    },
+    {
+      "frase": "tongue-tied",
+      "significado": "sin palabras",
+      "nota": "Adjetivo: incapaz de hablar."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "fly",
+      "tipo": "verbo",
+      "es": "volar",
+      "ejemplo": "Birds fly."
+    },
+    {
+      "palabra": "ground",
+      "tipo": "sust.",
+      "es": "tierra, suelo",
+      "ejemplo": "Stay on the ground."
+    },
+    {
+      "palabra": "earth",
+      "tipo": "sust.",
+      "es": "la Tierra",
+      "ejemplo": "Back to earth."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

@@ -1,0 +1,40 @@
+{
+  "artista": "Radiohead",
+  "cancion": "Creep",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "I'm a creep",
+      "significado": "soy un bicho raro"
+    },
+    {
+      "frase": "what the hell am I doing here?",
+      "significado": "¿qué demonios hago aquí?"
+    },
+    {
+      "frase": "I don't belong here",
+      "significado": "no pertenezco a este lugar"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "creep",
+      "tipo": "sust.",
+      "es": "bicho raro, asqueroso",
+      "ejemplo": "He's such a creep."
+    },
+    {
+      "palabra": "weirdo",
+      "tipo": "sust.",
+      "es": "raro",
+      "ejemplo": "I'm a weirdo."
+    },
+    {
+      "palabra": "belong",
+      "tipo": "verbo",
+      "es": "pertenecer",
+      "ejemplo": "You belong with me."
+    }
+  ],
+  "traducciones": {}
+}

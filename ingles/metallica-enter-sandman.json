@@ -1,0 +1,44 @@
+{
+  "artista": "Metallica",
+  "cancion": "Enter Sandman",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "say your prayers",
+      "significado": "reza tus oraciones",
+      "nota": "'say a prayer' = rezar."
+    },
+    {
+      "frase": "off to never-never land",
+      "significado": "rumbo al país de nunca jamás",
+      "nota": "'be off to' = irse a."
+    },
+    {
+      "frase": "exit light, enter night",
+      "significado": "fuera la luz, entra la noche",
+      "nota": "Imperativos cortos."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "sandman",
+      "tipo": "sust.",
+      "es": "hombre de arena (trae el sueño)",
+      "ejemplo": "The sandman is coming."
+    },
+    {
+      "palabra": "tuck in",
+      "tipo": "verbo",
+      "es": "arropar",
+      "ejemplo": "She tucked the kids in."
+    },
+    {
+      "palabra": "nightmare",
+      "tipo": "sust.",
+      "es": "pesadilla",
+      "ejemplo": "I had a nightmare."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

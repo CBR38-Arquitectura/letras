@@ -1,0 +1,39 @@
+{
+  "artista": "Phil Collins",
+  "cancion": "Against All Odds (Take a Look at Me Now)",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "against all odds",
+      "significado": "contra todo pronóstico",
+      "nota": "'odds' = probabilidades."
+    },
+    {
+      "frase": "take a look at me now",
+      "significado": "mírame ahora",
+      "nota": "'take a look' = echar un vistazo."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "odds",
+      "tipo": "sust.",
+      "es": "probabilidades",
+      "ejemplo": "The odds are low."
+    },
+    {
+      "palabra": "empty",
+      "tipo": "adj.",
+      "es": "vacío",
+      "ejemplo": "An empty space."
+    },
+    {
+      "palabra": "trace",
+      "tipo": "sust.",
+      "es": "rastro",
+      "ejemplo": "Without a trace."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

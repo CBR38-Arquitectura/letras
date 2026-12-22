@@ -1,0 +1,44 @@
+{
+  "artista": "Black Sabbath",
+  "cancion": "Paranoid",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "finished with my woman",
+      "significado": "he terminado con mi chica",
+      "nota": "'be finished with' = haber acabado con algo o alguien."
+    },
+    {
+      "frase": "people think I'm insane",
+      "significado": "la gente cree que estoy loco",
+      "nota": "'insane' = loco, demente."
+    },
+    {
+      "frase": "I can't see the things",
+      "significado": "no veo las cosas",
+      "nota": "'can't' + verbo = no poder."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "paranoid",
+      "tipo": "adj.",
+      "es": "paranoico",
+      "ejemplo": "Don't be so paranoid."
+    },
+    {
+      "palabra": "frown",
+      "tipo": "verbo",
+      "es": "fruncir el ceño",
+      "ejemplo": "Why do you frown?"
+    },
+    {
+      "palabra": "mind",
+      "tipo": "sust.",
+      "es": "mente",
+      "ejemplo": "It's all in your mind."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

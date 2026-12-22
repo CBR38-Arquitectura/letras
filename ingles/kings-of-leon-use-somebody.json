@@ -1,0 +1,41 @@
+{
+  "artista": "Kings of Leon",
+  "cancion": "Use Somebody",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "I could use somebody",
+      "significado": "me vendría bien alguien",
+      "nota": "'could use' = venir bien algo."
+    },
+    {
+      "frase": "someone like you",
+      "significado": "alguien como tú"
+    },
+    {
+      "frase": "I've been roaming around",
+      "significado": "he estado vagando"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "roam",
+      "tipo": "verbo",
+      "es": "vagar",
+      "ejemplo": "roam the streets"
+    },
+    {
+      "palabra": "use",
+      "tipo": "verbo",
+      "es": "usar; (coloq.) venir bien",
+      "ejemplo": "I could use a coffee."
+    },
+    {
+      "palabra": "slip",
+      "tipo": "verbo",
+      "es": "deslizarse, escaparse",
+      "ejemplo": "It slipped away."
+    }
+  ],
+  "traducciones": {}
+}

@@ -1,0 +1,39 @@
+{
+  "artista": "Billy Ray Cyrus",
+  "cancion": "Achy Breaky Heart",
+  "nivel": "A2",
+  "expresiones": [
+    {
+      "frase": "achy breaky heart",
+      "significado": "corazón dolido y roto",
+      "nota": "Juego de palabras con 'ache' y 'break'."
+    },
+    {
+      "frase": "don't tell my heart",
+      "significado": "no se lo digas a mi corazón",
+      "nota": "Imperativo negativo."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "ache",
+      "tipo": "verbo",
+      "es": "doler",
+      "ejemplo": "My back aches."
+    },
+    {
+      "palabra": "break",
+      "tipo": "verbo",
+      "es": "romper",
+      "ejemplo": "Break a heart."
+    },
+    {
+      "palabra": "understand",
+      "tipo": "verbo",
+      "es": "entender",
+      "ejemplo": "He won't understand."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

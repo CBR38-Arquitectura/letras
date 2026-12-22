@@ -1,0 +1,41 @@
+{
+  "artista": "R.E.M.",
+  "cancion": "Losing My Religion",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "losing my religion",
+      "significado": "perdiendo la paciencia",
+      "nota": "Expresión del sur de EE. UU.: estar al límite."
+    },
+    {
+      "frase": "that's me in the corner",
+      "significado": "ese soy yo en el rincón"
+    },
+    {
+      "frase": "I've said too much",
+      "significado": "he dicho demasiado"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "corner",
+      "tipo": "sust.",
+      "es": "rincón, esquina",
+      "ejemplo": "in the corner"
+    },
+    {
+      "palabra": "spotlight",
+      "tipo": "sust.",
+      "es": "foco",
+      "ejemplo": "in the spotlight"
+    },
+    {
+      "palabra": "keep up",
+      "tipo": "phrasal verb",
+      "es": "seguir el ritmo",
+      "ejemplo": "I can't keep up with you."
+    }
+  ],
+  "traducciones": {}
+}

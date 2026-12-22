@@ -1,0 +1,44 @@
+{
+  "artista": "Queen",
+  "cancion": "I Want to Break Free",
+  "nivel": "A2",
+  "expresiones": [
+    {
+      "frase": "I want to break free",
+      "significado": "quiero liberarme",
+      "nota": "'break free' = liberarse."
+    },
+    {
+      "frase": "God knows",
+      "significado": "Dios sabe",
+      "nota": "Expresión para enfatizar."
+    },
+    {
+      "frase": "I've fallen in love",
+      "significado": "me he enamorado",
+      "nota": "'fall in love' = enamorarse."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "free",
+      "tipo": "adj.",
+      "es": "libre",
+      "ejemplo": "I'm free now."
+    },
+    {
+      "palabra": "lies",
+      "tipo": "sust.",
+      "es": "mentiras",
+      "ejemplo": "Stop telling lies."
+    },
+    {
+      "palabra": "alone",
+      "tipo": "adj.",
+      "es": "solo",
+      "ejemplo": "I want to be alone."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

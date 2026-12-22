@@ -1,0 +1,39 @@
+{
+  "artista": "Jeff Buckley",
+  "cancion": "Hallelujah",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "a secret chord",
+      "significado": "un acorde secreto",
+      "nota": "'chord' = acorde."
+    },
+    {
+      "frase": "the baffled king",
+      "significado": "el rey desconcertado",
+      "nota": "'baffled' = perplejo."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "chord",
+      "tipo": "sust.",
+      "es": "acorde",
+      "ejemplo": "A minor chord."
+    },
+    {
+      "palabra": "faith",
+      "tipo": "sust.",
+      "es": "fe",
+      "ejemplo": "Keep the faith."
+    },
+    {
+      "palabra": "kitchen",
+      "tipo": "sust.",
+      "es": "cocina",
+      "ejemplo": "In the kitchen."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

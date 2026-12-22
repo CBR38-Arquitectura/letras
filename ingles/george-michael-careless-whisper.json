@@ -1,0 +1,39 @@
+{
+  "artista": "George Michael",
+  "cancion": "Careless Whisper",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "guilty feet have got no rhythm",
+      "significado": "los pies culpables no tienen ritmo",
+      "nota": "'have got' = tener."
+    },
+    {
+      "frase": "I'm never gonna dance again",
+      "significado": "nunca volveré a bailar",
+      "nota": "'gonna' = going to."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "careless",
+      "tipo": "adj.",
+      "es": "descuidado",
+      "ejemplo": "A careless mistake."
+    },
+    {
+      "palabra": "whisper",
+      "tipo": "sust.",
+      "es": "susurro",
+      "ejemplo": "A soft whisper."
+    },
+    {
+      "palabra": "guilty",
+      "tipo": "adj.",
+      "es": "culpable",
+      "ejemplo": "Feel guilty."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

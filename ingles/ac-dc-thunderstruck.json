@@ -1,0 +1,44 @@
+{
+  "artista": "AC/DC",
+  "cancion": "Thunderstruck",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "I was caught in the middle",
+      "significado": "me pilló en medio",
+      "nota": "'be caught' = quedar atrapado."
+    },
+    {
+      "frase": "I was shaking at the knees",
+      "significado": "me temblaban las rodillas",
+      "nota": "'shake at the knees' = tener miedo o nervios."
+    },
+    {
+      "frase": "you've been thunderstruck",
+      "significado": "te ha caído un rayo",
+      "nota": "'thunderstruck' = atónito, como fulminado."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "thunder",
+      "tipo": "sust.",
+      "es": "trueno",
+      "ejemplo": "I heard thunder."
+    },
+    {
+      "palabra": "railroad",
+      "tipo": "sust.",
+      "es": "vía del tren",
+      "ejemplo": "Down the railroad tracks."
+    },
+    {
+      "palabra": "knees",
+      "tipo": "sust.",
+      "es": "rodillas",
+      "ejemplo": "On my knees."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

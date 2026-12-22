@@ -1,0 +1,44 @@
+{
+  "artista": "The Who",
+  "cancion": "Baba O'Riley",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "out here in the fields",
+      "significado": "aquí fuera, en el campo",
+      "nota": "'out here' = aquí fuera."
+    },
+    {
+      "frase": "teenage wasteland",
+      "significado": "páramo adolescente",
+      "nota": "'wasteland' = tierra baldía."
+    },
+    {
+      "frase": "I don't need to be forgiven",
+      "significado": "no necesito que me perdonen",
+      "nota": "Pasiva con infinitivo."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "field",
+      "tipo": "sust.",
+      "es": "campo",
+      "ejemplo": "The cows are in the field."
+    },
+    {
+      "palabra": "meal",
+      "tipo": "sust.",
+      "es": "comida",
+      "ejemplo": "Breakfast is my favourite meal."
+    },
+    {
+      "palabra": "forgive",
+      "tipo": "verbo",
+      "es": "perdonar",
+      "ejemplo": "Please forgive me."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

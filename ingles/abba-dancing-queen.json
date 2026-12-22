@@ -1,0 +1,41 @@
+{
+  "artista": "ABBA",
+  "cancion": "Dancing Queen",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "having the time of your life",
+      "significado": "pasándolo como nunca",
+      "nota": "'the time of your life' = el mejor momento de tu vida."
+    },
+    {
+      "frase": "you can dance",
+      "significado": "tú puedes bailar"
+    },
+    {
+      "frase": "only seventeen",
+      "significado": "con solo diecisiete"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "queen",
+      "tipo": "sust.",
+      "es": "reina",
+      "ejemplo": "the queen of the night"
+    },
+    {
+      "palabra": "tambourine",
+      "tipo": "sust.",
+      "es": "pandereta",
+      "ejemplo": "She plays the tambourine."
+    },
+    {
+      "palabra": "beat",
+      "tipo": "sust.",
+      "es": "ritmo, compás",
+      "ejemplo": "Feel the beat."
+    }
+  ],
+  "traducciones": {}
+}

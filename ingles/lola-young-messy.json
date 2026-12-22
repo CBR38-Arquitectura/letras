@@ -1,0 +1,36 @@
+{
+  "artista": "Lola Young",
+  "cancion": "Messy",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "too messy",
+      "significado": "demasiado desordenada"
+    },
+    {
+      "frase": "I'm too much",
+      "significado": "soy demasiado (intensa)"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "messy",
+      "tipo": "adj.",
+      "es": "desordenado, caótico",
+      "ejemplo": "My room is messy."
+    },
+    {
+      "palabra": "clean",
+      "tipo": "adj.",
+      "es": "limpio",
+      "ejemplo": "Keep it clean."
+    },
+    {
+      "palabra": "mean",
+      "tipo": "adj.",
+      "es": "antipático, borde",
+      "ejemplo": "Don't be mean."
+    }
+  ],
+  "traducciones": {}
+}

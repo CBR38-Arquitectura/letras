@@ -1,0 +1,36 @@
+{
+  "artista": "Bon Jovi",
+  "cancion": "Bad Medicine",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "bad medicine is what I need",
+      "significado": "mala medicina es lo que necesito"
+    },
+    {
+      "frase": "your love is like bad medicine",
+      "significado": "tu amor es como una mala medicina"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "medicine",
+      "tipo": "sust.",
+      "es": "medicina",
+      "ejemplo": "Take your medicine."
+    },
+    {
+      "palabra": "cure",
+      "tipo": "sust.",
+      "es": "cura",
+      "ejemplo": "There's no cure."
+    },
+    {
+      "palabra": "doctor",
+      "tipo": "sust.",
+      "es": "médico",
+      "ejemplo": "Call a doctor."
+    }
+  ],
+  "traducciones": {}
+}

@@ -1,0 +1,40 @@
+{
+  "artista": "Michael Jackson",
+  "cancion": "Man in the Mirror",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "I'm starting with the man in the mirror",
+      "significado": "empiezo por el hombre del espejo"
+    },
+    {
+      "frase": "make a change",
+      "significado": "hacer un cambio"
+    },
+    {
+      "frase": "take a look at yourself",
+      "significado": "mírate a ti mismo"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "mirror",
+      "tipo": "sust.",
+      "es": "espejo",
+      "ejemplo": "Look in the mirror."
+    },
+    {
+      "palabra": "change",
+      "tipo": "sust.",
+      "es": "cambio",
+      "ejemplo": "a big change"
+    },
+    {
+      "palabra": "ask",
+      "tipo": "verbo",
+      "es": "pedir, preguntar",
+      "ejemplo": "I'm asking him to change his ways."
+    }
+  ],
+  "traducciones": {}
+}

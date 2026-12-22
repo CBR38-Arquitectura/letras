@@ -1,0 +1,44 @@
+{
+  "artista": "Led Zeppelin",
+  "cancion": "Immigrant Song",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "the land of the ice and snow",
+      "significado": "la tierra del hielo y la nieve",
+      "nota": "Se refiere a Escandinavia (vikingos)."
+    },
+    {
+      "frase": "we come from",
+      "significado": "venimos de",
+      "nota": "'come from' = proceder de."
+    },
+    {
+      "frase": "valhalla, I am coming",
+      "significado": "Valhalla, allá voy",
+      "nota": "El paraíso de los guerreros vikingos."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "hammer",
+      "tipo": "sust.",
+      "es": "martillo",
+      "ejemplo": "Thor's hammer."
+    },
+    {
+      "palabra": "shore",
+      "tipo": "sust.",
+      "es": "costa, orilla",
+      "ejemplo": "They reached the shore."
+    },
+    {
+      "palabra": "fight",
+      "tipo": "verbo",
+      "es": "luchar",
+      "ejemplo": "We fight together."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

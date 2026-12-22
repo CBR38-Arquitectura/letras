@@ -1,0 +1,40 @@
+{
+  "artista": "Guns N' Roses",
+  "cancion": "Paradise City",
+  "nivel": "A2",
+  "expresiones": [
+    {
+      "frase": "take me down to the paradise city",
+      "significado": "llévame a la ciudad del paraíso"
+    },
+    {
+      "frase": "where the grass is green and the girls are pretty",
+      "significado": "donde la hierba es verde y las chicas son guapas"
+    },
+    {
+      "frase": "take me home",
+      "significado": "llévame a casa"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "grass",
+      "tipo": "sust.",
+      "es": "hierba, césped",
+      "ejemplo": "Keep off the grass."
+    },
+    {
+      "palabra": "pretty",
+      "tipo": "adj.",
+      "es": "bonito, guapo",
+      "ejemplo": "a pretty girl"
+    },
+    {
+      "palabra": "paradise",
+      "tipo": "sust.",
+      "es": "paraíso",
+      "ejemplo": "a tropical paradise"
+    }
+  ],
+  "traducciones": {}
+}

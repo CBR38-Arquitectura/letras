@@ -1,0 +1,39 @@
+{
+  "artista": "Mötley Crüe",
+  "cancion": "Shout at the Devil",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "shout at the devil",
+      "significado": "gritarle al diablo",
+      "nota": "'shout at' = gritar a alguien."
+    },
+    {
+      "frase": "he'll be the wolf",
+      "significado": "él será el lobo",
+      "nota": "'will' de futuro."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "devil",
+      "tipo": "sust.",
+      "es": "diablo",
+      "ejemplo": "Speak of the devil."
+    },
+    {
+      "palabra": "wolf",
+      "tipo": "sust.",
+      "es": "lobo",
+      "ejemplo": "A hungry wolf."
+    },
+    {
+      "palabra": "shout",
+      "tipo": "verbo",
+      "es": "gritar",
+      "ejemplo": "Don't shout."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

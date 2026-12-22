@@ -1,0 +1,44 @@
+{
+  "artista": "Lynyrd Skynyrd",
+  "cancion": "Free Bird",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "if I leave here tomorrow",
+      "significado": "si me voy de aquí mañana",
+      "nota": "Condicional real: 'if' + presente."
+    },
+    {
+      "frase": "would you still remember me",
+      "significado": "¿todavía te acordarías de mí?",
+      "nota": "'would' para situaciones hipotéticas."
+    },
+    {
+      "frase": "this bird you cannot change",
+      "significado": "a este pájaro no lo puedes cambiar",
+      "nota": "Orden invertido para dar énfasis."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "bird",
+      "tipo": "sust.",
+      "es": "pájaro",
+      "ejemplo": "A bird is singing."
+    },
+    {
+      "palabra": "travel",
+      "tipo": "verbo",
+      "es": "viajar",
+      "ejemplo": "I love to travel."
+    },
+    {
+      "palabra": "change",
+      "tipo": "verbo",
+      "es": "cambiar",
+      "ejemplo": "People don't change."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

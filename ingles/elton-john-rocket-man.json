@@ -1,0 +1,40 @@
+{
+  "artista": "Elton John",
+  "cancion": "Rocket Man",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "I'm a rocket man",
+      "significado": "soy un hombre cohete"
+    },
+    {
+      "frase": "burning out his fuse up here alone",
+      "significado": "quemando su mecha aquí arriba, solo"
+    },
+    {
+      "frase": "a long, long time",
+      "significado": "mucho, mucho tiempo"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "rocket",
+      "tipo": "sust.",
+      "es": "cohete",
+      "ejemplo": "a space rocket"
+    },
+    {
+      "palabra": "fuse",
+      "tipo": "sust.",
+      "es": "mecha; fusible",
+      "ejemplo": "The fuse blew."
+    },
+    {
+      "palabra": "miss",
+      "tipo": "verbo",
+      "es": "echar de menos",
+      "ejemplo": "I miss the earth so much."
+    }
+  ],
+  "traducciones": {}
+}

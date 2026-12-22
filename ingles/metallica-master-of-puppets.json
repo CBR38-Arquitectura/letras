@@ -1,0 +1,44 @@
+{
+  "artista": "Metallica",
+  "cancion": "Master of Puppets",
+  "nivel": "C1",
+  "expresiones": [
+    {
+      "frase": "pulling your strings",
+      "significado": "moviendo tus hilos",
+      "nota": "Metáfora del control (como a una marioneta)."
+    },
+    {
+      "frase": "master of puppets",
+      "significado": "amo de las marionetas",
+      "nota": "'master' = amo, dueño."
+    },
+    {
+      "frase": "obey your master",
+      "significado": "obedece a tu amo",
+      "nota": "Imperativo."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "puppet",
+      "tipo": "sust.",
+      "es": "marioneta",
+      "ejemplo": "A wooden puppet."
+    },
+    {
+      "palabra": "obey",
+      "tipo": "verbo",
+      "es": "obedecer",
+      "ejemplo": "Obey the rules."
+    },
+    {
+      "palabra": "strings",
+      "tipo": "sust.",
+      "es": "hilos, cuerdas",
+      "ejemplo": "Guitar strings."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

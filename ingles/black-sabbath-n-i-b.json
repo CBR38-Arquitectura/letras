@@ -1,0 +1,39 @@
+{
+  "artista": "Black Sabbath",
+  "cancion": "N.I.B.",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "my name is Lucifer",
+      "significado": "me llamo Lucifer",
+      "nota": "Presentación."
+    },
+    {
+      "frase": "take my hand",
+      "significado": "coge mi mano",
+      "nota": "Imperativo."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "hand",
+      "tipo": "sust.",
+      "es": "mano",
+      "ejemplo": "Hold my hand."
+    },
+    {
+      "palabra": "sun",
+      "tipo": "sust.",
+      "es": "sol",
+      "ejemplo": "Under the sun."
+    },
+    {
+      "palabra": "follow",
+      "tipo": "verbo",
+      "es": "seguir",
+      "ejemplo": "Follow me."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

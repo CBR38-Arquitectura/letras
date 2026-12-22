@@ -1,0 +1,41 @@
+{
+  "artista": "Survivor",
+  "cancion": "Eye of the Tiger",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "it's the eye of the tiger",
+      "significado": "es el ojo del tigre"
+    },
+    {
+      "frase": "the thrill of the fight",
+      "significado": "la emoción de la lucha"
+    },
+    {
+      "frase": "rising up to the challenge",
+      "significado": "estar a la altura del desafío",
+      "nota": "'rise to the challenge' = estar a la altura."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "thrill",
+      "tipo": "sust.",
+      "es": "emoción, subidón",
+      "ejemplo": "the thrill of victory"
+    },
+    {
+      "palabra": "rival",
+      "tipo": "sust.",
+      "es": "rival",
+      "ejemplo": "our last known rival"
+    },
+    {
+      "palabra": "survivor",
+      "tipo": "sust.",
+      "es": "superviviente",
+      "ejemplo": "the last survivor"
+    }
+  ],
+  "traducciones": {}
+}

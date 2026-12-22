@@ -1,0 +1,44 @@
+{
+  "artista": "Nirvana",
+  "cancion": "Lithium",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "I'm so happy",
+      "significado": "estoy tan feliz",
+      "nota": "'so' intensifica."
+    },
+    {
+      "frase": "'cause today I found my friends",
+      "significado": "porque hoy encontré a mis amigos",
+      "nota": "''cause' = 'because'."
+    },
+    {
+      "frase": "I'm not gonna crack",
+      "significado": "no me voy a derrumbar",
+      "nota": "'crack' = quebrarse; 'gonna' = 'going to'."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "ugly",
+      "tipo": "adj.",
+      "es": "feo",
+      "ejemplo": "An ugly duckling."
+    },
+    {
+      "palabra": "crack",
+      "tipo": "verbo",
+      "es": "romperse, quebrarse",
+      "ejemplo": "The glass cracked."
+    },
+    {
+      "palabra": "scared",
+      "tipo": "adj.",
+      "es": "asustado",
+      "ejemplo": "I'm scared."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

@@ -1,0 +1,39 @@
+{
+  "artista": "Dio",
+  "cancion": "Rainbow in the Dark",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "rainbow in the dark",
+      "significado": "arcoíris en la oscuridad",
+      "nota": "Algo raro y solitario."
+    },
+    {
+      "frase": "no sign of the morning",
+      "significado": "ni rastro de la mañana",
+      "nota": "'sign of' = señal de."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "rainbow",
+      "tipo": "sust.",
+      "es": "arcoíris",
+      "ejemplo": "After the rain."
+    },
+    {
+      "palabra": "dark",
+      "tipo": "sust.",
+      "es": "oscuridad",
+      "ejemplo": "Afraid of the dark."
+    },
+    {
+      "palabra": "lonely",
+      "tipo": "adj.",
+      "es": "solo",
+      "ejemplo": "A lonely star."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

@@ -1,0 +1,39 @@
+{
+  "artista": "The Beach Boys",
+  "cancion": "California Girls",
+  "nivel": "A2",
+  "expresiones": [
+    {
+      "frase": "I wish they all could be",
+      "significado": "ojalá todas pudieran ser",
+      "nota": "'wish' + 'could' = deseo irreal."
+    },
+    {
+      "frase": "keep their boyfriends warm",
+      "significado": "mantienen calientes a sus novios",
+      "nota": "'keep + objeto + adj.'"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "girls",
+      "tipo": "sust.",
+      "es": "chicas",
+      "ejemplo": "Southern girls."
+    },
+    {
+      "palabra": "warm",
+      "tipo": "adj.",
+      "es": "cálido",
+      "ejemplo": "Keep warm."
+    },
+    {
+      "palabra": "style",
+      "tipo": "sust.",
+      "es": "estilo",
+      "ejemplo": "The latest style."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

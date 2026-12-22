@@ -1,0 +1,44 @@
+{
+  "artista": "Creedence Clearwater Revival",
+  "cancion": "Bad Moon Rising",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "bad moon rising",
+      "significado": "sale una luna de mal agüero",
+      "nota": "'rise' = salir (astro)."
+    },
+    {
+      "frase": "trouble on the way",
+      "significado": "problemas en camino",
+      "nota": "'on the way' = de camino."
+    },
+    {
+      "frase": "hope you got your things together",
+      "significado": "espero que tengas tus cosas listas",
+      "nota": "'get your things together' = prepararse."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "earthquake",
+      "tipo": "sust.",
+      "es": "terremoto",
+      "ejemplo": "The earthquake shook the city."
+    },
+    {
+      "palabra": "lightning",
+      "tipo": "sust.",
+      "es": "rayo, relámpago",
+      "ejemplo": "Lightning lit up the sky."
+    },
+    {
+      "palabra": "weather",
+      "tipo": "sust.",
+      "es": "tiempo (meteorológico)",
+      "ejemplo": "The weather is bad today."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

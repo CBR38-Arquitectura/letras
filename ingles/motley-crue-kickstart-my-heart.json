@@ -1,0 +1,39 @@
+{
+  "artista": "Mötley Crüe",
+  "cancion": "Kickstart My Heart",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "kickstart my heart",
+      "significado": "arranca mi corazón",
+      "nota": "'kickstart' = arrancar una moto de una patada."
+    },
+    {
+      "frase": "when I was a little boy",
+      "significado": "cuando era pequeño",
+      "nota": "Pasado de 'be'."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "heart",
+      "tipo": "sust.",
+      "es": "corazón",
+      "ejemplo": "A strong heart."
+    },
+    {
+      "palabra": "thrill",
+      "tipo": "sust.",
+      "es": "emoción",
+      "ejemplo": "The thrill of speed."
+    },
+    {
+      "palabra": "speed",
+      "tipo": "sust.",
+      "es": "velocidad",
+      "ejemplo": "High speed."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

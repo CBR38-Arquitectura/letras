@@ -1,0 +1,37 @@
+{
+  "artista": "Michael Jackson",
+  "cancion": "Black or White",
+  "nivel": "A2",
+  "expresiones": [
+    {
+      "frase": "it don't matter if you're black or white",
+      "significado": "no importa si eres negro o blanco",
+      "nota": "Gramática coloquial: lo correcto es 'doesn't'."
+    },
+    {
+      "frase": "I'm not gonna spend my life being a color",
+      "significado": "no voy a pasarme la vida siendo un color"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "matter",
+      "tipo": "verbo",
+      "es": "importar",
+      "ejemplo": "It doesn't matter."
+    },
+    {
+      "palabra": "color",
+      "tipo": "sust.",
+      "es": "color",
+      "ejemplo": "What color?"
+    },
+    {
+      "palabra": "brother",
+      "tipo": "sust.",
+      "es": "hermano",
+      "ejemplo": "You're my brother."
+    }
+  ],
+  "traducciones": {}
+}

@@ -1,0 +1,39 @@
+{
+  "artista": "The Beach Boys",
+  "cancion": "Barbara Ann",
+  "nivel": "A1",
+  "expresiones": [
+    {
+      "frase": "went to a dance",
+      "significado": "fui a un baile",
+      "nota": "Pasado de 'go'."
+    },
+    {
+      "frase": "you got me rockin' and a-rollin'",
+      "significado": "me tienes bailando rock",
+      "nota": "'get someone + -ing' = hacer que alguien …"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "dance",
+      "tipo": "sust.",
+      "es": "baile",
+      "ejemplo": "A school dance."
+    },
+    {
+      "palabra": "look",
+      "tipo": "verbo",
+      "es": "mirar",
+      "ejemplo": "Look at her."
+    },
+    {
+      "palabra": "tried",
+      "tipo": "verbo (pasado)",
+      "es": "intenté",
+      "ejemplo": "I tried hard."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

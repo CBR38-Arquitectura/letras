@@ -1,0 +1,41 @@
+{
+  "artista": "Nirvana",
+  "cancion": "Smells Like Teen Spirit",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "here we are now, entertain us",
+      "significado": "aquí estamos, entretenednos"
+    },
+    {
+      "frase": "oh well, whatever, never mind",
+      "significado": "bueno, lo que sea, da igual",
+      "nota": "Tres muletillas de indiferencia."
+    },
+    {
+      "frase": "load up on guns",
+      "significado": "cargar las armas"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "entertain",
+      "tipo": "verbo",
+      "es": "entretener",
+      "ejemplo": "Entertain us."
+    },
+    {
+      "palabra": "contagious",
+      "tipo": "adj.",
+      "es": "contagioso",
+      "ejemplo": "It's contagious."
+    },
+    {
+      "palabra": "stupid",
+      "tipo": "adj.",
+      "es": "estúpido",
+      "ejemplo": "I feel stupid."
+    }
+  ],
+  "traducciones": {}
+}

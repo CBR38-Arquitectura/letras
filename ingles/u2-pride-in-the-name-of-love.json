@@ -1,0 +1,39 @@
+{
+  "artista": "U2",
+  "cancion": "Pride (In the Name of Love)",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "in the name of love",
+      "significado": "en nombre del amor",
+      "nota": "'in the name of' = en nombre de."
+    },
+    {
+      "frase": "one man come",
+      "significado": "un hombre vino",
+      "nota": "Forma poética, sin 's'."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "pride",
+      "tipo": "sust.",
+      "es": "orgullo",
+      "ejemplo": "Full of pride."
+    },
+    {
+      "palabra": "betray",
+      "tipo": "verbo",
+      "es": "traicionar",
+      "ejemplo": "Betray a friend."
+    },
+    {
+      "palabra": "shot",
+      "tipo": "sust.",
+      "es": "disparo",
+      "ejemplo": "A shot rings out."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

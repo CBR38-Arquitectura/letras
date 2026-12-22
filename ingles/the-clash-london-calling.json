@@ -1,0 +1,44 @@
+{
+  "artista": "The Clash",
+  "cancion": "London Calling",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "London calling",
+      "significado": "aquí Londres",
+      "nota": "Fórmula de la BBC en la radio de guerra."
+    },
+    {
+      "frase": "far away towns",
+      "significado": "ciudades lejanas",
+      "nota": "'far away' como adjetivo = lejano."
+    },
+    {
+      "frase": "now that war is declared",
+      "significado": "ahora que se ha declarado la guerra",
+      "nota": "Voz pasiva: 'is declared'."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "calling",
+      "tipo": "sust.",
+      "es": "llamada",
+      "ejemplo": "London calling."
+    },
+    {
+      "palabra": "river",
+      "tipo": "sust.",
+      "es": "río",
+      "ejemplo": "The river is wide."
+    },
+    {
+      "palabra": "phoney",
+      "tipo": "adj.",
+      "es": "falso",
+      "ejemplo": "That's a phoney smile."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

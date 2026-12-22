@@ -1,0 +1,44 @@
+{
+  "artista": "Muse",
+  "cancion": "Uprising",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "they will not force us",
+      "significado": "no nos obligarán",
+      "nota": "'force' = obligar."
+    },
+    {
+      "frase": "we will be victorious",
+      "significado": "saldremos victoriosos",
+      "nota": "'will' para el futuro."
+    },
+    {
+      "frase": "rise up and take the power back",
+      "significado": "levántate y recupera el poder",
+      "nota": "'take back' = recuperar."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "uprising",
+      "tipo": "sust.",
+      "es": "levantamiento, rebelión",
+      "ejemplo": "A popular uprising."
+    },
+    {
+      "palabra": "control",
+      "tipo": "verbo",
+      "es": "controlar",
+      "ejemplo": "They want to control us."
+    },
+    {
+      "palabra": "victorious",
+      "tipo": "adj.",
+      "es": "victorioso",
+      "ejemplo": "The team was victorious."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

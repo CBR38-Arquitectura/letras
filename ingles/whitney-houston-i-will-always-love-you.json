@@ -1,0 +1,39 @@
+{
+  "artista": "Whitney Houston",
+  "cancion": "I Will Always Love You",
+  "nivel": "A2",
+  "expresiones": [
+    {
+      "frase": "I will always love you",
+      "significado": "siempre te querré",
+      "nota": "'will always' + verbo."
+    },
+    {
+      "frase": "bittersweet memories",
+      "significado": "recuerdos agridulces",
+      "nota": "'bittersweet' = agridulce."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "memories",
+      "tipo": "sust.",
+      "es": "recuerdos",
+      "ejemplo": "Sweet memories."
+    },
+    {
+      "palabra": "wish",
+      "tipo": "verbo",
+      "es": "desear",
+      "ejemplo": "I wish you joy."
+    },
+    {
+      "palabra": "joy",
+      "tipo": "sust.",
+      "es": "alegría",
+      "ejemplo": "Full of joy."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

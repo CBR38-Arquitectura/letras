@@ -1,0 +1,41 @@
+{
+  "artista": "Queen",
+  "cancion": "We Are the Champions",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "we are the champions",
+      "significado": "somos los campeones"
+    },
+    {
+      "frase": "no time for losers",
+      "significado": "no hay tiempo para perdedores"
+    },
+    {
+      "frase": "I've paid my dues",
+      "significado": "he pagado mi precio",
+      "nota": "'pay your dues' = ganarse algo con esfuerzo."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "champion",
+      "tipo": "sust.",
+      "es": "campeón",
+      "ejemplo": "the world champion"
+    },
+    {
+      "palabra": "loser",
+      "tipo": "sust.",
+      "es": "perdedor",
+      "ejemplo": "Don't be a loser."
+    },
+    {
+      "palabra": "dues",
+      "tipo": "sust.",
+      "es": "cuotas; lo que se debe",
+      "ejemplo": "I've paid my dues."
+    }
+  ],
+  "traducciones": {}
+}

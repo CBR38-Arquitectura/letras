@@ -1,0 +1,39 @@
+{
+  "artista": "Red Hot Chili Peppers",
+  "cancion": "Otherside",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "the other side",
+      "significado": "el otro lado",
+      "nota": "Aquí, la vida sin drogas o la muerte."
+    },
+    {
+      "frase": "take me all the way",
+      "significado": "llévame hasta el final",
+      "nota": "'all the way' = del todo."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "slit",
+      "tipo": "verbo",
+      "es": "rajar, cortar",
+      "ejemplo": "A slit throat."
+    },
+    {
+      "palabra": "pour",
+      "tipo": "verbo",
+      "es": "verter",
+      "ejemplo": "Pour my life into a paper cup."
+    },
+    {
+      "palabra": "throat",
+      "tipo": "sust.",
+      "es": "garganta",
+      "ejemplo": "A sore throat."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

@@ -1,0 +1,42 @@
+{
+  "artista": "Nickelback",
+  "cancion": "How You Remind Me",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "this is how you remind me",
+      "significado": "así es como me recuerdas",
+      "nota": "'remind' = hacer recordar a alguien."
+    },
+    {
+      "frase": "of what I really am",
+      "significado": "lo que soy en realidad"
+    },
+    {
+      "frase": "it's not like you to say sorry",
+      "significado": "no es propio de ti pedir perdón",
+      "nota": "'it's not like you' = no es tu estilo."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "remind",
+      "tipo": "verbo",
+      "es": "recordar a alguien",
+      "ejemplo": "Remind me later."
+    },
+    {
+      "palabra": "sorry",
+      "tipo": "adj.",
+      "es": "arrepentido",
+      "ejemplo": "I'm sorry."
+    },
+    {
+      "palabra": "yeah",
+      "tipo": "interj.",
+      "es": "sí (coloq.)",
+      "ejemplo": "Yeah, right."
+    }
+  ],
+  "traducciones": {}
+}

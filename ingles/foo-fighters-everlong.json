@@ -1,0 +1,36 @@
+{
+  "artista": "Foo Fighters",
+  "cancion": "Everlong",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "if everything could ever feel this real forever",
+      "significado": "si todo pudiera sentirse así de real para siempre"
+    },
+    {
+      "frase": "breathe out",
+      "significado": "espira (suelta el aire)"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "everlong",
+      "tipo": "adj.",
+      "es": "(inventado) eterno",
+      "ejemplo": "an everlong love"
+    },
+    {
+      "palabra": "breathe",
+      "tipo": "verbo",
+      "es": "respirar",
+      "ejemplo": "Breathe out."
+    },
+    {
+      "palabra": "forever",
+      "tipo": "adv.",
+      "es": "para siempre",
+      "ejemplo": "forever and ever"
+    }
+  ],
+  "traducciones": {}
+}

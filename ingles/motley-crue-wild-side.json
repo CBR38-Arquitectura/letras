@@ -1,0 +1,39 @@
+{
+  "artista": "Mötley Crüe",
+  "cancion": "Wild Side",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "wild side",
+      "significado": "el lado salvaje",
+      "nota": "'walk on the wild side' = vivir al límite."
+    },
+    {
+      "frase": "kneel down",
+      "significado": "arrodíllate",
+      "nota": "Verbo frasal."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "wild",
+      "tipo": "adj.",
+      "es": "salvaje",
+      "ejemplo": "Wild horses."
+    },
+    {
+      "palabra": "kneel",
+      "tipo": "verbo",
+      "es": "arrodillarse",
+      "ejemplo": "Kneel down."
+    },
+    {
+      "palabra": "prayer",
+      "tipo": "sust.",
+      "es": "oración",
+      "ejemplo": "Say a prayer."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

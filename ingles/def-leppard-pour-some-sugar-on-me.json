@@ -1,0 +1,36 @@
+{
+  "artista": "Def Leppard",
+  "cancion": "Pour Some Sugar on Me",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "pour some sugar on me",
+      "significado": "échame un poco de azúcar"
+    },
+    {
+      "frase": "in the name of love",
+      "significado": "en nombre del amor"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "sugar",
+      "tipo": "sust.",
+      "es": "azúcar",
+      "ejemplo": "no sugar, please"
+    },
+    {
+      "palabra": "pour",
+      "tipo": "verbo",
+      "es": "verter",
+      "ejemplo": "Pour the milk."
+    },
+    {
+      "palabra": "sticky",
+      "tipo": "adj.",
+      "es": "pegajoso",
+      "ejemplo": "sticky fingers"
+    }
+  ],
+  "traducciones": {}
+}

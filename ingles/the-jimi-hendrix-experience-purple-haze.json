@@ -1,0 +1,44 @@
+{
+  "artista": "The Jimi Hendrix Experience",
+  "cancion": "Purple Haze",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "purple haze",
+      "significado": "bruma púrpura",
+      "nota": "'haze' = neblina, bruma."
+    },
+    {
+      "frase": "excuse me while I",
+      "significado": "perdóname mientras yo",
+      "nota": "Fórmula de cortesía antes de hacer algo."
+    },
+    {
+      "frase": "don't know if I'm coming up or down",
+      "significado": "no sé si subo o bajo",
+      "nota": "Expresa confusión total."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "haze",
+      "tipo": "sust.",
+      "es": "bruma, neblina",
+      "ejemplo": "The city was covered in haze."
+    },
+    {
+      "palabra": "brain",
+      "tipo": "sust.",
+      "es": "cerebro",
+      "ejemplo": "Use your brain."
+    },
+    {
+      "palabra": "spell",
+      "tipo": "sust.",
+      "es": "hechizo",
+      "ejemplo": "She put a spell on him."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

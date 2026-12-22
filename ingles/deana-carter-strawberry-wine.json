@@ -1,0 +1,39 @@
+{
+  "artista": "Deana Carter",
+  "cancion": "Strawberry Wine",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "strawberry wine",
+      "significado": "vino de fresa",
+      "nota": "Símbolo del primer amor."
+    },
+    {
+      "frase": "seventeen",
+      "significado": "diecisiete",
+      "nota": "Edad."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "strawberry",
+      "tipo": "sust.",
+      "es": "fresa",
+      "ejemplo": "Fresh strawberries."
+    },
+    {
+      "palabra": "summer",
+      "tipo": "sust.",
+      "es": "verano",
+      "ejemplo": "Last summer."
+    },
+    {
+      "palabra": "innocence",
+      "tipo": "sust.",
+      "es": "inocencia",
+      "ejemplo": "Lost innocence."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

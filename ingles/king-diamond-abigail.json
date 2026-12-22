@@ -1,0 +1,39 @@
+{
+  "artista": "King Diamond",
+  "cancion": "Abigail",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "don't let her out",
+      "significado": "no la dejes salir",
+      "nota": "'let out' = dejar salir."
+    },
+    {
+      "frase": "seven horses",
+      "significado": "siete caballos",
+      "nota": "Plural regular."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "coffin",
+      "tipo": "sust.",
+      "es": "ataúd",
+      "ejemplo": "A black coffin."
+    },
+    {
+      "palabra": "born",
+      "tipo": "adj.",
+      "es": "nacido",
+      "ejemplo": "Born again."
+    },
+    {
+      "palabra": "stillborn",
+      "tipo": "adj.",
+      "es": "nacido muerto",
+      "ejemplo": "A stillborn child."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

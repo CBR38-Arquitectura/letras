@@ -1,0 +1,44 @@
+{
+  "artista": "The Jimi Hendrix Experience",
+  "cancion": "All Along the Watchtower",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "there must be some way out",
+      "significado": "tiene que haber alguna salida",
+      "nota": "'must' expresa deducción: seguro que hay."
+    },
+    {
+      "frase": "all along",
+      "significado": "a lo largo de",
+      "nota": "'all along' también significa 'desde el principio'."
+    },
+    {
+      "frase": "the hour is getting late",
+      "significado": "se está haciendo tarde",
+      "nota": "Forma poética de 'it's getting late'."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "watchtower",
+      "tipo": "sust.",
+      "es": "atalaya, torre de vigilancia",
+      "ejemplo": "Guards stood on the watchtower."
+    },
+    {
+      "palabra": "joker",
+      "tipo": "sust.",
+      "es": "bufón, comodín",
+      "ejemplo": "He's always the joker of the group."
+    },
+    {
+      "palabra": "thief",
+      "tipo": "sust.",
+      "es": "ladrón",
+      "ejemplo": "The thief ran away."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

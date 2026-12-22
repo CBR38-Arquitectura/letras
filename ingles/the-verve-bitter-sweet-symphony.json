@@ -1,0 +1,41 @@
+{
+  "artista": "The Verve",
+  "cancion": "Bitter Sweet Symphony",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "bitter sweet symphony",
+      "significado": "sinfonía agridulce"
+    },
+    {
+      "frase": "trying to make ends meet",
+      "significado": "intentar llegar a fin de mes",
+      "nota": "Expresión muy usada."
+    },
+    {
+      "frase": "you're a slave to money then you die",
+      "significado": "eres esclavo del dinero y luego te mueres"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "bittersweet",
+      "tipo": "adj.",
+      "es": "agridulce",
+      "ejemplo": "a bittersweet ending"
+    },
+    {
+      "palabra": "slave",
+      "tipo": "sust.",
+      "es": "esclavo",
+      "ejemplo": "a slave to money"
+    },
+    {
+      "palabra": "mould",
+      "tipo": "sust./verbo",
+      "es": "molde; moldear",
+      "ejemplo": "I can't change my mould."
+    }
+  ],
+  "traducciones": {}
+}

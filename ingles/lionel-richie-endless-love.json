@@ -1,0 +1,39 @@
+{
+  "artista": "Lionel Richie",
+  "cancion": "Endless Love",
+  "nivel": "A2",
+  "expresiones": [
+    {
+      "frase": "my endless love",
+      "significado": "mi amor infinito",
+      "nota": "'-less' = sin (fin)."
+    },
+    {
+      "frase": "two hearts",
+      "significado": "dos corazones",
+      "nota": "Plural regular."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "endless",
+      "tipo": "adj.",
+      "es": "interminable",
+      "ejemplo": "An endless road."
+    },
+    {
+      "palabra": "heart",
+      "tipo": "sust.",
+      "es": "corazón",
+      "ejemplo": "Open heart."
+    },
+    {
+      "palabra": "breath",
+      "tipo": "sust.",
+      "es": "aliento",
+      "ejemplo": "Take a breath."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

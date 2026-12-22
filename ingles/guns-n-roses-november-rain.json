@@ -1,0 +1,44 @@
+{
+  "artista": "Guns N' Roses",
+  "cancion": "November Rain",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "nothing lasts forever",
+      "significado": "nada dura para siempre",
+      "nota": "'last' = durar."
+    },
+    {
+      "frase": "even cold November rain",
+      "significado": "ni siquiera la fría lluvia de noviembre",
+      "nota": "'even' = incluso."
+    },
+    {
+      "frase": "we both know hearts can change",
+      "significado": "los dos sabemos que los corazones cambian",
+      "nota": "'both' = ambos."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "rain",
+      "tipo": "sust.",
+      "es": "lluvia",
+      "ejemplo": "I love the rain."
+    },
+    {
+      "palabra": "candle",
+      "tipo": "sust.",
+      "es": "vela",
+      "ejemplo": "Light a candle."
+    },
+    {
+      "palabra": "forever",
+      "tipo": "adv.",
+      "es": "para siempre",
+      "ejemplo": "I'll love you forever."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

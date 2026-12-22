@@ -1,0 +1,59 @@
+{
+  "artista": "Ed Sheeran",
+  "cancion": "Shape of You",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "follow my lead",
+      "significado": "sígueme, déjate llevar por mí",
+      "nota": "'lead' = la iniciativa de quien guía (como en el baile)."
+    },
+    {
+      "frase": "in love with",
+      "significado": "enamorado de",
+      "nota": "Ojo: en inglés se dice 'in love WITH', no 'of'."
+    },
+    {
+      "frase": "push and pull",
+      "significado": "tira y afloja",
+      "nota": "Atracción y rechazo a la vez."
+    },
+    {
+      "frase": "brand new",
+      "significado": "nuevecito, recién estrenado",
+      "nota": "Refuerza 'new'."
+    },
+    {
+      "frase": "shape of you",
+      "significado": "tu figura, la forma de tu cuerpo",
+      "nota": "'shape' = forma, silueta; 'in shape' = en forma."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "magnet",
+      "tipo": "sust.",
+      "es": "imán",
+      "ejemplo": "The fridge is full of magnets."
+    },
+    {
+      "palabra": "bedsheets",
+      "tipo": "sust.",
+      "es": "sábanas",
+      "ejemplo": "Change the bedsheets on Sunday."
+    },
+    {
+      "palabra": "lead",
+      "tipo": "sust./verbo",
+      "es": "iniciativa; guiar",
+      "ejemplo": "You lead, I'll follow."
+    },
+    {
+      "palabra": "shape",
+      "tipo": "sust.",
+      "es": "forma, figura",
+      "ejemplo": "She's in great shape."
+    }
+  ],
+  "traducciones": {}
+}

@@ -1,0 +1,44 @@
+{
+  "artista": "Dire Straits",
+  "cancion": "Money for Nothing",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "money for nothing",
+      "significado": "dinero a cambio de nada",
+      "nota": "Dinero fácil."
+    },
+    {
+      "frase": "that ain't workin'",
+      "significado": "eso no es trabajar",
+      "nota": "'ain't' coloquial."
+    },
+    {
+      "frase": "we got to install microwave ovens",
+      "significado": "tenemos que instalar microondas",
+      "nota": "'got to' = 'have got to', tener que."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "oven",
+      "tipo": "sust.",
+      "es": "horno",
+      "ejemplo": "Put it in the oven."
+    },
+    {
+      "palabra": "delivery",
+      "tipo": "sust.",
+      "es": "entrega, reparto",
+      "ejemplo": "Home delivery."
+    },
+    {
+      "palabra": "refrigerator",
+      "tipo": "sust.",
+      "es": "frigorífico",
+      "ejemplo": "The milk is in the refrigerator."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

@@ -1,0 +1,44 @@
+{
+  "artista": "Queen",
+  "cancion": "Another One Bites the Dust",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "another one bites the dust",
+      "significado": "otro que muerde el polvo",
+      "nota": "'bite the dust' = caer, morir, fracasar."
+    },
+    {
+      "frase": "are you ready?",
+      "significado": "¿estás listo?",
+      "nota": "Pregunta típica antes de empezar."
+    },
+    {
+      "frase": "how do you think I'm going to get along",
+      "significado": "¿cómo crees que voy a salir adelante?",
+      "nota": "'get along' = arreglárselas."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "dust",
+      "tipo": "sust.",
+      "es": "polvo",
+      "ejemplo": "The table is covered in dust."
+    },
+    {
+      "palabra": "ready",
+      "tipo": "adj.",
+      "es": "listo, preparado",
+      "ejemplo": "I'm ready."
+    },
+    {
+      "palabra": "gun",
+      "tipo": "sust.",
+      "es": "pistola",
+      "ejemplo": "He had a gun."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

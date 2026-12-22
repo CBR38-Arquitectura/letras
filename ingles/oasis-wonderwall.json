@@ -1,0 +1,40 @@
+{
+  "artista": "Oasis",
+  "cancion": "Wonderwall",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "today is gonna be the day",
+      "significado": "hoy va a ser el día"
+    },
+    {
+      "frase": "maybe you're gonna be the one that saves me",
+      "significado": "quizá seas tú quien me salve"
+    },
+    {
+      "frase": "by now",
+      "significado": "a estas alturas"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "wonderwall",
+      "tipo": "sust.",
+      "es": "(inventado) un muro de maravillas, alguien que te salva",
+      "ejemplo": "You're my wonderwall."
+    },
+    {
+      "palabra": "winding",
+      "tipo": "adj.",
+      "es": "sinuoso",
+      "ejemplo": "winding roads"
+    },
+    {
+      "palabra": "blinding",
+      "tipo": "adj.",
+      "es": "cegador",
+      "ejemplo": "blinding lights"
+    }
+  ],
+  "traducciones": {}
+}

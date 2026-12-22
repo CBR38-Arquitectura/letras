@@ -1,0 +1,39 @@
+{
+  "artista": "Beyoncé",
+  "cancion": "Texas Hold 'Em",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "Texas hold 'em",
+      "significado": "Texas hold'em (póquer)",
+      "nota": "Variante de póquer."
+    },
+    {
+      "frase": "this ain't Texas",
+      "significado": "esto no es Texas",
+      "nota": "'ain't' = isn't."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "hold",
+      "tipo": "verbo",
+      "es": "agarrar",
+      "ejemplo": "Hold on."
+    },
+    {
+      "palabra": "dance",
+      "tipo": "verbo",
+      "es": "bailar",
+      "ejemplo": "Let's dance."
+    },
+    {
+      "palabra": "whiskey",
+      "tipo": "sust.",
+      "es": "whisky",
+      "ejemplo": "A shot of whiskey."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

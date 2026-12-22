@@ -1,0 +1,41 @@
+{
+  "artista": "The Killers",
+  "cancion": "Somebody Told Me",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "somebody told me",
+      "significado": "alguien me dijo"
+    },
+    {
+      "frase": "you had a boyfriend",
+      "significado": "tenías novio"
+    },
+    {
+      "frase": "who looked like a girlfriend",
+      "significado": "que parecía una novia",
+      "nota": "'look like' = parecerse a."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "boyfriend",
+      "tipo": "sust.",
+      "es": "novio",
+      "ejemplo": "my boyfriend"
+    },
+    {
+      "palabra": "rush",
+      "tipo": "sust.",
+      "es": "prisa, subidón",
+      "ejemplo": "a rush"
+    },
+    {
+      "palabra": "heaven",
+      "tipo": "sust.",
+      "es": "cielo",
+      "ejemplo": "heaven ain't close"
+    }
+  ],
+  "traducciones": {}
+}

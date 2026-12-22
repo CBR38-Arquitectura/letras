@@ -1,0 +1,39 @@
+{
+  "artista": "Dio",
+  "cancion": "Holy Diver",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "holy diver",
+      "significado": "buceador sagrado",
+      "nota": "Imagen religiosa."
+    },
+    {
+      "frase": "ride the tiger",
+      "significado": "montar al tigre",
+      "nota": "Arriesgarse con algo peligroso."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "diver",
+      "tipo": "sust.",
+      "es": "buceador",
+      "ejemplo": "A deep-sea diver."
+    },
+    {
+      "palabra": "tiger",
+      "tipo": "sust.",
+      "es": "tigre",
+      "ejemplo": "A wild tiger."
+    },
+    {
+      "palabra": "midnight",
+      "tipo": "sust.",
+      "es": "medianoche",
+      "ejemplo": "After midnight."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

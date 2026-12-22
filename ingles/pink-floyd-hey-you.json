@@ -1,0 +1,39 @@
+{
+  "artista": "Pink Floyd",
+  "cancion": "Hey You",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "hey you",
+      "significado": "eh, tú",
+      "nota": "Llamada de atención."
+    },
+    {
+      "frase": "together we stand, divided we fall",
+      "significado": "unidos resistimos, divididos caemos",
+      "nota": "Lema clásico."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "wall",
+      "tipo": "sust.",
+      "es": "muro",
+      "ejemplo": "Behind the wall."
+    },
+    {
+      "palabra": "cold",
+      "tipo": "adj.",
+      "es": "frío",
+      "ejemplo": "Out in the cold."
+    },
+    {
+      "palabra": "help",
+      "tipo": "verbo",
+      "es": "ayudar",
+      "ejemplo": "Help me."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

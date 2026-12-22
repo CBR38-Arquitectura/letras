@@ -1,0 +1,36 @@
+{
+  "artista": "Pearl Jam",
+  "cancion": "Alive",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "I'm still alive",
+      "significado": "sigo vivo"
+    },
+    {
+      "frase": "son, she said, have I got a little story for you",
+      "significado": "hijo, me dijo, tengo una historia para ti"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "alive",
+      "tipo": "adj.",
+      "es": "vivo",
+      "ejemplo": "still alive"
+    },
+    {
+      "palabra": "story",
+      "tipo": "sust.",
+      "es": "historia",
+      "ejemplo": "a little story"
+    },
+    {
+      "palabra": "father",
+      "tipo": "sust.",
+      "es": "padre",
+      "ejemplo": "your real father"
+    }
+  ],
+  "traducciones": {}
+}

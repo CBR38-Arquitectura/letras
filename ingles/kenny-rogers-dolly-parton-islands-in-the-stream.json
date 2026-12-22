@@ -1,0 +1,39 @@
+{
+  "artista": "Kenny Rogers & Dolly Parton",
+  "cancion": "Islands in the Stream",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "islands in the stream",
+      "significado": "islas en la corriente",
+      "nota": "'stream' = corriente."
+    },
+    {
+      "frase": "sail away with me",
+      "significado": "navega conmigo",
+      "nota": "'sail away' = zarpar."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "stream",
+      "tipo": "sust.",
+      "es": "corriente, arroyo",
+      "ejemplo": "A small stream."
+    },
+    {
+      "palabra": "sail",
+      "tipo": "verbo",
+      "es": "navegar",
+      "ejemplo": "Sail away."
+    },
+    {
+      "palabra": "tender",
+      "tipo": "adj.",
+      "es": "tierno",
+      "ejemplo": "Tender love."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

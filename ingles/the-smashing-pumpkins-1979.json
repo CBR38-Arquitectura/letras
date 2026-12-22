@@ -1,0 +1,44 @@
+{
+  "artista": "The Smashing Pumpkins",
+  "cancion": "1979",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "shakedown 1979",
+      "significado": "el lío de 1979",
+      "nota": "'shakedown' = sacudida, alboroto."
+    },
+    {
+      "frase": "we don't know where our bones will rest",
+      "significado": "no sabemos dónde descansarán nuestros huesos",
+      "nota": "'rest' = descansar."
+    },
+    {
+      "frase": "faster than the speed of sound",
+      "significado": "más rápido que la velocidad del sonido",
+      "nota": "Comparativo 'faster than'."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "bones",
+      "tipo": "sust.",
+      "es": "huesos",
+      "ejemplo": "He broke two bones."
+    },
+    {
+      "palabra": "dust",
+      "tipo": "sust.",
+      "es": "polvo",
+      "ejemplo": "Dust in the wind."
+    },
+    {
+      "palabra": "speed",
+      "tipo": "sust.",
+      "es": "velocidad",
+      "ejemplo": "At full speed."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

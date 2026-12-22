@@ -1,0 +1,41 @@
+{
+  "artista": "Led Zeppelin",
+  "cancion": "Stairway to Heaven",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "buying a stairway to heaven",
+      "significado": "comprando una escalera al cielo"
+    },
+    {
+      "frase": "all that glitters is gold",
+      "significado": "todo lo que brilla es oro",
+      "nota": "Contra el refrán 'all that glitters is not gold'."
+    },
+    {
+      "frase": "there's still time to change the road you're on",
+      "significado": "aún hay tiempo de cambiar de camino"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "stairway",
+      "tipo": "sust.",
+      "es": "escalera",
+      "ejemplo": "a stairway to heaven"
+    },
+    {
+      "palabra": "glitter",
+      "tipo": "verbo",
+      "es": "brillar, relucir",
+      "ejemplo": "All that glitters…"
+    },
+    {
+      "palabra": "whisper",
+      "tipo": "sust.",
+      "es": "susurro",
+      "ejemplo": "a whisper"
+    }
+  ],
+  "traducciones": {}
+}

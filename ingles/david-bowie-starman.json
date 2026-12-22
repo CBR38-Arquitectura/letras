@@ -1,0 +1,44 @@
+{
+  "artista": "David Bowie",
+  "cancion": "Starman",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "there's a starman waiting in the sky",
+      "significado": "hay un hombre de las estrellas esperando en el cielo",
+      "nota": "'there's + sujeto + -ing'."
+    },
+    {
+      "frase": "he'd like to come and meet us",
+      "significado": "le gustaría venir a conocernos",
+      "nota": "'would like to' = gustaría."
+    },
+    {
+      "frase": "let all the children boogie",
+      "significado": "deja que todos los niños bailen",
+      "nota": "'let + persona + verbo'."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "sky",
+      "tipo": "sust.",
+      "es": "cielo",
+      "ejemplo": "The sky is blue."
+    },
+    {
+      "palabra": "radio",
+      "tipo": "sust.",
+      "es": "radio",
+      "ejemplo": "Turn on the radio."
+    },
+    {
+      "palabra": "boogie",
+      "tipo": "verbo",
+      "es": "bailar (coloquial)",
+      "ejemplo": "Let's boogie."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

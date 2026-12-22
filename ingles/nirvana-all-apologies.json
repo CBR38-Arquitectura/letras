@@ -1,0 +1,39 @@
+{
+  "artista": "Nirvana",
+  "cancion": "All Apologies",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "all apologies",
+      "significado": "todas mis disculpas",
+      "nota": "Fórmula para pedir perdón."
+    },
+    {
+      "frase": "what else should I be",
+      "significado": "¿qué más debería ser?",
+      "nota": "'should' = debería."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "apology",
+      "tipo": "sust.",
+      "es": "disculpa",
+      "ejemplo": "Accept my apology."
+    },
+    {
+      "palabra": "sun",
+      "tipo": "sust.",
+      "es": "sol",
+      "ejemplo": "In the sun."
+    },
+    {
+      "palabra": "married",
+      "tipo": "adj.",
+      "es": "casado",
+      "ejemplo": "Married, buried."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

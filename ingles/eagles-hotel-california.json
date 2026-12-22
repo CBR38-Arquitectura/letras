@@ -1,0 +1,41 @@
+{
+  "artista": "Eagles",
+  "cancion": "Hotel California",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "welcome to the Hotel California",
+      "significado": "bienvenidos al Hotel California"
+    },
+    {
+      "frase": "you can check out any time you like",
+      "significado": "puedes dejar la habitación cuando quieras",
+      "nota": "'check out' = dejar el hotel."
+    },
+    {
+      "frase": "but you can never leave",
+      "significado": "pero nunca puedes irte"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "shimmering",
+      "tipo": "adj.",
+      "es": "reluciente, trémulo",
+      "ejemplo": "a shimmering light"
+    },
+    {
+      "palabra": "ceiling",
+      "tipo": "sust.",
+      "es": "techo",
+      "ejemplo": "mirrors on the ceiling"
+    },
+    {
+      "palabra": "prisoner",
+      "tipo": "sust.",
+      "es": "prisionero",
+      "ejemplo": "prisoners here of our own device"
+    }
+  ],
+  "traducciones": {}
+}

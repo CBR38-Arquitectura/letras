@@ -1,0 +1,40 @@
+{
+  "artista": "Oasis",
+  "cancion": "Don't Look Back in Anger",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "don't look back in anger",
+      "significado": "no mires atrás con rabia"
+    },
+    {
+      "frase": "so Sally can wait",
+      "significado": "así que Sally puede esperar"
+    },
+    {
+      "frase": "I heard you say",
+      "significado": "te oí decir"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "anger",
+      "tipo": "sust.",
+      "es": "ira, rabia",
+      "ejemplo": "full of anger"
+    },
+    {
+      "palabra": "revolution",
+      "tipo": "sust.",
+      "es": "revolución",
+      "ejemplo": "start a revolution"
+    },
+    {
+      "palabra": "bed",
+      "tipo": "sust.",
+      "es": "cama",
+      "ejemplo": "from my bed"
+    }
+  ],
+  "traducciones": {}
+}

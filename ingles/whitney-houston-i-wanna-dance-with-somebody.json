@@ -1,0 +1,41 @@
+{
+  "artista": "Whitney Houston",
+  "cancion": "I Wanna Dance with Somebody",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "I wanna dance with somebody",
+      "significado": "quiero bailar con alguien",
+      "nota": "'wanna' = want to (informal)."
+    },
+    {
+      "frase": "who loves me",
+      "significado": "que me quiera"
+    },
+    {
+      "frase": "feel the heat",
+      "significado": "sentir el calor"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "lonely",
+      "tipo": "adj.",
+      "es": "solo, solitario",
+      "ejemplo": "I feel lonely at night."
+    },
+    {
+      "palabra": "clock",
+      "tipo": "sust.",
+      "es": "reloj (de pared)",
+      "ejemplo": "The clock strikes the hour."
+    },
+    {
+      "palabra": "heat",
+      "tipo": "sust.",
+      "es": "calor",
+      "ejemplo": "Feel the heat."
+    }
+  ],
+  "traducciones": {}
+}

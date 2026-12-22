@@ -1,0 +1,40 @@
+{
+  "artista": "The Beatles",
+  "cancion": "Hey Jude",
+  "nivel": "A2",
+  "expresiones": [
+    {
+      "frase": "don't make it bad",
+      "significado": "no lo empeores"
+    },
+    {
+      "frase": "take a sad song and make it better",
+      "significado": "coge una canción triste y mejórala"
+    },
+    {
+      "frase": "let her into your heart",
+      "significado": "déjala entrar en tu corazón"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "afraid",
+      "tipo": "adj.",
+      "es": "asustado",
+      "ejemplo": "Don't be afraid."
+    },
+    {
+      "palabra": "shoulders",
+      "tipo": "sust.",
+      "es": "hombros",
+      "ejemplo": "the world upon your shoulders"
+    },
+    {
+      "palabra": "begin",
+      "tipo": "verbo",
+      "es": "empezar",
+      "ejemplo": "Then you can start to make it better."
+    }
+  ],
+  "traducciones": {}
+}

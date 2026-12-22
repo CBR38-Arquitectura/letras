@@ -1,0 +1,21 @@
+{
+  "artista": "Queen",
+  "cancion": "Bohemian Rhapsody",
+  "nivel": "B1-B2",
+  "expresiones": [
+    {"frase": "easy come, easy go", "significado": "lo que fácil viene, fácil se va; me da igual lo que pase", "nota": "Expresión fija muy común para restar importancia a algo."},
+    {"frase": "any way the wind blows", "significado": "sople el viento como sople; pase lo que pase", "nota": "'any way' = de cualquier manera."},
+    {"frase": "no escape from reality", "significado": "no hay forma de escapar de la realidad", "nota": "'escape from' + sustantivo."},
+    {"frase": "spare him his life", "significado": "perdonadle la vida", "nota": "'to spare someone something' = ahorrarle o librarle de algo."},
+    {"frase": "nothing really matters", "significado": "nada importa de verdad", "nota": "'to matter' = importar; ojo, no es 'materia'."}
+  ],
+  "vocabulario": [
+    {"palabra": "landslide", "tipo": "sust.", "es": "corrimiento de tierras", "ejemplo": "The road was closed after a landslide."},
+    {"palabra": "trigger", "tipo": "sust.", "es": "gatillo; (verbo) desencadenar", "ejemplo": "Stress can trigger a headache."},
+    {"palabra": "shiver", "tipo": "sust./verbo", "es": "escalofrío; temblar", "ejemplo": "It sends shivers down my spine."},
+    {"palabra": "spine", "tipo": "sust.", "es": "columna vertebral", "ejemplo": "Keep your spine straight."},
+    {"palabra": "carry on", "tipo": "phrasal verb", "es": "seguir, continuar", "ejemplo": "Carry on, I'm listening."},
+    {"palabra": "aching", "tipo": "adj.", "es": "dolorido", "ejemplo": "My body is aching after the gym."}
+  ],
+  "traducciones": {}
+}

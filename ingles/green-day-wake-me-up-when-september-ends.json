@@ -1,0 +1,41 @@
+{
+  "artista": "Green Day",
+  "cancion": "Wake Me Up When September Ends",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "wake me up when September ends",
+      "significado": "despiértame cuando acabe septiembre",
+      "nota": "'wake up' = despertar."
+    },
+    {
+      "frase": "summer has come and passed",
+      "significado": "el verano llegó y se fue"
+    },
+    {
+      "frase": "the innocent can never last",
+      "significado": "lo inocente nunca puede durar"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "last",
+      "tipo": "verbo",
+      "es": "durar",
+      "ejemplo": "It won't last."
+    },
+    {
+      "palabra": "innocent",
+      "tipo": "adj.",
+      "es": "inocente",
+      "ejemplo": "an innocent man"
+    },
+    {
+      "palabra": "rain",
+      "tipo": "sust.",
+      "es": "lluvia",
+      "ejemplo": "here comes the rain again"
+    }
+  ],
+  "traducciones": {}
+}

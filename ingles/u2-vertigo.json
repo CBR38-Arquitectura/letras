@@ -1,0 +1,39 @@
+{
+  "artista": "U2",
+  "cancion": "Vertigo",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "hello, hello",
+      "significado": "hola, hola",
+      "nota": "Hola en español, en el original."
+    },
+    {
+      "frase": "I'm at a place called Vertigo",
+      "significado": "estoy en un sitio llamado Vértigo",
+      "nota": "'called' = llamado."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "vertigo",
+      "tipo": "sust.",
+      "es": "vértigo",
+      "ejemplo": "I get vertigo."
+    },
+    {
+      "palabra": "lights",
+      "tipo": "sust.",
+      "es": "luces",
+      "ejemplo": "Bright lights."
+    },
+    {
+      "palabra": "feel",
+      "tipo": "verbo",
+      "es": "sentir",
+      "ejemplo": "Feel the beat."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

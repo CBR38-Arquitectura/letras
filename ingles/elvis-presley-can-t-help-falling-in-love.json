@@ -1,0 +1,42 @@
+{
+  "artista": "Elvis Presley",
+  "cancion": "Can't Help Falling in Love",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "can't help falling in love",
+      "significado": "no puedo evitar enamorarme",
+      "nota": "'can't help' + -ing = no poder evitar."
+    },
+    {
+      "frase": "wise men say",
+      "significado": "los sabios dicen"
+    },
+    {
+      "frase": "only fools rush in",
+      "significado": "solo los tontos se precipitan",
+      "nota": "'rush in' = lanzarse sin pensar."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "fool",
+      "tipo": "sust.",
+      "es": "tonto",
+      "ejemplo": "Don't be a fool."
+    },
+    {
+      "palabra": "river",
+      "tipo": "sust.",
+      "es": "río",
+      "ejemplo": "like a river flows"
+    },
+    {
+      "palabra": "surely",
+      "tipo": "adv.",
+      "es": "seguramente, con certeza",
+      "ejemplo": "Surely you know."
+    }
+  ],
+  "traducciones": {}
+}

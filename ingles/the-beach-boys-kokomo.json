@@ -1,0 +1,39 @@
+{
+  "artista": "The Beach Boys",
+  "cancion": "Kokomo",
+  "nivel": "A2",
+  "expresiones": [
+    {
+      "frase": "off the Florida Keys",
+      "significado": "frente a los cayos de Florida",
+      "nota": "'off' = frente a la costa de."
+    },
+    {
+      "frase": "take it slow",
+      "significado": "tomárselo con calma",
+      "nota": "Sin prisas."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "island",
+      "tipo": "sust.",
+      "es": "isla",
+      "ejemplo": "A tropical island."
+    },
+    {
+      "palabra": "tan",
+      "tipo": "sust.",
+      "es": "bronceado",
+      "ejemplo": "A golden tan."
+    },
+    {
+      "palabra": "bodies",
+      "tipo": "sust.",
+      "es": "cuerpos",
+      "ejemplo": "Bodies in the sand."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

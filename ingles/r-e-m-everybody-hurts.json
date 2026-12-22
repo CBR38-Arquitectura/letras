@@ -1,0 +1,40 @@
+{
+  "artista": "R.E.M.",
+  "cancion": "Everybody Hurts",
+  "nivel": "A2",
+  "expresiones": [
+    {
+      "frase": "everybody hurts",
+      "significado": "todo el mundo sufre"
+    },
+    {
+      "frase": "hold on",
+      "significado": "aguanta"
+    },
+    {
+      "frase": "you're not alone",
+      "significado": "no estás solo"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "hurt",
+      "tipo": "verbo",
+      "es": "doler, sufrir",
+      "ejemplo": "It hurts."
+    },
+    {
+      "palabra": "alone",
+      "tipo": "adj.",
+      "es": "solo",
+      "ejemplo": "Don't be alone."
+    },
+    {
+      "palabra": "comfort",
+      "tipo": "verbo",
+      "es": "consolar",
+      "ejemplo": "Take comfort in your friends."
+    }
+  ],
+  "traducciones": {}
+}

@@ -1,0 +1,47 @@
+{
+  "artista": "John Legend",
+  "cancion": "All of Me",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "all of me loves all of you",
+      "significado": "todo mi ser ama todo de ti"
+    },
+    {
+      "frase": "give your all to me",
+      "significado": "dámelo todo, entrégate a mí",
+      "nota": "'give your all' = darlo todo."
+    },
+    {
+      "frase": "I'll give my all to you",
+      "significado": "te lo daré todo"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "curves",
+      "tipo": "sust.",
+      "es": "curvas",
+      "ejemplo": "I love the curves of the road."
+    },
+    {
+      "palabra": "edges",
+      "tipo": "sust.",
+      "es": "bordes, aristas",
+      "ejemplo": "Careful, the edges are sharp."
+    },
+    {
+      "palabra": "perfect imperfections",
+      "tipo": "expr.",
+      "es": "imperfecciones perfectas",
+      "ejemplo": "Love your perfect imperfections."
+    },
+    {
+      "palabra": "dizzy",
+      "tipo": "adj.",
+      "es": "mareado",
+      "ejemplo": "I feel dizzy."
+    }
+  ],
+  "traducciones": {}
+}

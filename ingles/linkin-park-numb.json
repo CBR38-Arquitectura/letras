@@ -1,0 +1,41 @@
+{
+  "artista": "Linkin Park",
+  "cancion": "Numb",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "I've become so numb",
+      "significado": "me he vuelto tan insensible"
+    },
+    {
+      "frase": "I can't feel you there",
+      "significado": "no te siento ahí"
+    },
+    {
+      "frase": "tired of being what you want me to be",
+      "significado": "harto de ser lo que tú quieres que sea",
+      "nota": "'be tired of' + -ing = estar harto de."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "numb",
+      "tipo": "adj.",
+      "es": "entumecido, insensible",
+      "ejemplo": "My fingers are numb."
+    },
+    {
+      "palabra": "tired",
+      "tipo": "adj.",
+      "es": "cansado, harto",
+      "ejemplo": "I'm tired of waiting."
+    },
+    {
+      "palabra": "undertow",
+      "tipo": "sust.",
+      "es": "resaca (del mar), corriente de fondo",
+      "ejemplo": "caught in the undertow"
+    }
+  ],
+  "traducciones": {}
+}

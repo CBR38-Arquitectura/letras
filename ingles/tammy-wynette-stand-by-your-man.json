@@ -1,0 +1,39 @@
+{
+  "artista": "Tammy Wynette",
+  "cancion": "Stand by Your Man",
+  "nivel": "A2",
+  "expresiones": [
+    {
+      "frase": "stand by your man",
+      "significado": "apoya a tu hombre",
+      "nota": "'stand by' = apoyar."
+    },
+    {
+      "frase": "sometimes it's hard",
+      "significado": "a veces es difícil",
+      "nota": "'sometimes' = a veces."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "hard",
+      "tipo": "adj.",
+      "es": "difícil",
+      "ejemplo": "A hard day."
+    },
+    {
+      "palabra": "arms",
+      "tipo": "sust.",
+      "es": "brazos",
+      "ejemplo": "Open arms."
+    },
+    {
+      "palabra": "proud",
+      "tipo": "adj.",
+      "es": "orgulloso",
+      "ejemplo": "Be proud."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

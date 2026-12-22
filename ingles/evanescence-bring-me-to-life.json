@@ -1,0 +1,40 @@
+{
+  "artista": "Evanescence",
+  "cancion": "Bring Me to Life",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "wake me up inside",
+      "significado": "despiértame por dentro"
+    },
+    {
+      "frase": "bring me to life",
+      "significado": "devuélveme a la vida"
+    },
+    {
+      "frase": "call my name and save me from the dark",
+      "significado": "di mi nombre y sálvame de la oscuridad"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "inside",
+      "tipo": "adv.",
+      "es": "dentro",
+      "ejemplo": "inside me"
+    },
+    {
+      "palabra": "dark",
+      "tipo": "sust.",
+      "es": "oscuridad",
+      "ejemplo": "afraid of the dark"
+    },
+    {
+      "palabra": "frozen",
+      "tipo": "adj.",
+      "es": "congelado",
+      "ejemplo": "frozen inside"
+    }
+  ],
+  "traducciones": {}
+}

@@ -1,0 +1,39 @@
+{
+  "artista": "Green Day",
+  "cancion": "21 Guns",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "throw up your arms",
+      "significado": "levanta los brazos",
+      "nota": "Aquí: rendirse."
+    },
+    {
+      "frase": "lay down your arms",
+      "significado": "depón las armas",
+      "nota": "'arms' = armas."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "guns",
+      "tipo": "sust.",
+      "es": "armas de fuego",
+      "ejemplo": "Twenty-one guns."
+    },
+    {
+      "palabra": "surrender",
+      "tipo": "verbo",
+      "es": "rendirse",
+      "ejemplo": "Never surrender."
+    },
+    {
+      "palabra": "pride",
+      "tipo": "sust.",
+      "es": "orgullo",
+      "ejemplo": "Swallow your pride."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

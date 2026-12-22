@@ -1,0 +1,39 @@
+{
+  "artista": "Pink Floyd",
+  "cancion": "Time",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "kill time",
+      "significado": "matar el tiempo",
+      "nota": "Pasar el rato sin hacer nada útil."
+    },
+    {
+      "frase": "run to catch up",
+      "significado": "correr para alcanzar",
+      "nota": "'catch up' = ponerse al día."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "ticking",
+      "tipo": "adj.",
+      "es": "que hace tictac",
+      "ejemplo": "A ticking clock."
+    },
+    {
+      "palabra": "shorter",
+      "tipo": "adj.",
+      "es": "más corto",
+      "ejemplo": "Shorter days."
+    },
+    {
+      "palabra": "waste",
+      "tipo": "verbo",
+      "es": "desperdiciar",
+      "ejemplo": "Waste time."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

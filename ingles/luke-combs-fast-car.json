@@ -1,0 +1,39 @@
+{
+  "artista": "Luke Combs",
+  "cancion": "Fast Car",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "you got a fast car",
+      "significado": "tienes un coche rápido",
+      "nota": "'got' = tienes (informal)."
+    },
+    {
+      "frase": "I had a feeling",
+      "significado": "tenía la sensación",
+      "nota": "'have a feeling'."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "plan",
+      "tipo": "sust.",
+      "es": "plan",
+      "ejemplo": "A plan."
+    },
+    {
+      "palabra": "checkout",
+      "tipo": "sust.",
+      "es": "caja (supermercado)",
+      "ejemplo": "Work at the checkout."
+    },
+    {
+      "palabra": "shelter",
+      "tipo": "sust.",
+      "es": "refugio",
+      "ejemplo": "A homeless shelter."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

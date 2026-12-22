@@ -1,0 +1,39 @@
+{
+  "artista": "Shania Twain",
+  "cancion": "You're Still the One",
+  "nivel": "A2",
+  "expresiones": [
+    {
+      "frase": "you're still the one",
+      "significado": "sigues siendo el único",
+      "nota": "'still' = todavía."
+    },
+    {
+      "frase": "look how far we've come",
+      "significado": "mira lo lejos que hemos llegado",
+      "nota": "'how far'."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "still",
+      "tipo": "adv.",
+      "es": "todavía",
+      "ejemplo": "Still here."
+    },
+    {
+      "palabra": "run",
+      "tipo": "verbo",
+      "es": "correr",
+      "ejemplo": "Run to you."
+    },
+    {
+      "palabra": "kiss",
+      "tipo": "verbo",
+      "es": "besar",
+      "ejemplo": "Kiss goodnight."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

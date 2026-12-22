@@ -1,0 +1,39 @@
+{
+  "artista": "James Arthur",
+  "cancion": "Say You Won't Let Go",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "say you won't let go",
+      "significado": "di que no me soltarás",
+      "nota": "'let go' = soltar."
+    },
+    {
+      "frase": "I'm gonna love you",
+      "significado": "te voy a querer",
+      "nota": "'gonna' = going to."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "hold",
+      "tipo": "verbo",
+      "es": "abrazar, sujetar",
+      "ejemplo": "Hold my hand."
+    },
+    {
+      "palabra": "grey",
+      "tipo": "adj.",
+      "es": "canoso, gris",
+      "ejemplo": "Grey hair."
+    },
+    {
+      "palabra": "bed",
+      "tipo": "sust.",
+      "es": "cama",
+      "ejemplo": "In bed."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

@@ -1,0 +1,40 @@
+{
+  "artista": "Michael Jackson",
+  "cancion": "Heal the World",
+  "nivel": "A2",
+  "expresiones": [
+    {
+      "frase": "heal the world",
+      "significado": "cura el mundo"
+    },
+    {
+      "frase": "make it a better place",
+      "significado": "hazlo un lugar mejor"
+    },
+    {
+      "frase": "for you and for me",
+      "significado": "para ti y para mí"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "heal",
+      "tipo": "verbo",
+      "es": "curar",
+      "ejemplo": "Heal the world."
+    },
+    {
+      "palabra": "human race",
+      "tipo": "sust.",
+      "es": "la raza humana",
+      "ejemplo": "the entire human race"
+    },
+    {
+      "palabra": "dying",
+      "tipo": "adj.",
+      "es": "muriendo",
+      "ejemplo": "There are people dying."
+    }
+  ],
+  "traducciones": {}
+}

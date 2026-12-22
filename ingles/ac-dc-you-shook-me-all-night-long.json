@@ -1,0 +1,37 @@
+{
+  "artista": "AC/DC",
+  "cancion": "You Shook Me All Night Long",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "you shook me all night long",
+      "significado": "me hiciste vibrar toda la noche",
+      "nota": "'shook' = pasado de 'shake'."
+    },
+    {
+      "frase": "knocking me out",
+      "significado": "dejándome KO"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "shake",
+      "tipo": "verbo",
+      "es": "sacudir (shook, shaken)",
+      "ejemplo": "Shake it."
+    },
+    {
+      "palabra": "engine",
+      "tipo": "sust.",
+      "es": "motor",
+      "ejemplo": "a clean engine"
+    },
+    {
+      "palabra": "knock out",
+      "tipo": "phrasal verb",
+      "es": "dejar fuera de combate",
+      "ejemplo": "It knocked me out."
+    }
+  ],
+  "traducciones": {}
+}

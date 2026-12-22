@@ -1,0 +1,39 @@
+{
+  "artista": "Johnny Cash",
+  "cancion": "Ring of Fire",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "ring of fire",
+      "significado": "anillo de fuego",
+      "nota": "Metáfora del amor ardiente."
+    },
+    {
+      "frase": "I fell into",
+      "significado": "caí en",
+      "nota": "Pasado de 'fall'."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "ring",
+      "tipo": "sust.",
+      "es": "anillo, círculo",
+      "ejemplo": "A gold ring."
+    },
+    {
+      "palabra": "flames",
+      "tipo": "sust.",
+      "es": "llamas",
+      "ejemplo": "Higher flames."
+    },
+    {
+      "palabra": "burn",
+      "tipo": "verbo",
+      "es": "arder",
+      "ejemplo": "It burns."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

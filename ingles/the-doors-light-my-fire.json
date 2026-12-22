@@ -1,0 +1,44 @@
+{
+  "artista": "The Doors",
+  "cancion": "Light My Fire",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "light my fire",
+      "significado": "enciende mi fuego",
+      "nota": "Metáfora de la pasión."
+    },
+    {
+      "frase": "it would be untrue",
+      "significado": "sería falso",
+      "nota": "'untrue' = falso, no cierto."
+    },
+    {
+      "frase": "set the night on fire",
+      "significado": "incendiar la noche",
+      "nota": "'set on fire' = prender fuego."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "fire",
+      "tipo": "sust.",
+      "es": "fuego",
+      "ejemplo": "The fire is warm."
+    },
+    {
+      "palabra": "liar",
+      "tipo": "sust.",
+      "es": "mentiroso",
+      "ejemplo": "Don't call me a liar."
+    },
+    {
+      "palabra": "wallow",
+      "tipo": "verbo",
+      "es": "revolcarse",
+      "ejemplo": "Don't wallow in self-pity."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

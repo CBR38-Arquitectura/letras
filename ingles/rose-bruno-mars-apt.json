@@ -1,0 +1,30 @@
+{
+  "artista": "ROSÉ & Bruno Mars",
+  "cancion": "APT.",
+  "nivel": "A2",
+  "expresiones": [
+    {
+      "frase": "apateu",
+      "significado": "'apartment' en pronunciación coreana: es un juego de beber."
+    },
+    {
+      "frase": "kissy face",
+      "significado": "carita de beso"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "apartment",
+      "tipo": "sust.",
+      "es": "piso, apartamento",
+      "ejemplo": "We rent an apartment."
+    },
+    {
+      "palabra": "game",
+      "tipo": "sust.",
+      "es": "juego",
+      "ejemplo": "a drinking game"
+    }
+  ],
+  "traducciones": {}
+}

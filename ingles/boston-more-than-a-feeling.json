@@ -1,0 +1,44 @@
+{
+  "artista": "Boston",
+  "cancion": "More Than a Feeling",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "more than a feeling",
+      "significado": "más que un sentimiento",
+      "nota": "'more than' = más que."
+    },
+    {
+      "frase": "I looked out this morning",
+      "significado": "esta mañana miré por la ventana",
+      "nota": "'look out' = mirar afuera."
+    },
+    {
+      "frase": "I begin dreaming",
+      "significado": "empiezo a soñar",
+      "nota": "'begin + -ing'."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "feeling",
+      "tipo": "sust.",
+      "es": "sentimiento",
+      "ejemplo": "I have a good feeling."
+    },
+    {
+      "palabra": "sun",
+      "tipo": "sust.",
+      "es": "sol",
+      "ejemplo": "The sun is shining."
+    },
+    {
+      "palabra": "song",
+      "tipo": "sust.",
+      "es": "canción",
+      "ejemplo": "I love this song."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

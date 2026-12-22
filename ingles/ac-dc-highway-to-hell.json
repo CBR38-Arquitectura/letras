@@ -1,0 +1,40 @@
+{
+  "artista": "AC/DC",
+  "cancion": "Highway to Hell",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "highway to hell",
+      "significado": "autopista al infierno"
+    },
+    {
+      "frase": "living easy, living free",
+      "significado": "viviendo fácil, viviendo libre"
+    },
+    {
+      "frase": "season ticket on a one-way ride",
+      "significado": "abono para un viaje solo de ida"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "one-way",
+      "tipo": "adj.",
+      "es": "solo de ida",
+      "ejemplo": "a one-way ticket"
+    },
+    {
+      "palabra": "hell",
+      "tipo": "sust.",
+      "es": "infierno",
+      "ejemplo": "Go to hell."
+    },
+    {
+      "palabra": "speed limit",
+      "tipo": "sust.",
+      "es": "límite de velocidad",
+      "ejemplo": "no speed limit"
+    }
+  ],
+  "traducciones": {}
+}

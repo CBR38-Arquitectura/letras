@@ -1,0 +1,39 @@
+{
+  "artista": "Bryan Adams",
+  "cancion": "(Everything I Do) I Do It for You",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "look into my eyes",
+      "significado": "mírame a los ojos",
+      "nota": "'look into' = mirar dentro."
+    },
+    {
+      "frase": "don't tell me it's not worth trying for",
+      "significado": "no me digas que no merece la pena",
+      "nota": "'be worth' = valer la pena."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "worth",
+      "tipo": "adj.",
+      "es": "que vale",
+      "ejemplo": "Worth it."
+    },
+    {
+      "palabra": "search",
+      "tipo": "verbo",
+      "es": "buscar",
+      "ejemplo": "Search your heart."
+    },
+    {
+      "palabra": "soul",
+      "tipo": "sust.",
+      "es": "alma",
+      "ejemplo": "Your soul."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

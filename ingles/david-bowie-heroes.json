@@ -1,0 +1,44 @@
+{
+  "artista": "David Bowie",
+  "cancion": "Heroes",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "we can be heroes",
+      "significado": "podemos ser héroes",
+      "nota": "'can' = posibilidad."
+    },
+    {
+      "frase": "just for one day",
+      "significado": "solo por un día",
+      "nota": "'just' = solo."
+    },
+    {
+      "frase": "nothing will keep us together",
+      "significado": "nada nos mantendrá juntos",
+      "nota": "'keep together' = mantener unidos."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "hero",
+      "tipo": "sust.",
+      "es": "héroe",
+      "ejemplo": "You are my hero."
+    },
+    {
+      "palabra": "king",
+      "tipo": "sust.",
+      "es": "rey",
+      "ejemplo": "The king and the queen."
+    },
+    {
+      "palabra": "wall",
+      "tipo": "sust.",
+      "es": "muro",
+      "ejemplo": "The Berlin Wall."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

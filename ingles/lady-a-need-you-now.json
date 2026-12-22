@@ -1,0 +1,39 @@
+{
+  "artista": "Lady A",
+  "cancion": "Need You Now",
+  "nivel": "A2",
+  "expresiones": [
+    {
+      "frase": "I need you now",
+      "significado": "te necesito ahora",
+      "nota": "Presente simple."
+    },
+    {
+      "frase": "a quarter after one",
+      "significado": "la una y cuarto",
+      "nota": "Hora en inglés."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "quarter",
+      "tipo": "sust.",
+      "es": "cuarto",
+      "ejemplo": "A quarter past."
+    },
+    {
+      "palabra": "drunk",
+      "tipo": "adj.",
+      "es": "borracho",
+      "ejemplo": "A little drunk."
+    },
+    {
+      "palabra": "door",
+      "tipo": "sust.",
+      "es": "puerta",
+      "ejemplo": "Stare at the door."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

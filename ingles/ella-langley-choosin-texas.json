@@ -1,0 +1,28 @@
+{
+  "artista": "Ella Langley",
+  "cancion": "Choosin' Texas",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "choosin' Texas",
+      "significado": "elegir Texas",
+      "nota": "'choosin'' = choosing."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "choose",
+      "tipo": "verbo",
+      "es": "elegir",
+      "ejemplo": "I chose you."
+    },
+    {
+      "palabra": "cowboy",
+      "tipo": "sust.",
+      "es": "vaquero",
+      "ejemplo": "a cowboy hat"
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

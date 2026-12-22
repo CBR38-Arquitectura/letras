@@ -1,0 +1,39 @@
+{
+  "artista": "King Diamond",
+  "cancion": "Welcome Home",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "welcome home",
+      "significado": "bienvenida a casa",
+      "nota": "Saludo."
+    },
+    {
+      "frase": "grandma",
+      "significado": "abuela",
+      "nota": "Diminutivo familiar."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "grandma",
+      "tipo": "sust.",
+      "es": "abuela",
+      "ejemplo": "Visit grandma."
+    },
+    {
+      "palabra": "chair",
+      "tipo": "sust.",
+      "es": "silla",
+      "ejemplo": "A rocking chair."
+    },
+    {
+      "palabra": "asylum",
+      "tipo": "sust.",
+      "es": "manicomio",
+      "ejemplo": "An old asylum."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

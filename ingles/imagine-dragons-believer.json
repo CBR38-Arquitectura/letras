@@ -1,0 +1,59 @@
+{
+  "artista": "Imagine Dragons",
+  "cancion": "Believer",
+  "nivel": "B1-B2",
+  "expresiones": [
+    {
+      "frase": "first things first",
+      "significado": "lo primero es lo primero",
+      "nota": "Para ordenar prioridades antes de empezar."
+    },
+    {
+      "frase": "on my mind",
+      "significado": "en la cabeza, lo que pienso",
+      "nota": "'What's on your mind?' = ¿en qué piensas?"
+    },
+    {
+      "frase": "holding on too tight",
+      "significado": "agarrándome demasiado fuerte",
+      "nota": "'hold on' = aferrarse, aguantar."
+    },
+    {
+      "frase": "break me down",
+      "significado": "hundirme, derrumbarme",
+      "nota": "'break down' también = averiarse o venirse abajo emocionalmente."
+    },
+    {
+      "frase": "build me up",
+      "significado": "levantarme, reconstruirme",
+      "nota": "Opuesto de 'break me down'."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "believer",
+      "tipo": "sust.",
+      "es": "creyente, alguien que cree",
+      "ejemplo": "I'm a believer in hard work."
+    },
+    {
+      "palabra": "pain",
+      "tipo": "sust.",
+      "es": "dolor",
+      "ejemplo": "No pain, no gain."
+    },
+    {
+      "palabra": "crowd",
+      "tipo": "sust.",
+      "es": "multitud",
+      "ejemplo": "The crowd went wild."
+    },
+    {
+      "palabra": "choking",
+      "tipo": "verbo",
+      "es": "ahogándose (choke)",
+      "ejemplo": "He was choking on a bone."
+    }
+  ],
+  "traducciones": {}
+}

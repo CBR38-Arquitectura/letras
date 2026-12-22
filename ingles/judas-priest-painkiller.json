@@ -1,0 +1,39 @@
+{
+  "artista": "Judas Priest",
+  "cancion": "Painkiller",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "faster than a bullet",
+      "significado": "más rápido que una bala",
+      "nota": "Comparativo."
+    },
+    {
+      "frase": "this is the painkiller",
+      "significado": "este es el analgésico",
+      "nota": "'painkiller' = calmante."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "painkiller",
+      "tipo": "sust.",
+      "es": "analgésico",
+      "ejemplo": "Take a painkiller."
+    },
+    {
+      "palabra": "bullet",
+      "tipo": "sust.",
+      "es": "bala",
+      "ejemplo": "A silver bullet."
+    },
+    {
+      "palabra": "planet",
+      "tipo": "sust.",
+      "es": "planeta",
+      "ejemplo": "Save the planet."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

@@ -1,0 +1,39 @@
+{
+  "artista": "The Beach Boys",
+  "cancion": "Fun, Fun, Fun",
+  "nivel": "A2",
+  "expresiones": [
+    {
+      "frase": "fun, fun, fun",
+      "significado": "diversión sin parar",
+      "nota": "'fun' = diversión (incontable)."
+    },
+    {
+      "frase": "till her daddy takes the T-Bird away",
+      "significado": "hasta que su padre le quite el coche",
+      "nota": "'take away' = quitar."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "daddy",
+      "tipo": "sust.",
+      "es": "papá",
+      "ejemplo": "Her daddy said no."
+    },
+    {
+      "palabra": "library",
+      "tipo": "sust.",
+      "es": "biblioteca",
+      "ejemplo": "Go to the library."
+    },
+    {
+      "palabra": "forgot",
+      "tipo": "verbo (pasado)",
+      "es": "olvidó",
+      "ejemplo": "She forgot it."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

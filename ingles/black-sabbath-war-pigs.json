@@ -1,0 +1,39 @@
+{
+  "artista": "Black Sabbath",
+  "cancion": "War Pigs",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "war pigs",
+      "significado": "cerdos de la guerra",
+      "nota": "Los que mandan a otros a la guerra."
+    },
+    {
+      "frase": "day of judgement",
+      "significado": "día del juicio",
+      "nota": "Juicio final."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "generals",
+      "tipo": "sust.",
+      "es": "generales",
+      "ejemplo": "Army generals."
+    },
+    {
+      "palabra": "masses",
+      "tipo": "sust.",
+      "es": "las masas",
+      "ejemplo": "The working masses."
+    },
+    {
+      "palabra": "sorcerer",
+      "tipo": "sust.",
+      "es": "hechicero",
+      "ejemplo": "An evil sorcerer."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

@@ -1,0 +1,43 @@
+{
+  "artista": "Adele",
+  "cancion": "Someone Like You",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "someone like you",
+      "significado": "alguien como tú",
+      "nota": "'like' aquí es preposición: como."
+    },
+    {
+      "frase": "never mind",
+      "significado": "no importa, déjalo",
+      "nota": "Muy usada en conversación."
+    },
+    {
+      "frase": "settled down",
+      "significado": "sentaste la cabeza, te asentaste",
+      "nota": "'settle down' = formar un hogar, calmarse."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "uninvited",
+      "tipo": "adj.",
+      "es": "sin invitación",
+      "ejemplo": "He showed up uninvited."
+    },
+    {
+      "palabra": "regret",
+      "tipo": "sust./verbo",
+      "es": "arrepentimiento; lamentar",
+      "ejemplo": "I have no regrets."
+    },
+    {
+      "palabra": "bittersweet",
+      "tipo": "adj.",
+      "es": "agridulce",
+      "ejemplo": "a bittersweet memory"
+    }
+  ],
+  "traducciones": {}
+}

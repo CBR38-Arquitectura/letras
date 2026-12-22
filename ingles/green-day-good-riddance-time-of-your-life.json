@@ -1,0 +1,40 @@
+{
+  "artista": "Green Day",
+  "cancion": "Good Riddance (Time of Your Life)",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "I hope you had the time of your life",
+      "significado": "espero que lo pasaras como nunca"
+    },
+    {
+      "frase": "it's something unpredictable",
+      "significado": "es algo impredecible"
+    },
+    {
+      "frase": "take the photographs and still frames in your mind",
+      "significado": "guarda las fotos y fotogramas en tu mente"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "good riddance",
+      "tipo": "expr.",
+      "es": "¡adiós y hasta nunca!",
+      "ejemplo": "Good riddance!"
+    },
+    {
+      "palabra": "unpredictable",
+      "tipo": "adj.",
+      "es": "impredecible",
+      "ejemplo": "The weather is unpredictable."
+    },
+    {
+      "palabra": "crossroad",
+      "tipo": "sust.",
+      "es": "encrucijada",
+      "ejemplo": "at a crossroad"
+    }
+  ],
+  "traducciones": {}
+}

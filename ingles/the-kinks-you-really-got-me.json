@@ -1,0 +1,44 @@
+{
+  "artista": "The Kinks",
+  "cancion": "You Really Got Me",
+  "nivel": "A2",
+  "expresiones": [
+    {
+      "frase": "you really got me",
+      "significado": "me tienes atrapado de verdad",
+      "nota": "'got me' = me has conquistado."
+    },
+    {
+      "frase": "I don't know what I'm doing",
+      "significado": "no sé lo que estoy haciendo",
+      "nota": "Presente continuo."
+    },
+    {
+      "frase": "so I can't sleep at night",
+      "significado": "así que no puedo dormir por la noche",
+      "nota": "'at night' = por la noche."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "really",
+      "tipo": "adv.",
+      "es": "de verdad, realmente",
+      "ejemplo": "I really like it."
+    },
+    {
+      "palabra": "sleep",
+      "tipo": "verbo",
+      "es": "dormir",
+      "ejemplo": "I can't sleep."
+    },
+    {
+      "palabra": "always",
+      "tipo": "adv.",
+      "es": "siempre",
+      "ejemplo": "She is always late."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

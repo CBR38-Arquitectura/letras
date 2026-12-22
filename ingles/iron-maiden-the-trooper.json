@@ -1,0 +1,44 @@
+{
+  "artista": "Iron Maiden",
+  "cancion": "The Trooper",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "you'll take my life",
+      "significado": "me quitarás la vida",
+      "nota": "'take someone's life' = matar."
+    },
+    {
+      "frase": "the bugle sounds",
+      "significado": "suena la corneta",
+      "nota": "'bugle' = corneta militar."
+    },
+    {
+      "frase": "as I plunge into",
+      "significado": "mientras me lanzo a",
+      "nota": "'plunge into' = zambullirse, lanzarse."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "trooper",
+      "tipo": "sust.",
+      "es": "soldado de caballería",
+      "ejemplo": "A brave trooper."
+    },
+    {
+      "palabra": "horse",
+      "tipo": "sust.",
+      "es": "caballo",
+      "ejemplo": "He rides a horse."
+    },
+    {
+      "palabra": "charge",
+      "tipo": "sust.",
+      "es": "carga (militar)",
+      "ejemplo": "The charge began."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

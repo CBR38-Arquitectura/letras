@@ -1,0 +1,39 @@
+{
+  "artista": "Aerosmith",
+  "cancion": "I Don't Want to Miss a Thing",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "I don't want to miss a thing",
+      "significado": "no quiero perderme nada",
+      "nota": "'miss' = perderse."
+    },
+    {
+      "frase": "I could stay awake",
+      "significado": "podría quedarme despierto",
+      "nota": "'stay awake' = no dormirse."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "awake",
+      "tipo": "adj.",
+      "es": "despierto",
+      "ejemplo": "Stay awake."
+    },
+    {
+      "palabra": "miss",
+      "tipo": "verbo",
+      "es": "perderse, echar de menos",
+      "ejemplo": "I miss you."
+    },
+    {
+      "palabra": "breathing",
+      "tipo": "sust.",
+      "es": "respiración",
+      "ejemplo": "Your breathing."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

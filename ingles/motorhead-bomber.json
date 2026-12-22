@@ -1,0 +1,39 @@
+{
+  "artista": "Motörhead",
+  "cancion": "Bomber",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "it's the bomber",
+      "significado": "es el bombardero",
+      "nota": "Avión de guerra."
+    },
+    {
+      "frase": "no need to wait",
+      "significado": "no hace falta esperar",
+      "nota": "'no need to' = no hace falta."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "bomber",
+      "tipo": "sust.",
+      "es": "bombardero",
+      "ejemplo": "A night bomber."
+    },
+    {
+      "palabra": "sky",
+      "tipo": "sust.",
+      "es": "cielo",
+      "ejemplo": "In the sky."
+    },
+    {
+      "palabra": "fire",
+      "tipo": "verbo",
+      "es": "disparar",
+      "ejemplo": "Fire the guns."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

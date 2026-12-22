@@ -1,0 +1,40 @@
+{
+  "artista": "The Killers",
+  "cancion": "Mr. Brightside",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "coming out of my cage",
+      "significado": "salgo de mi jaula"
+    },
+    {
+      "frase": "I've been doing just fine",
+      "significado": "me ha ido bien"
+    },
+    {
+      "frase": "it was only a kiss",
+      "significado": "solo fue un beso"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "cage",
+      "tipo": "sust.",
+      "es": "jaula",
+      "ejemplo": "a bird in a cage"
+    },
+    {
+      "palabra": "jealousy",
+      "tipo": "sust.",
+      "es": "celos",
+      "ejemplo": "Jealousy is a bad feeling."
+    },
+    {
+      "palabra": "destiny",
+      "tipo": "sust.",
+      "es": "destino",
+      "ejemplo": "It's my destiny."
+    }
+  ],
+  "traducciones": {}
+}

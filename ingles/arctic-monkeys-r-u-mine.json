@@ -1,0 +1,44 @@
+{
+  "artista": "Arctic Monkeys",
+  "cancion": "R U Mine?",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "are you mine?",
+      "significado": "¿eres mía?",
+      "nota": "'R U' = 'are you', estilo SMS."
+    },
+    {
+      "frase": "I'm a puppet on a string",
+      "significado": "soy una marioneta en un hilo",
+      "nota": "Metáfora de estar controlado."
+    },
+    {
+      "frase": "she's a silver lining",
+      "significado": "ella es el lado bueno",
+      "nota": "'every cloud has a silver lining' = no hay mal que por bien no venga."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "mine",
+      "tipo": "pron.",
+      "es": "mío, mía",
+      "ejemplo": "This is mine."
+    },
+    {
+      "palabra": "string",
+      "tipo": "sust.",
+      "es": "hilo, cuerda",
+      "ejemplo": "A piece of string."
+    },
+    {
+      "palabra": "lining",
+      "tipo": "sust.",
+      "es": "forro",
+      "ejemplo": "A silver lining."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

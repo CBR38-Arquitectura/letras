@@ -1,0 +1,44 @@
+{
+  "artista": "Bill Haley & His Comets",
+  "cancion": "Rock Around the Clock",
+  "nivel": "A2",
+  "expresiones": [
+    {
+      "frase": "rock around the clock",
+      "significado": "bailar rock sin parar, a todas horas",
+      "nota": "'around the clock' = las 24 horas del día."
+    },
+    {
+      "frase": "when the clock strikes",
+      "significado": "cuando el reloj dé (la hora)",
+      "nota": "'strike' se usa para las campanadas del reloj."
+    },
+    {
+      "frase": "till broad daylight",
+      "significado": "hasta que sea pleno día",
+      "nota": "'broad daylight' = a plena luz del día."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "clock",
+      "tipo": "sust.",
+      "es": "reloj (de pared)",
+      "ejemplo": "Look at the clock."
+    },
+    {
+      "palabra": "glad",
+      "tipo": "adj.",
+      "es": "contento",
+      "ejemplo": "I'm glad you came."
+    },
+    {
+      "palabra": "tonight",
+      "tipo": "adv.",
+      "es": "esta noche",
+      "ejemplo": "Let's go out tonight."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

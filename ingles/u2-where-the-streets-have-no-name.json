@@ -1,0 +1,39 @@
+{
+  "artista": "U2",
+  "cancion": "Where the Streets Have No Name",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "I want to run",
+      "significado": "quiero correr",
+      "nota": "'want to' + verbo."
+    },
+    {
+      "frase": "tear down the walls",
+      "significado": "derribar los muros",
+      "nota": "Verbo frasal 'tear down' = derribar."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "wall",
+      "tipo": "sust.",
+      "es": "muro",
+      "ejemplo": "A high wall."
+    },
+    {
+      "palabra": "shelter",
+      "tipo": "sust.",
+      "es": "refugio",
+      "ejemplo": "Find shelter."
+    },
+    {
+      "palabra": "dust",
+      "tipo": "sust.",
+      "es": "polvo",
+      "ejemplo": "Dust cloud."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

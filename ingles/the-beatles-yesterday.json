@@ -1,0 +1,39 @@
+{
+  "artista": "The Beatles",
+  "cancion": "Yesterday",
+  "nivel": "A2",
+  "expresiones": [
+    {
+      "frase": "all my troubles seemed so far away",
+      "significado": "mis problemas parecían tan lejanos",
+      "nota": "'seem' = parecer."
+    },
+    {
+      "frase": "I believe in yesterday",
+      "significado": "creo en el ayer",
+      "nota": "'believe in' = creer en."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "troubles",
+      "tipo": "sust.",
+      "es": "problemas",
+      "ejemplo": "No troubles."
+    },
+    {
+      "palabra": "suddenly",
+      "tipo": "adv.",
+      "es": "de repente",
+      "ejemplo": "Suddenly it rained."
+    },
+    {
+      "palabra": "shadow",
+      "tipo": "sust.",
+      "es": "sombra",
+      "ejemplo": "A long shadow."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

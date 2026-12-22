@@ -1,0 +1,39 @@
+{
+  "artista": "The Righteous Brothers",
+  "cancion": "Unchained Melody",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "I've hungered for your touch",
+      "significado": "he ansiado tu caricia",
+      "nota": "'hunger for' = ansiar."
+    },
+    {
+      "frase": "time goes by so slowly",
+      "significado": "el tiempo pasa tan despacio",
+      "nota": "'go by' = pasar."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "touch",
+      "tipo": "sust.",
+      "es": "caricia, roce",
+      "ejemplo": "A gentle touch."
+    },
+    {
+      "palabra": "lonely",
+      "tipo": "adj.",
+      "es": "solitario",
+      "ejemplo": "Lonely rivers."
+    },
+    {
+      "palabra": "sea",
+      "tipo": "sust.",
+      "es": "mar",
+      "ejemplo": "Out to sea."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

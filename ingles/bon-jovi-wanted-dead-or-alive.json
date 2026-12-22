@@ -1,0 +1,40 @@
+{
+  "artista": "Bon Jovi",
+  "cancion": "Wanted Dead or Alive",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "wanted dead or alive",
+      "significado": "se busca vivo o muerto"
+    },
+    {
+      "frase": "I'm a cowboy",
+      "significado": "soy un vaquero"
+    },
+    {
+      "frase": "on a steel horse I ride",
+      "significado": "cabalgo en un caballo de acero (una moto)"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "steel",
+      "tipo": "sust.",
+      "es": "acero",
+      "ejemplo": "a steel bridge"
+    },
+    {
+      "palabra": "ride",
+      "tipo": "verbo",
+      "es": "montar, cabalgar",
+      "ejemplo": "I ride a bike."
+    },
+    {
+      "palabra": "wanted",
+      "tipo": "adj.",
+      "es": "buscado (por la justicia)",
+      "ejemplo": "a wanted man"
+    }
+  ],
+  "traducciones": {}
+}

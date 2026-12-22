@@ -1,0 +1,41 @@
+{
+  "artista": "Journey",
+  "cancion": "Don't Stop Believin'",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "don't stop believin'",
+      "significado": "no dejes de creer",
+      "nota": "'stop' + -ing = dejar de hacer algo."
+    },
+    {
+      "frase": "just a small town girl",
+      "significado": "solo una chica de pueblo"
+    },
+    {
+      "frase": "hold on to that feelin'",
+      "significado": "aférrate a ese sentimiento"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "midnight",
+      "tipo": "sust.",
+      "es": "medianoche",
+      "ejemplo": "The train leaves at midnight."
+    },
+    {
+      "palabra": "streetlight",
+      "tipo": "sust.",
+      "es": "farola",
+      "ejemplo": "under the streetlight"
+    },
+    {
+      "palabra": "smell",
+      "tipo": "sust./verbo",
+      "es": "olor; oler",
+      "ejemplo": "the smell of wine"
+    }
+  ],
+  "traducciones": {}
+}

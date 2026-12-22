@@ -1,0 +1,31 @@
+{
+  "artista": "Michael Jackson",
+  "cancion": "Don't Stop 'Til You Get Enough",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "don't stop 'til you get enough",
+      "significado": "no pares hasta que tengas suficiente"
+    },
+    {
+      "frase": "keep on",
+      "significado": "seguir",
+      "nota": "'keep on' + -ing = seguir haciendo."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "enough",
+      "tipo": "adj./adv.",
+      "es": "suficiente",
+      "ejemplo": "That's enough."
+    },
+    {
+      "palabra": "force",
+      "tipo": "sust.",
+      "es": "fuerza",
+      "ejemplo": "the force"
+    }
+  ],
+  "traducciones": {}
+}

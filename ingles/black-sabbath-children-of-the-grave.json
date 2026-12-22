@@ -1,0 +1,39 @@
+{
+  "artista": "Black Sabbath",
+  "cancion": "Children of the Grave",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "children of the grave",
+      "significado": "hijos de la tumba",
+      "nota": "'grave' = tumba."
+    },
+    {
+      "frase": "fight the world",
+      "significado": "luchar contra el mundo",
+      "nota": "'fight' sin preposición."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "grave",
+      "tipo": "sust.",
+      "es": "tumba",
+      "ejemplo": "An open grave."
+    },
+    {
+      "palabra": "courage",
+      "tipo": "sust.",
+      "es": "valor",
+      "ejemplo": "Show courage."
+    },
+    {
+      "palabra": "brave",
+      "tipo": "adj.",
+      "es": "valiente",
+      "ejemplo": "Be brave."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

@@ -1,0 +1,41 @@
+{
+  "artista": "Lady Gaga & Bruno Mars",
+  "cancion": "Die With A Smile",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "die with a smile",
+      "significado": "morir con una sonrisa"
+    },
+    {
+      "frase": "if the world was ending",
+      "significado": "si el mundo se acabara",
+      "nota": "Condicional: 'was/were ending'."
+    },
+    {
+      "frase": "I'd wanna be next to you",
+      "significado": "querría estar a tu lado"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "ending",
+      "tipo": "sust./verbo",
+      "es": "final; acabarse",
+      "ejemplo": "a happy ending"
+    },
+    {
+      "palabra": "next to",
+      "tipo": "prep.",
+      "es": "al lado de",
+      "ejemplo": "Sit next to me."
+    },
+    {
+      "palabra": "smile",
+      "tipo": "sust.",
+      "es": "sonrisa",
+      "ejemplo": "What a smile!"
+    }
+  ],
+  "traducciones": {}
+}

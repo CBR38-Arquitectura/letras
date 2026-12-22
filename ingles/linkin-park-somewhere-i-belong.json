@@ -1,0 +1,44 @@
+{
+  "artista": "Linkin Park",
+  "cancion": "Somewhere I Belong",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "when this began",
+      "significado": "cuando esto empezó",
+      "nota": "'begin, began, begun'."
+    },
+    {
+      "frase": "let go of",
+      "significado": "soltar, dejar ir",
+      "nota": "'let go of something' = desprenderse de algo."
+    },
+    {
+      "frase": "find somewhere I belong",
+      "significado": "encontrar un lugar al que pertenezca",
+      "nota": "'belong' = pertenecer."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "numb",
+      "tipo": "adj.",
+      "es": "entumecido, insensible",
+      "ejemplo": "My fingers are numb."
+    },
+    {
+      "palabra": "belong",
+      "tipo": "verbo",
+      "es": "pertenecer",
+      "ejemplo": "This belongs to me."
+    },
+    {
+      "palabra": "heal",
+      "tipo": "verbo",
+      "es": "curar(se)",
+      "ejemplo": "The wound will heal."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

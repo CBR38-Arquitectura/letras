@@ -1,0 +1,39 @@
+{
+  "artista": "Johnny Cash",
+  "cancion": "Folsom Prison Blues",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "I hear the train a-comin'",
+      "significado": "oigo venir el tren",
+      "nota": "'a-comin'' = coming (dialecto)."
+    },
+    {
+      "frase": "I'm stuck in Folsom prison",
+      "significado": "estoy atrapado en la cárcel de Folsom",
+      "nota": "'be stuck' = estar atrapado."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "prison",
+      "tipo": "sust.",
+      "es": "cárcel",
+      "ejemplo": "In prison."
+    },
+    {
+      "palabra": "train",
+      "tipo": "sust.",
+      "es": "tren",
+      "ejemplo": "The last train."
+    },
+    {
+      "palabra": "whistle",
+      "tipo": "sust.",
+      "es": "silbato",
+      "ejemplo": "A train whistle."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

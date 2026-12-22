@@ -1,0 +1,39 @@
+{
+  "artista": "Helloween",
+  "cancion": "Keeper of the Seven Keys",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "keeper of the seven keys",
+      "significado": "guardián de las siete llaves",
+      "nota": "'keeper' = guardián."
+    },
+    {
+      "frase": "throw them in the sea",
+      "significado": "tíralas al mar",
+      "nota": "'throw' = lanzar."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "keeper",
+      "tipo": "sust.",
+      "es": "guardián",
+      "ejemplo": "A goalkeeper."
+    },
+    {
+      "palabra": "keys",
+      "tipo": "sust.",
+      "es": "llaves",
+      "ejemplo": "Lost keys."
+    },
+    {
+      "palabra": "evil",
+      "tipo": "adj.",
+      "es": "malvado",
+      "ejemplo": "An evil plan."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

@@ -1,0 +1,39 @@
+{
+  "artista": "Nirvana",
+  "cancion": "The Man Who Sold the World",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "the man who sold the world",
+      "significado": "el hombre que vendió el mundo",
+      "nota": "'who' para personas."
+    },
+    {
+      "frase": "face to face",
+      "significado": "cara a cara",
+      "nota": "Frente a frente."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "sold",
+      "tipo": "verbo (pasado)",
+      "es": "vendió",
+      "ejemplo": "He sold the house."
+    },
+    {
+      "palabra": "stair",
+      "tipo": "sust.",
+      "es": "escalón",
+      "ejemplo": "Up the stairs."
+    },
+    {
+      "palabra": "gaze",
+      "tipo": "verbo",
+      "es": "mirar fijamente",
+      "ejemplo": "Gaze at the stars."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

@@ -1,0 +1,39 @@
+{
+  "artista": "Red Hot Chili Peppers",
+  "cancion": "Scar Tissue",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "scar tissue",
+      "significado": "tejido de cicatriz",
+      "nota": "Metáfora de heridas que ya cerraron."
+    },
+    {
+      "frase": "with the birds I'll share",
+      "significado": "lo compartiré con los pájaros",
+      "nota": "Orden poético: objeto antes del verbo."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "scar",
+      "tipo": "sust.",
+      "es": "cicatriz",
+      "ejemplo": "An old scar."
+    },
+    {
+      "palabra": "lonely",
+      "tipo": "adj.",
+      "es": "solitario",
+      "ejemplo": "A lonely view."
+    },
+    {
+      "palabra": "share",
+      "tipo": "verbo",
+      "es": "compartir",
+      "ejemplo": "Share it with me."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

@@ -1,0 +1,38 @@
+{
+  "artista": "Michael Jackson",
+  "cancion": "The Way You Make Me Feel",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "the way you make me feel",
+      "significado": "lo que me haces sentir",
+      "nota": "'make' + persona + verbo = hacer que alguien…"
+    },
+    {
+      "frase": "you knock me off of my feet",
+      "significado": "me dejas sin aliento",
+      "nota": "'knock off your feet' = deslumbrar."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "knock",
+      "tipo": "verbo",
+      "es": "golpear",
+      "ejemplo": "Knock on the door."
+    },
+    {
+      "palabra": "feet",
+      "tipo": "sust.",
+      "es": "pies",
+      "ejemplo": "on your feet"
+    },
+    {
+      "palabra": "lonely",
+      "tipo": "adj.",
+      "es": "solo",
+      "ejemplo": "lonely days"
+    }
+  ],
+  "traducciones": {}
+}

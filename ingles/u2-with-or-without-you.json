@@ -1,0 +1,37 @@
+{
+  "artista": "U2",
+  "cancion": "With or Without You",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "I can't live with or without you",
+      "significado": "no puedo vivir contigo ni sin ti"
+    },
+    {
+      "frase": "and you give yourself away",
+      "significado": "y te entregas, te delatas",
+      "nota": "'give yourself away' = entregarse; también 'delatarse'."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "thorn",
+      "tipo": "sust.",
+      "es": "espina",
+      "ejemplo": "a thorn in my side"
+    },
+    {
+      "palabra": "twist",
+      "tipo": "sust.",
+      "es": "giro",
+      "ejemplo": "a twist of fate"
+    },
+    {
+      "palabra": "wait",
+      "tipo": "verbo",
+      "es": "esperar",
+      "ejemplo": "I'll wait for you."
+    }
+  ],
+  "traducciones": {}
+}

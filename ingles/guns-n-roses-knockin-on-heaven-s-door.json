@@ -1,0 +1,39 @@
+{
+  "artista": "Guns N' Roses",
+  "cancion": "Knockin' on Heaven's Door",
+  "nivel": "A2",
+  "expresiones": [
+    {
+      "frase": "knockin' on heaven's door",
+      "significado": "llamando a la puerta del cielo",
+      "nota": "Estar a punto de morir. 'knockin'' = knocking."
+    },
+    {
+      "frase": "take this badge off",
+      "significado": "quítame esta placa",
+      "nota": "Verbo frasal 'take off' = quitar."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "knock",
+      "tipo": "verbo",
+      "es": "llamar (a la puerta)",
+      "ejemplo": "Knock twice."
+    },
+    {
+      "palabra": "badge",
+      "tipo": "sust.",
+      "es": "placa, insignia",
+      "ejemplo": "A police badge."
+    },
+    {
+      "palabra": "ground",
+      "tipo": "sust.",
+      "es": "suelo",
+      "ejemplo": "On the ground."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

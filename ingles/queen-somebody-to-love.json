@@ -1,0 +1,37 @@
+{
+  "artista": "Queen",
+  "cancion": "Somebody to Love",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "can anybody find me somebody to love",
+      "significado": "¿alguien puede encontrarme a alguien a quien amar?"
+    },
+    {
+      "frase": "I just gotta get out of this prison cell",
+      "significado": "tengo que salir de esta celda",
+      "nota": "'gotta' = got to (tener que)."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "prison cell",
+      "tipo": "sust.",
+      "es": "celda",
+      "ejemplo": "a small prison cell"
+    },
+    {
+      "palabra": "rhythm",
+      "tipo": "sust.",
+      "es": "ritmo",
+      "ejemplo": "I've got no rhythm."
+    },
+    {
+      "palabra": "beat",
+      "tipo": "sust.",
+      "es": "latido, ritmo",
+      "ejemplo": "I just keep losing my beat."
+    }
+  ],
+  "traducciones": {}
+}

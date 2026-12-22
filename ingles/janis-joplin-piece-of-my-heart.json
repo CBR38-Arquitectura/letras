@@ -1,0 +1,44 @@
+{
+  "artista": "Janis Joplin",
+  "cancion": "Piece of My Heart",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "take another little piece of my heart",
+      "significado": "llévate otro trocito de mi corazón",
+      "nota": "'piece' = trozo."
+    },
+    {
+      "frase": "didn't I make you feel",
+      "significado": "¿acaso no te hice sentir?",
+      "nota": "Pregunta negativa para reprochar."
+    },
+    {
+      "frase": "you know you got it",
+      "significado": "sabes que lo tienes",
+      "nota": "'got' coloquial por 'have'."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "piece",
+      "tipo": "sust.",
+      "es": "trozo",
+      "ejemplo": "A piece of cake."
+    },
+    {
+      "palabra": "heart",
+      "tipo": "sust.",
+      "es": "corazón",
+      "ejemplo": "She has a big heart."
+    },
+    {
+      "palabra": "tough",
+      "tipo": "adj.",
+      "es": "duro, fuerte",
+      "ejemplo": "She's a tough woman."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

@@ -1,0 +1,39 @@
+{
+  "artista": "The Beach Boys",
+  "cancion": "God Only Knows",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "God only knows",
+      "significado": "solo Dios sabe",
+      "nota": "Expresión: nadie lo sabe."
+    },
+    {
+      "frase": "I may not always love you",
+      "significado": "puede que no siempre te quiera",
+      "nota": "'may' = posibilidad."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "without",
+      "tipo": "prep.",
+      "es": "sin",
+      "ejemplo": "Without you."
+    },
+    {
+      "palabra": "sure",
+      "tipo": "adj.",
+      "es": "seguro",
+      "ejemplo": "Make sure."
+    },
+    {
+      "palabra": "doubt",
+      "tipo": "sust.",
+      "es": "duda",
+      "ejemplo": "No doubt."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

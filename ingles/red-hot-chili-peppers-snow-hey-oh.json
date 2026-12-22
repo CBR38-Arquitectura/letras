@@ -1,0 +1,39 @@
+{
+  "artista": "Red Hot Chili Peppers",
+  "cancion": "Snow (Hey Oh)",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "come to decide",
+      "significado": "llegar a decidir",
+      "nota": "'come to' + verbo = acabar por."
+    },
+    {
+      "frase": "a lot of snow",
+      "significado": "mucha nieve",
+      "nota": "'a lot of' con incontables."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "snow",
+      "tipo": "sust.",
+      "es": "nieve",
+      "ejemplo": "Deep snow."
+    },
+    {
+      "palabra": "decide",
+      "tipo": "verbo",
+      "es": "decidir",
+      "ejemplo": "I can't decide."
+    },
+    {
+      "palabra": "cover",
+      "tipo": "verbo",
+      "es": "cubrir",
+      "ejemplo": "Snow covers the ground."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

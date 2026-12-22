@@ -1,0 +1,39 @@
+{
+  "artista": "The Beach Boys",
+  "cancion": "Surfin' U.S.A.",
+  "nivel": "A2",
+  "expresiones": [
+    {
+      "frase": "everybody's gone surfin'",
+      "significado": "todo el mundo se ha ido a surfear",
+      "nota": "'go' + -ing para actividades."
+    },
+    {
+      "frase": "if everybody had an ocean",
+      "significado": "si todos tuvieran un océano",
+      "nota": "Condicional de segundo tipo."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "ocean",
+      "tipo": "sust.",
+      "es": "océano",
+      "ejemplo": "Across the ocean."
+    },
+    {
+      "palabra": "wave",
+      "tipo": "sust.",
+      "es": "ola",
+      "ejemplo": "A big wave."
+    },
+    {
+      "palabra": "surf",
+      "tipo": "verbo",
+      "es": "surfear",
+      "ejemplo": "Learn to surf."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

@@ -1,0 +1,31 @@
+{
+  "artista": "Bon Jovi",
+  "cancion": "Have a Nice Day",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "have a nice day",
+      "significado": "que tengas un buen día",
+      "nota": "Despedida muy americana, aquí con ironía."
+    },
+    {
+      "frase": "I ain't gonna let you",
+      "significado": "no voy a dejarte"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "shove",
+      "tipo": "verbo",
+      "es": "empujar",
+      "ejemplo": "Don't shove me."
+    },
+    {
+      "palabra": "nice",
+      "tipo": "adj.",
+      "es": "agradable",
+      "ejemplo": "a nice day"
+    }
+  ],
+  "traducciones": {}
+}

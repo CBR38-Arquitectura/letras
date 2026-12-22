@@ -1,0 +1,41 @@
+{
+  "artista": "Bill Withers",
+  "cancion": "Lean on Me",
+  "nivel": "A2",
+  "expresiones": [
+    {
+      "frase": "lean on me",
+      "significado": "apóyate en mí",
+      "nota": "'lean on' = apoyarse en alguien."
+    },
+    {
+      "frase": "when you're not strong",
+      "significado": "cuando no estés fuerte"
+    },
+    {
+      "frase": "carry on",
+      "significado": "seguir adelante"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "pride",
+      "tipo": "sust.",
+      "es": "orgullo",
+      "ejemplo": "Swallow your pride."
+    },
+    {
+      "palabra": "borrow",
+      "tipo": "verbo",
+      "es": "pedir prestado",
+      "ejemplo": "Can I borrow your pen?"
+    },
+    {
+      "palabra": "burden",
+      "tipo": "sust.",
+      "es": "carga",
+      "ejemplo": "I don't want to be a burden."
+    }
+  ],
+  "traducciones": {}
+}

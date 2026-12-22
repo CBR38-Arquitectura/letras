@@ -1,0 +1,41 @@
+{
+  "artista": "Mark Ronson",
+  "cancion": "Uptown Funk",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "don't believe me, just watch",
+      "significado": "¿no me crees? tú mira",
+      "nota": "Imperativo informal: 'just' suaviza o refuerza."
+    },
+    {
+      "frase": "too hot",
+      "significado": "demasiado caliente / demasiado guapo"
+    },
+    {
+      "frase": "call the police and the fireman",
+      "significado": "llama a la policía y a los bomberos"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "uptown",
+      "tipo": "adj./adv.",
+      "es": "barrio alto, zona elegante",
+      "ejemplo": "They live uptown."
+    },
+    {
+      "palabra": "funk",
+      "tipo": "sust.",
+      "es": "funk (estilo musical)",
+      "ejemplo": "a funk band"
+    },
+    {
+      "palabra": "dime",
+      "tipo": "sust.",
+      "es": "moneda de 10 céntimos; (argot) bombón",
+      "ejemplo": "She's a dime."
+    }
+  ],
+  "traducciones": {}
+}

@@ -1,0 +1,39 @@
+{
+  "artista": "Sam Smith",
+  "cancion": "Stay With Me",
+  "nivel": "A2",
+  "expresiones": [
+    {
+      "frase": "stay with me",
+      "significado": "quédate conmigo",
+      "nota": "Imperativo."
+    },
+    {
+      "frase": "this ain't love",
+      "significado": "esto no es amor",
+      "nota": "'ain't' = isn't (informal)."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "stay",
+      "tipo": "verbo",
+      "es": "quedarse",
+      "ejemplo": "Stay here."
+    },
+    {
+      "palabra": "lonely",
+      "tipo": "adj.",
+      "es": "solo",
+      "ejemplo": "Not lonely."
+    },
+    {
+      "palabra": "guess",
+      "tipo": "verbo",
+      "es": "suponer",
+      "ejemplo": "I guess so."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

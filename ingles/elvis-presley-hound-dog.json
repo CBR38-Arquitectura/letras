@@ -1,0 +1,44 @@
+{
+  "artista": "Elvis Presley",
+  "cancion": "Hound Dog",
+  "nivel": "A2",
+  "expresiones": [
+    {
+      "frase": "ain't nothing but",
+      "significado": "no eres más que",
+      "nota": "'ain't' es coloquial por 'isn't / aren't'."
+    },
+    {
+      "frase": "crying all the time",
+      "significado": "llorando todo el tiempo",
+      "nota": "'all the time' = continuamente."
+    },
+    {
+      "frase": "you ain't no friend of mine",
+      "significado": "no eres amigo mío",
+      "nota": "Doble negación coloquial."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "hound dog",
+      "tipo": "sust.",
+      "es": "perro de caza",
+      "ejemplo": "The hound dog barked."
+    },
+    {
+      "palabra": "rabbit",
+      "tipo": "sust.",
+      "es": "conejo",
+      "ejemplo": "A rabbit ran across the field."
+    },
+    {
+      "palabra": "high-classed",
+      "tipo": "adj.",
+      "es": "de clase alta, fino",
+      "ejemplo": "She's very high-classed."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

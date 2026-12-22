@@ -1,0 +1,42 @@
+{
+  "artista": "Bon Jovi",
+  "cancion": "You Give Love a Bad Name",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "you give love a bad name",
+      "significado": "das mala fama al amor",
+      "nota": "'give something a bad name' = dar mala fama."
+    },
+    {
+      "frase": "shot through the heart",
+      "significado": "herido en el corazón"
+    },
+    {
+      "frase": "you're to blame",
+      "significado": "tú tienes la culpa",
+      "nota": "'be to blame' = ser el culpable."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "blame",
+      "tipo": "sust./verbo",
+      "es": "culpa; culpar",
+      "ejemplo": "Don't blame me."
+    },
+    {
+      "palabra": "angel",
+      "tipo": "sust.",
+      "es": "ángel",
+      "ejemplo": "an angel's smile"
+    },
+    {
+      "palabra": "shot",
+      "tipo": "participio",
+      "es": "disparado, herido de bala",
+      "ejemplo": "shot through the heart"
+    }
+  ],
+  "traducciones": {}
+}

@@ -1,0 +1,36 @@
+{
+  "artista": "Michael Jackson",
+  "cancion": "Smooth Criminal",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "Annie, are you okay?",
+      "significado": "Annie, ¿estás bien?"
+    },
+    {
+      "frase": "you've been hit by a smooth criminal",
+      "significado": "te ha atacado un criminal elegante"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "smooth",
+      "tipo": "adj.",
+      "es": "suave, elegante",
+      "ejemplo": "a smooth voice"
+    },
+    {
+      "palabra": "criminal",
+      "tipo": "sust.",
+      "es": "delincuente",
+      "ejemplo": "a dangerous criminal"
+    },
+    {
+      "palabra": "window",
+      "tipo": "sust.",
+      "es": "ventana",
+      "ejemplo": "He came in through the window."
+    }
+  ],
+  "traducciones": {}
+}

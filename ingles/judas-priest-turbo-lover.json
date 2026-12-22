@@ -1,0 +1,39 @@
+{
+  "artista": "Judas Priest",
+  "cancion": "Turbo Lover",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "turbo lover",
+      "significado": "amante turbo",
+      "nota": "Juego con 'turbo' de motor."
+    },
+    {
+      "frase": "on the run",
+      "significado": "huyendo",
+      "nota": "'on the run' = a la fuga."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "engine",
+      "tipo": "sust.",
+      "es": "motor",
+      "ejemplo": "Start the engine."
+    },
+    {
+      "palabra": "speed",
+      "tipo": "sust.",
+      "es": "velocidad",
+      "ejemplo": "Full speed."
+    },
+    {
+      "palabra": "lover",
+      "tipo": "sust.",
+      "es": "amante",
+      "ejemplo": "Secret lover."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

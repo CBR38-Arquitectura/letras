@@ -1,0 +1,34 @@
+{
+  "artista": "Blur",
+  "cancion": "Song 2",
+  "nivel": "A2",
+  "expresiones": [
+    {
+      "frase": "woo-hoo",
+      "significado": "¡yuju!"
+    },
+    {
+      "frase": "I got my head checked",
+      "significado": "me miré la cabeza (me hice revisar)"
+    },
+    {
+      "frase": "it's not my problem",
+      "significado": "no es mi problema"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "jumbo jet",
+      "tipo": "sust.",
+      "es": "avión jumbo",
+      "ejemplo": "by a jumbo jet"
+    },
+    {
+      "palabra": "problem",
+      "tipo": "sust.",
+      "es": "problema",
+      "ejemplo": "No problem."
+    }
+  ],
+  "traducciones": {}
+}

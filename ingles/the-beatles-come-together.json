@@ -1,0 +1,44 @@
+{
+  "artista": "The Beatles",
+  "cancion": "Come Together",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "come together",
+      "significado": "unirse, juntarse",
+      "nota": "Phrasal verb: reunirse en torno a algo."
+    },
+    {
+      "frase": "right now",
+      "significado": "ahora mismo",
+      "nota": "Muy común en inglés hablado."
+    },
+    {
+      "frase": "over me",
+      "significado": "por mí, a mi lado",
+      "nota": "'over' aquí indica dirección hacia el hablante."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "groove",
+      "tipo": "sust.",
+      "es": "ritmo, onda",
+      "ejemplo": "I love this groove."
+    },
+    {
+      "palabra": "joker",
+      "tipo": "sust.",
+      "es": "bromista",
+      "ejemplo": "He's a real joker."
+    },
+    {
+      "palabra": "knee",
+      "tipo": "sust.",
+      "es": "rodilla",
+      "ejemplo": "I hurt my knee."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

@@ -1,0 +1,40 @@
+{
+  "artista": "Madonna",
+  "cancion": "Like a Prayer",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "like a prayer",
+      "significado": "como una oración"
+    },
+    {
+      "frase": "take you there",
+      "significado": "llevarte allí"
+    },
+    {
+      "frase": "just like a dream",
+      "significado": "como un sueño"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "prayer",
+      "tipo": "sust.",
+      "es": "oración",
+      "ejemplo": "say a prayer"
+    },
+    {
+      "palabra": "knees",
+      "tipo": "sust.",
+      "es": "rodillas",
+      "ejemplo": "I'm down on my knees."
+    },
+    {
+      "palabra": "mystery",
+      "tipo": "sust.",
+      "es": "misterio",
+      "ejemplo": "Life is a mystery."
+    }
+  ],
+  "traducciones": {}
+}

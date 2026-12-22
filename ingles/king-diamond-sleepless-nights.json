@@ -1,0 +1,39 @@
+{
+  "artista": "King Diamond",
+  "cancion": "Sleepless Nights",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "sleepless nights",
+      "significado": "noches sin dormir",
+      "nota": "'-less' = sin."
+    },
+    {
+      "frase": "I can't sleep",
+      "significado": "no puedo dormir",
+      "nota": "'can't' + infinitivo."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "sleepless",
+      "tipo": "adj.",
+      "es": "insomne",
+      "ejemplo": "A sleepless week."
+    },
+    {
+      "palabra": "dream",
+      "tipo": "sust.",
+      "es": "sueño",
+      "ejemplo": "A bad dream."
+    },
+    {
+      "palabra": "blood",
+      "tipo": "sust.",
+      "es": "sangre",
+      "ejemplo": "Cold blood."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

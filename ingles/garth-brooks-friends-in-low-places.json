@@ -1,0 +1,39 @@
+{
+  "artista": "Garth Brooks",
+  "cancion": "Friends in Low Places",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "friends in low places",
+      "significado": "amigos en lugares humildes",
+      "nota": "Juego con 'friends in high places'."
+    },
+    {
+      "frase": "I'll be okay",
+      "significado": "estaré bien",
+      "nota": "'will' de futuro."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "whiskey",
+      "tipo": "sust.",
+      "es": "whisky",
+      "ejemplo": "A glass of whiskey."
+    },
+    {
+      "palabra": "boots",
+      "tipo": "sust.",
+      "es": "botas",
+      "ejemplo": "Cowboy boots."
+    },
+    {
+      "palabra": "ice",
+      "tipo": "sust.",
+      "es": "hielo",
+      "ejemplo": "On the rocks."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

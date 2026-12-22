@@ -1,0 +1,44 @@
+{
+  "artista": "Cream",
+  "cancion": "Sunshine of Your Love",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "it's getting near dawn",
+      "significado": "se acerca el amanecer",
+      "nota": "'get near' = acercarse."
+    },
+    {
+      "frase": "I've been waiting so long",
+      "significado": "llevo tanto tiempo esperando",
+      "nota": "Presente perfecto continuo: acción que dura hasta ahora."
+    },
+    {
+      "frase": "I'll stay with you",
+      "significado": "me quedaré contigo",
+      "nota": "'will' para promesas."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "sunshine",
+      "tipo": "sust.",
+      "es": "luz del sol",
+      "ejemplo": "Enjoy the sunshine."
+    },
+    {
+      "palabra": "dawn",
+      "tipo": "sust.",
+      "es": "amanecer",
+      "ejemplo": "We left at dawn."
+    },
+    {
+      "palabra": "tired",
+      "tipo": "adj.",
+      "es": "cansado",
+      "ejemplo": "I'm tired."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

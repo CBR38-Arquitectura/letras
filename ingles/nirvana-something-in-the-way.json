@@ -1,0 +1,39 @@
+{
+  "artista": "Nirvana",
+  "cancion": "Something in the Way",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "something in the way",
+      "significado": "algo que estorba",
+      "nota": "'in the way' = estorbando."
+    },
+    {
+      "frase": "underneath the bridge",
+      "significado": "debajo del puente",
+      "nota": "'underneath' = justo debajo."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "bridge",
+      "tipo": "sust.",
+      "es": "puente",
+      "ejemplo": "An old bridge."
+    },
+    {
+      "palabra": "leak",
+      "tipo": "sust.",
+      "es": "gotera",
+      "ejemplo": "The roof has a leak."
+    },
+    {
+      "palabra": "tarp",
+      "tipo": "sust.",
+      "es": "lona",
+      "ejemplo": "Under a tarp."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

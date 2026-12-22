@@ -1,0 +1,28 @@
+{
+  "artista": "Olivia Dean",
+  "cancion": "Man I Need",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "the man I need",
+      "significado": "el hombre que necesito",
+      "nota": "Se omite 'that': the man (that) I need."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "need",
+      "tipo": "verbo",
+      "es": "necesitar",
+      "ejemplo": "I need you."
+    },
+    {
+      "palabra": "honest",
+      "tipo": "adj.",
+      "es": "sincero",
+      "ejemplo": "Be honest with me."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

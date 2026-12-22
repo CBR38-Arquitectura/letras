@@ -1,0 +1,40 @@
+{
+  "artista": "Guns N' Roses",
+  "cancion": "Welcome to the Jungle",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "welcome to the jungle",
+      "significado": "bienvenido a la jungla"
+    },
+    {
+      "frase": "we got fun and games",
+      "significado": "aquí hay diversión y juegos"
+    },
+    {
+      "frase": "you're gonna die",
+      "significado": "vas a morir"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "jungle",
+      "tipo": "sust.",
+      "es": "selva, jungla",
+      "ejemplo": "a dangerous jungle"
+    },
+    {
+      "palabra": "knees",
+      "tipo": "sust.",
+      "es": "rodillas",
+      "ejemplo": "bring you to your knees"
+    },
+    {
+      "palabra": "honey",
+      "tipo": "sust.",
+      "es": "miel; cariño",
+      "ejemplo": "Hi, honey."
+    }
+  ],
+  "traducciones": {}
+}

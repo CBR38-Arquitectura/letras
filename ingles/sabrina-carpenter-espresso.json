@@ -1,0 +1,41 @@
+{
+  "artista": "Sabrina Carpenter",
+  "cancion": "Espresso",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "that's that me espresso",
+      "significado": "ese soy yo, el espresso (te quito el sueño)",
+      "nota": "Juego de palabras: el espresso te mantiene despierto."
+    },
+    {
+      "frase": "can't relate",
+      "significado": "no me identifico"
+    },
+    {
+      "frase": "I'm working late",
+      "significado": "trabajo hasta tarde"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "relate",
+      "tipo": "verbo",
+      "es": "identificarse con",
+      "ejemplo": "I can relate to that."
+    },
+    {
+      "palabra": "awake",
+      "tipo": "adj.",
+      "es": "despierto",
+      "ejemplo": "It keeps me awake."
+    },
+    {
+      "palabra": "espresso",
+      "tipo": "sust.",
+      "es": "café exprés",
+      "ejemplo": "a double espresso"
+    }
+  ],
+  "traducciones": {}
+}

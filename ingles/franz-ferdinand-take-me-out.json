@@ -1,0 +1,36 @@
+{
+  "artista": "Franz Ferdinand",
+  "cancion": "Take Me Out",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "take me out",
+      "significado": "sácame (a salir); también, elimíname"
+    },
+    {
+      "frase": "I know I won't be leaving here with you",
+      "significado": "sé que no me iré de aquí contigo"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "take out",
+      "tipo": "phrasal verb",
+      "es": "invitar a salir; eliminar",
+      "ejemplo": "He took me out to dinner."
+    },
+    {
+      "palabra": "crosshair",
+      "tipo": "sust.",
+      "es": "punto de mira",
+      "ejemplo": "in the crosshairs"
+    },
+    {
+      "palabra": "leave",
+      "tipo": "verbo",
+      "es": "irse",
+      "ejemplo": "leaving here"
+    }
+  ],
+  "traducciones": {}
+}

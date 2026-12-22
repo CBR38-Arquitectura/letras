@@ -1,0 +1,44 @@
+{
+  "artista": "Ramones",
+  "cancion": "Blitzkrieg Bop",
+  "nivel": "A2",
+  "expresiones": [
+    {
+      "frase": "hey ho, let's go",
+      "significado": "¡ey, oh, vamos!",
+      "nota": "Grito de guerra del punk."
+    },
+    {
+      "frase": "they're forming in a straight line",
+      "significado": "se ponen en fila recta",
+      "nota": "'form a line' = hacer fila."
+    },
+    {
+      "frase": "shoot'em in the back now",
+      "significado": "dispárales por la espalda",
+      "nota": "''em' = 'them'."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "line",
+      "tipo": "sust.",
+      "es": "fila, línea",
+      "ejemplo": "Wait in line."
+    },
+    {
+      "palabra": "back",
+      "tipo": "sust.",
+      "es": "espalda",
+      "ejemplo": "My back hurts."
+    },
+    {
+      "palabra": "kids",
+      "tipo": "sust.",
+      "es": "chicos",
+      "ejemplo": "The kids are happy."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

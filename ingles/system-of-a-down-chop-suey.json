@@ -1,0 +1,44 @@
+{
+  "artista": "System of a Down",
+  "cancion": "Chop Suey!",
+  "nivel": "C1",
+  "expresiones": [
+    {
+      "frase": "wake up",
+      "significado": "despierta",
+      "nota": "Phrasal verb muy común."
+    },
+    {
+      "frase": "grab a brush",
+      "significado": "coge un cepillo",
+      "nota": "'grab' = agarrar."
+    },
+    {
+      "frase": "I don't think you trust",
+      "significado": "no creo que confíes",
+      "nota": "'I don't think...' = creo que no."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "trust",
+      "tipo": "verbo",
+      "es": "confiar",
+      "ejemplo": "I trust you."
+    },
+    {
+      "palabra": "righteous",
+      "tipo": "adj.",
+      "es": "justo, recto",
+      "ejemplo": "A righteous man."
+    },
+    {
+      "palabra": "angel",
+      "tipo": "sust.",
+      "es": "ángel",
+      "ejemplo": "She's an angel."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

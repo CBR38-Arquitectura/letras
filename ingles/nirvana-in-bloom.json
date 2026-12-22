@@ -1,0 +1,39 @@
+{
+  "artista": "Nirvana",
+  "cancion": "In Bloom",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "in bloom",
+      "significado": "en flor",
+      "nota": "'bloom' = floración."
+    },
+    {
+      "frase": "sell the kids for food",
+      "significado": "vender a los niños por comida",
+      "nota": "'for' = a cambio de."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "bloom",
+      "tipo": "sust.",
+      "es": "flor, floración",
+      "ejemplo": "Trees in bloom."
+    },
+    {
+      "palabra": "weather",
+      "tipo": "sust.",
+      "es": "tiempo (clima)",
+      "ejemplo": "Bad weather."
+    },
+    {
+      "palabra": "gun",
+      "tipo": "sust.",
+      "es": "pistola",
+      "ejemplo": "A water gun."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

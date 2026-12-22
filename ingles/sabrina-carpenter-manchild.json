@@ -1,0 +1,27 @@
+{
+  "artista": "Sabrina Carpenter",
+  "cancion": "Manchild",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "manchild",
+      "significado": "hombre-niño, adulto inmaduro"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "grow up",
+      "tipo": "phrasal verb",
+      "es": "madurar, crecer",
+      "ejemplo": "Grow up!"
+    },
+    {
+      "palabra": "clueless",
+      "tipo": "adj.",
+      "es": "despistado, que no se entera",
+      "ejemplo": "He's totally clueless."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

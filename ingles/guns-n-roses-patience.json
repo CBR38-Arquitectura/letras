@@ -1,0 +1,39 @@
+{
+  "artista": "Guns N' Roses",
+  "cancion": "Patience",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "a little patience",
+      "significado": "un poco de paciencia",
+      "nota": "'a little' con incontables."
+    },
+    {
+      "frase": "take it slow",
+      "significado": "ir con calma",
+      "nota": "'take it slow' = sin prisas."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "patience",
+      "tipo": "sust.",
+      "es": "paciencia",
+      "ejemplo": "Have patience."
+    },
+    {
+      "palabra": "lonely",
+      "tipo": "adj.",
+      "es": "solo, solitario",
+      "ejemplo": "A lonely night."
+    },
+    {
+      "palabra": "street",
+      "tipo": "sust.",
+      "es": "calle",
+      "ejemplo": "Out on the street."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

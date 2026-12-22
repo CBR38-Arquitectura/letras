@@ -1,0 +1,39 @@
+{
+  "artista": "Green Day",
+  "cancion": "Welcome to Paradise",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "welcome to paradise",
+      "significado": "bienvenido al paraíso",
+      "nota": "Aquí, con ironía."
+    },
+    {
+      "frase": "I'm still standing",
+      "significado": "sigo en pie",
+      "nota": "'still' = todavía."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "paradise",
+      "tipo": "sust.",
+      "es": "paraíso",
+      "ejemplo": "A tropical paradise."
+    },
+    {
+      "palabra": "home",
+      "tipo": "sust.",
+      "es": "casa, hogar",
+      "ejemplo": "Far from home."
+    },
+    {
+      "palabra": "scared",
+      "tipo": "adj.",
+      "es": "asustado",
+      "ejemplo": "Don't be scared."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

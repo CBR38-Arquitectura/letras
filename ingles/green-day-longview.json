@@ -1,0 +1,39 @@
+{
+  "artista": "Green Day",
+  "cancion": "Longview",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "bite my lip",
+      "significado": "morderme el labio",
+      "nota": "Contener algo que quieres decir o hacer."
+    },
+    {
+      "frase": "bored to death",
+      "significado": "muerto de aburrimiento",
+      "nota": "'to death' intensifica."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "bored",
+      "tipo": "adj.",
+      "es": "aburrido",
+      "ejemplo": "I'm so bored."
+    },
+    {
+      "palabra": "couch",
+      "tipo": "sust.",
+      "es": "sofá",
+      "ejemplo": "On the couch."
+    },
+    {
+      "palabra": "lip",
+      "tipo": "sust.",
+      "es": "labio",
+      "ejemplo": "A split lip."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

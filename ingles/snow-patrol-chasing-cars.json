@@ -1,0 +1,37 @@
+{
+  "artista": "Snow Patrol",
+  "cancion": "Chasing Cars",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "if I lay here, if I just lay here",
+      "significado": "si me tumbo aquí, si solo me tumbo aquí"
+    },
+    {
+      "frase": "would you lie with me and just forget the world?",
+      "significado": "¿te tumbarías conmigo y olvidarías el mundo?",
+      "nota": "'lie' (tumbarse) vs 'lay' (poner): en la canción se usa 'lay' de forma coloquial."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "chase",
+      "tipo": "verbo",
+      "es": "perseguir",
+      "ejemplo": "The dog chases cars."
+    },
+    {
+      "palabra": "forget",
+      "tipo": "verbo",
+      "es": "olvidar",
+      "ejemplo": "Don't forget."
+    },
+    {
+      "palabra": "lie down",
+      "tipo": "phrasal verb",
+      "es": "tumbarse",
+      "ejemplo": "Lie down here."
+    }
+  ],
+  "traducciones": {}
+}

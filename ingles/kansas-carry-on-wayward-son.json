@@ -1,0 +1,44 @@
+{
+  "artista": "Kansas",
+  "cancion": "Carry On Wayward Son",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "carry on",
+      "significado": "sigue adelante",
+      "nota": "Phrasal verb: continuar."
+    },
+    {
+      "frase": "there'll be peace when you are done",
+      "significado": "habrá paz cuando termines",
+      "nota": "'be done' = haber terminado."
+    },
+    {
+      "frase": "don't you cry no more",
+      "significado": "no llores más",
+      "nota": "Doble negación coloquial."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "wayward",
+      "tipo": "adj.",
+      "es": "descarriado, rebelde",
+      "ejemplo": "A wayward son."
+    },
+    {
+      "palabra": "peace",
+      "tipo": "sust.",
+      "es": "paz",
+      "ejemplo": "We want peace."
+    },
+    {
+      "palabra": "masquerade",
+      "tipo": "sust.",
+      "es": "farsa, mascarada",
+      "ejemplo": "It was all a masquerade."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

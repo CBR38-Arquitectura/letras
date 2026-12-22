@@ -1,0 +1,39 @@
+{
+  "artista": "Willie Nelson",
+  "cancion": "On the Road Again",
+  "nivel": "A2",
+  "expresiones": [
+    {
+      "frase": "on the road again",
+      "significado": "otra vez de viaje",
+      "nota": "'on the road' = de gira."
+    },
+    {
+      "frase": "I just can't wait",
+      "significado": "no puedo esperar",
+      "nota": "'can't wait' = estar deseando."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "road",
+      "tipo": "sust.",
+      "es": "carretera",
+      "ejemplo": "Hit the road."
+    },
+    {
+      "palabra": "friends",
+      "tipo": "sust.",
+      "es": "amigos",
+      "ejemplo": "Old friends."
+    },
+    {
+      "palabra": "world",
+      "tipo": "sust.",
+      "es": "mundo",
+      "ejemplo": "See the world."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

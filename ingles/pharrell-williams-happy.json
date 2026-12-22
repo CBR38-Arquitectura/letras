@@ -1,0 +1,41 @@
+{
+  "artista": "Pharrell Williams",
+  "cancion": "Happy",
+  "nivel": "A2",
+  "expresiones": [
+    {
+      "frase": "clap along",
+      "significado": "da palmas al ritmo",
+      "nota": "'along' = acompañando, siguiendo."
+    },
+    {
+      "frase": "because I'm happy",
+      "significado": "porque soy feliz"
+    },
+    {
+      "frase": "a room without a roof",
+      "significado": "una habitación sin techo"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "roof",
+      "tipo": "sust.",
+      "es": "tejado, techo",
+      "ejemplo": "The roof is leaking."
+    },
+    {
+      "palabra": "truth",
+      "tipo": "sust.",
+      "es": "verdad",
+      "ejemplo": "Tell me the truth."
+    },
+    {
+      "palabra": "hot air balloon",
+      "tipo": "sust.",
+      "es": "globo aerostático",
+      "ejemplo": "We flew in a hot air balloon."
+    }
+  ],
+  "traducciones": {}
+}

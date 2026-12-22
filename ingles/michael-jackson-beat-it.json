@@ -1,0 +1,41 @@
+{
+  "artista": "Michael Jackson",
+  "cancion": "Beat It",
+  "nivel": "A2",
+  "expresiones": [
+    {
+      "frase": "beat it",
+      "significado": "lárgate",
+      "nota": "Imperativo coloquial, no 'golpéalo'."
+    },
+    {
+      "frase": "just beat it",
+      "significado": "tú lárgate"
+    },
+    {
+      "frase": "no one wants to be defeated",
+      "significado": "nadie quiere ser derrotado"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "defeat",
+      "tipo": "verbo",
+      "es": "derrotar",
+      "ejemplo": "We defeated them."
+    },
+    {
+      "palabra": "tough",
+      "tipo": "adj.",
+      "es": "duro",
+      "ejemplo": "You're tough."
+    },
+    {
+      "palabra": "fight",
+      "tipo": "verbo",
+      "es": "pelear",
+      "ejemplo": "Don't fight."
+    }
+  ],
+  "traducciones": {}
+}

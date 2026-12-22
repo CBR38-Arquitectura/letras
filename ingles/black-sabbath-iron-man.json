@@ -1,0 +1,44 @@
+{
+  "artista": "Black Sabbath",
+  "cancion": "Iron Man",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "has he lost his mind?",
+      "significado": "¿ha perdido la cabeza?",
+      "nota": "'lose your mind' = volverse loco."
+    },
+    {
+      "frase": "can he see or is he blind?",
+      "significado": "¿puede ver o está ciego?",
+      "nota": "Pregunta alternativa con 'or'."
+    },
+    {
+      "frase": "nobody wants him",
+      "significado": "nadie lo quiere",
+      "nota": "'nobody' + verbo en afirmativa."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "iron",
+      "tipo": "sust.",
+      "es": "hierro",
+      "ejemplo": "An iron gate."
+    },
+    {
+      "palabra": "blind",
+      "tipo": "adj.",
+      "es": "ciego",
+      "ejemplo": "He is blind."
+    },
+    {
+      "palabra": "revenge",
+      "tipo": "sust.",
+      "es": "venganza",
+      "ejemplo": "He wants revenge."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

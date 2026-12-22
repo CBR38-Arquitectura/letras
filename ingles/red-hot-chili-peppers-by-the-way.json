@@ -1,0 +1,39 @@
+{
+  "artista": "Red Hot Chili Peppers",
+  "cancion": "By the Way",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "by the way",
+      "significado": "por cierto",
+      "nota": "Muletilla para añadir algo."
+    },
+    {
+      "frase": "standing in line",
+      "significado": "haciendo cola",
+      "nota": "'stand in line' = hacer cola (EE. UU.)."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "line",
+      "tipo": "sust.",
+      "es": "cola, fila",
+      "ejemplo": "A long line."
+    },
+    {
+      "palabra": "dog",
+      "tipo": "sust.",
+      "es": "perro",
+      "ejemplo": "A stray dog."
+    },
+    {
+      "palabra": "way",
+      "tipo": "sust.",
+      "es": "camino, manera",
+      "ejemplo": "Show me the way."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

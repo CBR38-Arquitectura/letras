@@ -1,0 +1,39 @@
+{
+  "artista": "Shania Twain",
+  "cancion": "Man! I Feel Like a Woman!",
+  "nivel": "A2",
+  "expresiones": [
+    {
+      "frase": "I feel like a woman",
+      "significado": "me siento mujer",
+      "nota": "'feel like' = sentirse como."
+    },
+    {
+      "frase": "let's go girls",
+      "significado": "vamos, chicas",
+      "nota": "'let's' = vamos a."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "freedom",
+      "tipo": "sust.",
+      "es": "libertad",
+      "ejemplo": "Total freedom."
+    },
+    {
+      "palabra": "night",
+      "tipo": "sust.",
+      "es": "noche",
+      "ejemplo": "Night out."
+    },
+    {
+      "palabra": "shirt",
+      "tipo": "sust.",
+      "es": "camisa",
+      "ejemplo": "Men's shirts."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

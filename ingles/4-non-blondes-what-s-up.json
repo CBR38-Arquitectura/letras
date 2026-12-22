@@ -1,0 +1,40 @@
+{
+  "artista": "4 Non Blondes",
+  "cancion": "What's Up?",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "what's going on?",
+      "significado": "¿qué está pasando?"
+    },
+    {
+      "frase": "I said hey, what's going on?",
+      "significado": "dije: oye, ¿qué pasa?"
+    },
+    {
+      "frase": "I take a deep breath",
+      "significado": "respiro hondo"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "brotherhood",
+      "tipo": "sust.",
+      "es": "hermandad",
+      "ejemplo": "the brotherhood of man"
+    },
+    {
+      "palabra": "hill",
+      "tipo": "sust.",
+      "es": "colina",
+      "ejemplo": "the great big hill of hope"
+    },
+    {
+      "palabra": "institution",
+      "tipo": "sust.",
+      "es": "institución",
+      "ejemplo": "this institution"
+    }
+  ],
+  "traducciones": {}
+}

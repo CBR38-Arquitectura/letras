@@ -1,0 +1,39 @@
+{
+  "artista": "Johnny Cash",
+  "cancion": "I Walk the Line",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "I walk the line",
+      "significado": "ando por el buen camino",
+      "nota": "'walk the line' = ser fiel, portarse bien."
+    },
+    {
+      "frase": "because you're mine",
+      "significado": "porque eres mía",
+      "nota": "'mine' = mío."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "line",
+      "tipo": "sust.",
+      "es": "línea",
+      "ejemplo": "A straight line."
+    },
+    {
+      "palabra": "keep",
+      "tipo": "verbo",
+      "es": "mantener",
+      "ejemplo": "Keep an eye."
+    },
+    {
+      "palabra": "tie",
+      "tipo": "sust.",
+      "es": "lazo",
+      "ejemplo": "Family ties."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

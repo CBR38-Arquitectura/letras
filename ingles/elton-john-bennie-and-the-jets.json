@@ -1,0 +1,36 @@
+{
+  "artista": "Elton John",
+  "cancion": "Bennie and the Jets",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "oh but they're weird and they're wonderful",
+      "significado": "son raros y son maravillosos"
+    },
+    {
+      "frase": "she's got electric boots",
+      "significado": "lleva botas eléctricas"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "weird",
+      "tipo": "adj.",
+      "es": "raro",
+      "ejemplo": "That's weird."
+    },
+    {
+      "palabra": "boots",
+      "tipo": "sust.",
+      "es": "botas",
+      "ejemplo": "rubber boots"
+    },
+    {
+      "palabra": "mohair",
+      "tipo": "sust.",
+      "es": "mohair (lana)",
+      "ejemplo": "a mohair suit"
+    }
+  ],
+  "traducciones": {}
+}

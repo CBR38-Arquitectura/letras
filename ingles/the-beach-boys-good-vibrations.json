@@ -1,0 +1,39 @@
+{
+  "artista": "The Beach Boys",
+  "cancion": "Good Vibrations",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "good vibrations",
+      "significado": "buenas vibraciones",
+      "nota": "Sensación positiva que transmite alguien."
+    },
+    {
+      "frase": "she's giving me",
+      "significado": "ella me está dando",
+      "nota": "Presente continuo."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "colorful",
+      "tipo": "adj.",
+      "es": "colorido",
+      "ejemplo": "Colorful clothes."
+    },
+    {
+      "palabra": "sunlight",
+      "tipo": "sust.",
+      "es": "luz del sol",
+      "ejemplo": "Soft sunlight."
+    },
+    {
+      "palabra": "excitation",
+      "tipo": "sust.",
+      "es": "excitación",
+      "ejemplo": "Pure excitation."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

@@ -1,0 +1,39 @@
+{
+  "artista": "Mariah Carey",
+  "cancion": "Without You",
+  "nivel": "A2",
+  "expresiones": [
+    {
+      "frase": "I can't live",
+      "significado": "no puedo vivir",
+      "nota": "'can't' + infinitivo."
+    },
+    {
+      "frase": "if living is without you",
+      "significado": "si vivir es sin ti",
+      "nota": "Gerundio como sujeto."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "evening",
+      "tipo": "sust.",
+      "es": "tarde-noche",
+      "ejemplo": "This evening."
+    },
+    {
+      "palabra": "sorrow",
+      "tipo": "sust.",
+      "es": "pena",
+      "ejemplo": "Deep sorrow."
+    },
+    {
+      "palabra": "give",
+      "tipo": "verbo",
+      "es": "dar",
+      "ejemplo": "I can't give."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

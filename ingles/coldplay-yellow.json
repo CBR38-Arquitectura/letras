@@ -1,0 +1,41 @@
+{
+  "artista": "Coldplay",
+  "cancion": "Yellow",
+  "nivel": "A2",
+  "expresiones": [
+    {
+      "frase": "look at the stars",
+      "significado": "mira las estrellas"
+    },
+    {
+      "frase": "they were all yellow",
+      "significado": "todas eran amarillas"
+    },
+    {
+      "frase": "for you I'd bleed myself dry",
+      "significado": "por ti me desangraría",
+      "nota": "'I'd' = I would."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "stars",
+      "tipo": "sust.",
+      "es": "estrellas",
+      "ejemplo": "Look at the stars."
+    },
+    {
+      "palabra": "bleed",
+      "tipo": "verbo",
+      "es": "sangrar",
+      "ejemplo": "My knee is bleeding."
+    },
+    {
+      "palabra": "skin",
+      "tipo": "sust.",
+      "es": "piel",
+      "ejemplo": "your skin and bones"
+    }
+  ],
+  "traducciones": {}
+}

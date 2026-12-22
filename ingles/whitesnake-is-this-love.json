@@ -1,0 +1,39 @@
+{
+  "artista": "Whitesnake",
+  "cancion": "Is This Love",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "is this love",
+      "significado": "¿es esto amor?",
+      "nota": "Pregunta con inversión."
+    },
+    {
+      "frase": "I can't stop thinking",
+      "significado": "no puedo dejar de pensar",
+      "nota": "'stop' + -ing."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "crazy",
+      "tipo": "adj.",
+      "es": "loco",
+      "ejemplo": "Drive me crazy."
+    },
+    {
+      "palabra": "waiting",
+      "tipo": "sust.",
+      "es": "espera",
+      "ejemplo": "The waiting."
+    },
+    {
+      "palabra": "burn",
+      "tipo": "verbo",
+      "es": "arder",
+      "ejemplo": "I burn for you."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

@@ -1,0 +1,40 @@
+{
+  "artista": "3 Doors Down",
+  "cancion": "Kryptonite",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "if I go crazy then will you still call me Superman?",
+      "significado": "si me vuelvo loco, ¿seguirás llamándome Superman?"
+    },
+    {
+      "frase": "I'm still alive",
+      "significado": "sigo vivo"
+    },
+    {
+      "frase": "will you be there and holding my hand?",
+      "significado": "¿estarás ahí cogiéndome la mano?"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "kryptonite",
+      "tipo": "sust.",
+      "es": "kriptonita",
+      "ejemplo": "Superman's weakness"
+    },
+    {
+      "palabra": "crazy",
+      "tipo": "adj.",
+      "es": "loco",
+      "ejemplo": "Go crazy."
+    },
+    {
+      "palabra": "superman",
+      "tipo": "sust.",
+      "es": "superhombre",
+      "ejemplo": "You're my Superman."
+    }
+  ],
+  "traducciones": {}
+}

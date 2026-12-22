@@ -1,0 +1,44 @@
+{
+  "artista": "Metallica",
+  "cancion": "One",
+  "nivel": "C1",
+  "expresiones": [
+    {
+      "frase": "I can't remember anything",
+      "significado": "no puedo recordar nada",
+      "nota": "'anything' en negativas."
+    },
+    {
+      "frase": "can't tell if this is true",
+      "significado": "no sé distinguir si es verdad",
+      "nota": "'tell' = saber, distinguir."
+    },
+    {
+      "frase": "hold my breath",
+      "significado": "contener la respiración",
+      "nota": "'hold your breath' = contener el aliento."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "breath",
+      "tipo": "sust.",
+      "es": "respiración, aliento",
+      "ejemplo": "Take a deep breath."
+    },
+    {
+      "palabra": "landmine",
+      "tipo": "sust.",
+      "es": "mina terrestre",
+      "ejemplo": "He stepped on a landmine."
+    },
+    {
+      "palabra": "darkness",
+      "tipo": "sust.",
+      "es": "oscuridad",
+      "ejemplo": "In the darkness."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

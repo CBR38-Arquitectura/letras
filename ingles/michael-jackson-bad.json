@@ -1,0 +1,31 @@
+{
+  "artista": "Michael Jackson",
+  "cancion": "Bad",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "who's bad",
+      "significado": "quién es el malo (el mejor)",
+      "nota": "'bad' en argot = muy bueno, el más chulo."
+    },
+    {
+      "frase": "the whole world has to answer right now",
+      "significado": "el mundo entero tiene que responder ya"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "bad",
+      "tipo": "adj.",
+      "es": "malo; (argot) genial",
+      "ejemplo": "You're bad!"
+    },
+    {
+      "palabra": "answer",
+      "tipo": "verbo",
+      "es": "responder",
+      "ejemplo": "Answer me."
+    }
+  ],
+  "traducciones": {}
+}

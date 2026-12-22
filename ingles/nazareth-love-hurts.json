@@ -1,0 +1,39 @@
+{
+  "artista": "Nazareth",
+  "cancion": "Love Hurts",
+  "nivel": "A2",
+  "expresiones": [
+    {
+      "frase": "love hurts",
+      "significado": "el amor duele",
+      "nota": "Sujeto + verbo con 's'."
+    },
+    {
+      "frase": "love scars",
+      "significado": "el amor deja cicatrices",
+      "nota": "'scar' = cicatrizar."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "hurt",
+      "tipo": "verbo",
+      "es": "doler",
+      "ejemplo": "It hurts."
+    },
+    {
+      "palabra": "scar",
+      "tipo": "sust.",
+      "es": "cicatriz",
+      "ejemplo": "A deep scar."
+    },
+    {
+      "palabra": "fool",
+      "tipo": "sust.",
+      "es": "tonto",
+      "ejemplo": "A fool in love."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

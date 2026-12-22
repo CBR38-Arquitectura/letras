@@ -1,0 +1,44 @@
+{
+  "artista": "Iron Maiden",
+  "cancion": "Run to the Hills",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "run to the hills",
+      "significado": "corred a las colinas",
+      "nota": "Imperativo."
+    },
+    {
+      "frase": "run for your lives",
+      "significado": "¡corred para salvar la vida!",
+      "nota": "Grito de huida."
+    },
+    {
+      "frase": "came across the sea",
+      "significado": "cruzaron el mar",
+      "nota": "'come across' = cruzar."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "hill",
+      "tipo": "sust.",
+      "es": "colina",
+      "ejemplo": "They climbed the hill."
+    },
+    {
+      "palabra": "tribe",
+      "tipo": "sust.",
+      "es": "tribu",
+      "ejemplo": "An ancient tribe."
+    },
+    {
+      "palabra": "soldier",
+      "tipo": "sust.",
+      "es": "soldado",
+      "ejemplo": "A young soldier."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

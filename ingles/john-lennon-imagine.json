@@ -1,0 +1,39 @@
+{
+  "artista": "John Lennon",
+  "cancion": "Imagine",
+  "nivel": "A2",
+  "expresiones": [
+    {
+      "frase": "imagine there's no heaven",
+      "significado": "imagina que no hay cielo",
+      "nota": "'there's' = hay."
+    },
+    {
+      "frase": "you may say I'm a dreamer",
+      "significado": "puedes decir que soy un soñador",
+      "nota": "'may' = puede que."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "dreamer",
+      "tipo": "sust.",
+      "es": "soñador",
+      "ejemplo": "A big dreamer."
+    },
+    {
+      "palabra": "countries",
+      "tipo": "sust.",
+      "es": "países",
+      "ejemplo": "Many countries."
+    },
+    {
+      "palabra": "peace",
+      "tipo": "sust.",
+      "es": "paz",
+      "ejemplo": "Live in peace."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

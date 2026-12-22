@@ -1,0 +1,39 @@
+{
+  "artista": "Prince",
+  "cancion": "Purple Rain",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "purple rain",
+      "significado": "lluvia púrpura",
+      "nota": "Imagen del fin del mundo y la fe."
+    },
+    {
+      "frase": "I never meant to cause you any sorrow",
+      "significado": "nunca quise causarte pena",
+      "nota": "'mean to' = tener intención."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "purple",
+      "tipo": "adj.",
+      "es": "morado",
+      "ejemplo": "A purple flower."
+    },
+    {
+      "palabra": "sorrow",
+      "tipo": "sust.",
+      "es": "pena",
+      "ejemplo": "Sorrow and pain."
+    },
+    {
+      "palabra": "laughing",
+      "tipo": "sust.",
+      "es": "risa",
+      "ejemplo": "Stop laughing."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

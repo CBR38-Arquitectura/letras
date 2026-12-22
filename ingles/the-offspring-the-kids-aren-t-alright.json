@@ -1,0 +1,44 @@
+{
+  "artista": "The Offspring",
+  "cancion": "The Kids Aren't Alright",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "the kids aren't alright",
+      "significado": "los chicos no están bien",
+      "nota": "'alright' = bien."
+    },
+    {
+      "frase": "when we were young",
+      "significado": "cuando éramos jóvenes",
+      "nota": "Pasado simple de 'be'."
+    },
+    {
+      "frase": "chances thrown",
+      "significado": "oportunidades tiradas",
+      "nota": "Participio 'thrown' de 'throw'."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "chance",
+      "tipo": "sust.",
+      "es": "oportunidad",
+      "ejemplo": "Give me a chance."
+    },
+    {
+      "palabra": "dream",
+      "tipo": "sust.",
+      "es": "sueño",
+      "ejemplo": "Follow your dreams."
+    },
+    {
+      "palabra": "waste",
+      "tipo": "sust.",
+      "es": "desperdicio",
+      "ejemplo": "What a waste."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

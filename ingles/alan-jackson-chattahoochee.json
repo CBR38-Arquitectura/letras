@@ -1,0 +1,39 @@
+{
+  "artista": "Alan Jackson",
+  "cancion": "Chattahoochee",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "way down yonder",
+      "significado": "allá abajo",
+      "nota": "'yonder' = allá (dialecto)."
+    },
+    {
+      "frase": "we didn't have much",
+      "significado": "no teníamos mucho",
+      "nota": "'not much' = poco."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "river",
+      "tipo": "sust.",
+      "es": "río",
+      "ejemplo": "Down by the river."
+    },
+    {
+      "palabra": "muddy",
+      "tipo": "adj.",
+      "es": "embarrado",
+      "ejemplo": "Muddy water."
+    },
+    {
+      "palabra": "catfish",
+      "tipo": "sust.",
+      "es": "bagre",
+      "ejemplo": "Catch a catfish."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

@@ -1,0 +1,44 @@
+{
+  "artista": "The Offspring",
+  "cancion": "Self Esteem",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "I'm just a sucker with no self esteem",
+      "significado": "solo soy un pringado sin autoestima",
+      "nota": "'sucker' = ingenuo, pringado."
+    },
+    {
+      "frase": "she says she's sorry",
+      "significado": "dice que lo siente",
+      "nota": "Estilo indirecto."
+    },
+    {
+      "frase": "I may be dumb",
+      "significado": "puede que sea tonto",
+      "nota": "'may' = posibilidad."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "self-esteem",
+      "tipo": "sust.",
+      "es": "autoestima",
+      "ejemplo": "Low self-esteem."
+    },
+    {
+      "palabra": "dumb",
+      "tipo": "adj.",
+      "es": "tonto",
+      "ejemplo": "That's a dumb idea."
+    },
+    {
+      "palabra": "friend",
+      "tipo": "sust.",
+      "es": "amigo",
+      "ejemplo": "My best friend."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

@@ -1,0 +1,42 @@
+{
+  "artista": "Bon Jovi",
+  "cancion": "Bed of Roses",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "bed of roses",
+      "significado": "lecho de rosas",
+      "nota": "'not a bed of roses' = no es un camino de rosas."
+    },
+    {
+      "frase": "I wanna lay you down",
+      "significado": "quiero tumbarte"
+    },
+    {
+      "frase": "sitting here wasted",
+      "significado": "aquí sentado, borracho",
+      "nota": "'wasted' (coloquial) = muy borracho."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "rose",
+      "tipo": "sust.",
+      "es": "rosa",
+      "ejemplo": "a red rose"
+    },
+    {
+      "palabra": "nails",
+      "tipo": "sust.",
+      "es": "clavos; uñas",
+      "ejemplo": "a bed of nails"
+    },
+    {
+      "palabra": "hotel room",
+      "tipo": "sust.",
+      "es": "habitación de hotel",
+      "ejemplo": "another hotel room"
+    }
+  ],
+  "traducciones": {}
+}

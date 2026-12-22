@@ -1,0 +1,40 @@
+{
+  "artista": "Avril Lavigne",
+  "cancion": "Complicated",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "why do you have to go and make things so complicated?",
+      "significado": "¿por qué tienes que complicarlo todo?"
+    },
+    {
+      "frase": "life's like this",
+      "significado": "la vida es así"
+    },
+    {
+      "frase": "you fall and you crawl and you break",
+      "significado": "te caes, te arrastras y te rompes"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "complicated",
+      "tipo": "adj.",
+      "es": "complicado",
+      "ejemplo": "It's complicated."
+    },
+    {
+      "palabra": "crawl",
+      "tipo": "verbo",
+      "es": "gatear, arrastrarse",
+      "ejemplo": "Babies crawl."
+    },
+    {
+      "palabra": "honest",
+      "tipo": "adj.",
+      "es": "sincero",
+      "ejemplo": "Be honest."
+    }
+  ],
+  "traducciones": {}
+}

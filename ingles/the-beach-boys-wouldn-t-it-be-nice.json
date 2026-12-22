@@ -1,0 +1,39 @@
+{
+  "artista": "The Beach Boys",
+  "cancion": "Wouldn't It Be Nice",
+  "nivel": "A2",
+  "expresiones": [
+    {
+      "frase": "wouldn't it be nice",
+      "significado": "¿no sería bonito?",
+      "nota": "Pregunta retórica con condicional."
+    },
+    {
+      "frase": "we could be married",
+      "significado": "podríamos estar casados",
+      "nota": "'could' = posibilidad."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "older",
+      "tipo": "adj.",
+      "es": "mayor",
+      "ejemplo": "When we're older."
+    },
+    {
+      "palabra": "married",
+      "tipo": "adj.",
+      "es": "casado",
+      "ejemplo": "Happily married."
+    },
+    {
+      "palabra": "wait",
+      "tipo": "verbo",
+      "es": "esperar",
+      "ejemplo": "Wait so long."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

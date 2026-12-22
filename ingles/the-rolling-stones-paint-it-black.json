@@ -1,0 +1,40 @@
+{
+  "artista": "The Rolling Stones",
+  "cancion": "Paint It, Black",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "paint it black",
+      "significado": "píntalo de negro"
+    },
+    {
+      "frase": "I see a red door",
+      "significado": "veo una puerta roja"
+    },
+    {
+      "frase": "turn my head",
+      "significado": "girar la cabeza"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "paint",
+      "tipo": "verbo",
+      "es": "pintar",
+      "ejemplo": "Paint the wall."
+    },
+    {
+      "palabra": "door",
+      "tipo": "sust.",
+      "es": "puerta",
+      "ejemplo": "Close the door."
+    },
+    {
+      "palabra": "fade",
+      "tipo": "verbo",
+      "es": "desvanecerse",
+      "ejemplo": "Colors fade."
+    }
+  ],
+  "traducciones": {}
+}

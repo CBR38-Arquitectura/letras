@@ -1,0 +1,44 @@
+{
+  "artista": "Elvis Presley",
+  "cancion": "Jailhouse Rock",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "threw a party",
+      "significado": "dio/organizó una fiesta",
+      "nota": "'throw a party' = montar una fiesta."
+    },
+    {
+      "frase": "county jail",
+      "significado": "la cárcel del condado",
+      "nota": "En EE. UU. el 'county' es una división administrativa."
+    },
+    {
+      "frase": "let's rock",
+      "significado": "¡vamos a bailar rock!",
+      "nota": "'rock' como verbo = bailar o tocar rock."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "warden",
+      "tipo": "sust.",
+      "es": "alcaide (director de la cárcel)",
+      "ejemplo": "The warden opened the gate."
+    },
+    {
+      "palabra": "jailhouse",
+      "tipo": "sust.",
+      "es": "cárcel",
+      "ejemplo": "He spent a night in the jailhouse."
+    },
+    {
+      "palabra": "band",
+      "tipo": "sust.",
+      "es": "grupo de música",
+      "ejemplo": "The band started to play."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

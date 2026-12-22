@@ -1,0 +1,39 @@
+{
+  "artista": "Morgan Wallen",
+  "cancion": "Last Night",
+  "nivel": "A2",
+  "expresiones": [
+    {
+      "frase": "last night",
+      "significado": "anoche",
+      "nota": "Sin preposición."
+    },
+    {
+      "frase": "we let the liquor talk",
+      "significado": "dejamos hablar al alcohol",
+      "nota": "'let' + objeto + verbo."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "liquor",
+      "tipo": "sust.",
+      "es": "licor",
+      "ejemplo": "Hard liquor."
+    },
+    {
+      "palabra": "talk",
+      "tipo": "verbo",
+      "es": "hablar",
+      "ejemplo": "Let's talk."
+    },
+    {
+      "palabra": "bad",
+      "tipo": "adj.",
+      "es": "malo",
+      "ejemplo": "A bad idea."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

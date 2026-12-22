@@ -1,0 +1,37 @@
+{
+  "artista": "Red Hot Chili Peppers",
+  "cancion": "Californication",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "dream of Californication",
+      "significado": "sueña con la californicación",
+      "nota": "Juego de palabras: California + fornication."
+    },
+    {
+      "frase": "space may be the final frontier",
+      "significado": "el espacio puede ser la última frontera"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "frontier",
+      "tipo": "sust.",
+      "es": "frontera",
+      "ejemplo": "the final frontier"
+    },
+    {
+      "palabra": "plastic surgery",
+      "tipo": "sust.",
+      "es": "cirugía estética",
+      "ejemplo": "plastic surgery"
+    },
+    {
+      "palabra": "earthquake",
+      "tipo": "sust.",
+      "es": "terremoto",
+      "ejemplo": "a big earthquake"
+    }
+  ],
+  "traducciones": {}
+}

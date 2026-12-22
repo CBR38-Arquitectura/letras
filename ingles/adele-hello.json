@@ -1,0 +1,59 @@
+{
+  "artista": "Adele",
+  "cancion": "Hello",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "after all these years",
+      "significado": "después de tantos años",
+      "nota": "'all these' = todos estos; muy usado para el tiempo."
+    },
+    {
+      "frase": "supposed to",
+      "significado": "se supone que",
+      "nota": "'be supposed to' + verbo = se supone que…"
+    },
+    {
+      "frase": "go over everything",
+      "significado": "repasarlo todo",
+      "nota": "'go over' = repasar, revisar."
+    },
+    {
+      "frase": "tear you apart",
+      "significado": "destrozarte por dentro",
+      "nota": "'tear apart' = romper en pedazos; en sentido figurado, destrozar emocionalmente."
+    },
+    {
+      "frase": "the other side",
+      "significado": "el otro lado",
+      "nota": "Aquí, el otro extremo de la línea telefónica… o de la vida."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "heal",
+      "tipo": "verbo",
+      "es": "curar, sanar",
+      "ejemplo": "Time heals all wounds."
+    },
+    {
+      "palabra": "anymore",
+      "tipo": "adv.",
+      "es": "ya no (con negación)",
+      "ejemplo": "I don't smoke anymore."
+    },
+    {
+      "palabra": "breaking",
+      "tipo": "verbo",
+      "es": "romper (break)",
+      "ejemplo": "Stop breaking things!"
+    },
+    {
+      "palabra": "outside",
+      "tipo": "adv.",
+      "es": "fuera",
+      "ejemplo": "Let's eat outside."
+    }
+  ],
+  "traducciones": {}
+}

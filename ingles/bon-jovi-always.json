@@ -1,0 +1,40 @@
+{
+  "artista": "Bon Jovi",
+  "cancion": "Always",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "I will love you always",
+      "significado": "te querré siempre"
+    },
+    {
+      "frase": "this romeo is bleeding",
+      "significado": "este Romeo está sangrando"
+    },
+    {
+      "frase": "till the stars don't shine",
+      "significado": "hasta que las estrellas no brillen"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "bleed",
+      "tipo": "verbo",
+      "es": "sangrar",
+      "ejemplo": "The wound is bleeding."
+    },
+    {
+      "palabra": "shine",
+      "tipo": "verbo",
+      "es": "brillar",
+      "ejemplo": "The sun is shining."
+    },
+    {
+      "palabra": "cry",
+      "tipo": "verbo",
+      "es": "llorar",
+      "ejemplo": "Don't cry."
+    }
+  ],
+  "traducciones": {}
+}

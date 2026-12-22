@@ -1,0 +1,40 @@
+{
+  "artista": "Michael Jackson",
+  "cancion": "Thriller",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "thriller night",
+      "significado": "noche de miedo"
+    },
+    {
+      "frase": "you're fighting for your life",
+      "significado": "luchas por tu vida"
+    },
+    {
+      "frase": "something evil's lurking in the dark",
+      "significado": "algo malvado acecha en la oscuridad"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "lurk",
+      "tipo": "verbo",
+      "es": "acechar",
+      "ejemplo": "Danger lurks everywhere."
+    },
+    {
+      "palabra": "evil",
+      "tipo": "adj.",
+      "es": "malvado",
+      "ejemplo": "an evil plan"
+    },
+    {
+      "palabra": "scream",
+      "tipo": "sust./verbo",
+      "es": "grito; gritar",
+      "ejemplo": "She screamed."
+    }
+  ],
+  "traducciones": {}
+}

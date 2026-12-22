@@ -1,0 +1,41 @@
+{
+  "artista": "The Cure",
+  "cancion": "Friday I'm in Love",
+  "nivel": "A2",
+  "expresiones": [
+    {
+      "frase": "Friday I'm in love",
+      "significado": "el viernes estoy enamorado"
+    },
+    {
+      "frase": "I don't care if Monday's blue",
+      "significado": "me da igual si el lunes es triste",
+      "nota": "'blue' = triste."
+    },
+    {
+      "frase": "it's Friday, I'm in love",
+      "significado": "es viernes, estoy enamorado"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "blue",
+      "tipo": "adj.",
+      "es": "azul; triste",
+      "ejemplo": "I'm feeling blue."
+    },
+    {
+      "palabra": "grey",
+      "tipo": "adj.",
+      "es": "gris",
+      "ejemplo": "Tuesday's grey"
+    },
+    {
+      "palabra": "heart attack",
+      "tipo": "sust.",
+      "es": "infarto",
+      "ejemplo": "a heart attack"
+    }
+  ],
+  "traducciones": {}
+}

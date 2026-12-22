@@ -1,0 +1,37 @@
+{
+  "artista": "The Police",
+  "cancion": "Roxanne",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "you don't have to put on the red light",
+      "significado": "no tienes que encender la luz roja",
+      "nota": "'put on' = encender, poner."
+    },
+    {
+      "frase": "walk the streets for money",
+      "significado": "hacer la calle por dinero"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "red light",
+      "tipo": "sust.",
+      "es": "luz roja",
+      "ejemplo": "red light district"
+    },
+    {
+      "palabra": "sell",
+      "tipo": "verbo",
+      "es": "vender",
+      "ejemplo": "sell your body"
+    },
+    {
+      "palabra": "wrong",
+      "tipo": "adj.",
+      "es": "equivocado, mal",
+      "ejemplo": "It's wrong."
+    }
+  ],
+  "traducciones": {}
+}

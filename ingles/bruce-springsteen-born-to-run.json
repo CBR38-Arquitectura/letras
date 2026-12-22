@@ -1,0 +1,40 @@
+{
+  "artista": "Bruce Springsteen",
+  "cancion": "Born to Run",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "born to run",
+      "significado": "nacidos para correr (huir)"
+    },
+    {
+      "frase": "tramps like us",
+      "significado": "vagabundos como nosotros"
+    },
+    {
+      "frase": "get out while we're young",
+      "significado": "salir mientras somos jóvenes"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "tramp",
+      "tipo": "sust.",
+      "es": "vagabundo",
+      "ejemplo": "tramps like us"
+    },
+    {
+      "palabra": "highway",
+      "tipo": "sust.",
+      "es": "autopista",
+      "ejemplo": "out on the highway"
+    },
+    {
+      "palabra": "trap",
+      "tipo": "sust.",
+      "es": "trampa",
+      "ejemplo": "It's a death trap."
+    }
+  ],
+  "traducciones": {}
+}

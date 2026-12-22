@@ -1,0 +1,44 @@
+{
+  "artista": "Pearl Jam",
+  "cancion": "Even Flow",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "even flow",
+      "significado": "flujo constante",
+      "nota": "'even' = regular, uniforme."
+    },
+    {
+      "frase": "thoughts arrive like butterflies",
+      "significado": "los pensamientos llegan como mariposas",
+      "nota": "Comparación con 'like'."
+    },
+    {
+      "frase": "he don't know",
+      "significado": "él no sabe",
+      "nota": "Gramática coloquial por 'he doesn't'."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "flow",
+      "tipo": "sust.",
+      "es": "flujo",
+      "ejemplo": "The flow of water."
+    },
+    {
+      "palabra": "butterfly",
+      "tipo": "sust.",
+      "es": "mariposa",
+      "ejemplo": "A beautiful butterfly."
+    },
+    {
+      "palabra": "pillow",
+      "tipo": "sust.",
+      "es": "almohada",
+      "ejemplo": "A soft pillow."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

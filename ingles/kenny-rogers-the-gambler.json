@@ -1,0 +1,39 @@
+{
+  "artista": "Kenny Rogers",
+  "cancion": "The Gambler",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "know when to hold 'em",
+      "significado": "saber cuándo aguantar",
+      "nota": "'hold' = mantener la mano."
+    },
+    {
+      "frase": "know when to fold 'em",
+      "significado": "saber cuándo retirarse",
+      "nota": "'fold' = abandonar la mano."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "gambler",
+      "tipo": "sust.",
+      "es": "jugador (de apuestas)",
+      "ejemplo": "An old gambler."
+    },
+    {
+      "palabra": "cards",
+      "tipo": "sust.",
+      "es": "cartas",
+      "ejemplo": "Deal the cards."
+    },
+    {
+      "palabra": "ace",
+      "tipo": "sust.",
+      "es": "as",
+      "ejemplo": "An ace."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

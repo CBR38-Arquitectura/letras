@@ -1,0 +1,42 @@
+{
+  "artista": "Blink-182",
+  "cancion": "I Miss You",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "don't waste your time on me",
+      "significado": "no pierdas el tiempo conmigo",
+      "nota": "'waste time on' = perder el tiempo con."
+    },
+    {
+      "frase": "I miss you",
+      "significado": "te echo de menos",
+      "nota": "'miss' = echar de menos; ojo, también 'perder' (un tren)."
+    },
+    {
+      "frase": "where are you?",
+      "significado": "¿dónde estás?"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "miss",
+      "tipo": "verbo",
+      "es": "echar de menos",
+      "ejemplo": "I miss you."
+    },
+    {
+      "palabra": "voice",
+      "tipo": "sust.",
+      "es": "voz",
+      "ejemplo": "the voice inside my head"
+    },
+    {
+      "palabra": "waste",
+      "tipo": "verbo",
+      "es": "desperdiciar",
+      "ejemplo": "Don't waste time."
+    }
+  ],
+  "traducciones": {}
+}

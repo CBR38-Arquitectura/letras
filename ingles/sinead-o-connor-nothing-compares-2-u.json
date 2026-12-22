@@ -1,0 +1,39 @@
+{
+  "artista": "Sinéad O'Connor",
+  "cancion": "Nothing Compares 2 U",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "nothing compares to you",
+      "significado": "nada se compara contigo",
+      "nota": "'compare to' = compararse con."
+    },
+    {
+      "frase": "since you've been gone",
+      "significado": "desde que te fuiste",
+      "nota": "Presente perfecto con 'since'."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "compare",
+      "tipo": "verbo",
+      "es": "comparar",
+      "ejemplo": "Don't compare."
+    },
+    {
+      "palabra": "restaurant",
+      "tipo": "sust.",
+      "es": "restaurante",
+      "ejemplo": "A fancy restaurant."
+    },
+    {
+      "palabra": "flowers",
+      "tipo": "sust.",
+      "es": "flores",
+      "ejemplo": "Fresh flowers."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

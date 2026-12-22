@@ -1,0 +1,40 @@
+{
+  "artista": "Bonnie Tyler",
+  "cancion": "Total Eclipse of the Heart",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "turn around",
+      "significado": "date la vuelta"
+    },
+    {
+      "frase": "once upon a time",
+      "significado": "érase una vez"
+    },
+    {
+      "frase": "total eclipse of the heart",
+      "significado": "eclipse total del corazón"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "eclipse",
+      "tipo": "sust.",
+      "es": "eclipse",
+      "ejemplo": "a solar eclipse"
+    },
+    {
+      "palabra": "fall apart",
+      "tipo": "phrasal verb",
+      "es": "venirse abajo",
+      "ejemplo": "I'm falling apart."
+    },
+    {
+      "palabra": "tears",
+      "tipo": "sust.",
+      "es": "lágrimas",
+      "ejemplo": "in tears"
+    }
+  ],
+  "traducciones": {}
+}

@@ -1,0 +1,40 @@
+{
+  "artista": "The Beatles",
+  "cancion": "Twist and Shout",
+  "nivel": "A2",
+  "expresiones": [
+    {
+      "frase": "shake it up, baby",
+      "significado": "muévete, nena"
+    },
+    {
+      "frase": "twist and shout",
+      "significado": "baila el twist y grita"
+    },
+    {
+      "frase": "work it on out",
+      "significado": "dale, suéltate"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "shake",
+      "tipo": "verbo",
+      "es": "sacudir, mover",
+      "ejemplo": "Shake your body."
+    },
+    {
+      "palabra": "shout",
+      "tipo": "verbo",
+      "es": "gritar",
+      "ejemplo": "Don't shout."
+    },
+    {
+      "palabra": "twist",
+      "tipo": "sust.",
+      "es": "twist (baile); giro",
+      "ejemplo": "Let's do the twist."
+    }
+  ],
+  "traducciones": {}
+}

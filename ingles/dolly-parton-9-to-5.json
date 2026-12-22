@@ -1,0 +1,39 @@
+{
+  "artista": "Dolly Parton",
+  "cancion": "9 to 5",
+  "nivel": "A2",
+  "expresiones": [
+    {
+      "frase": "working 9 to 5",
+      "significado": "trabajando de 9 a 5",
+      "nota": "Jornada laboral."
+    },
+    {
+      "frase": "what a way to make a living",
+      "significado": "menuda forma de ganarse la vida",
+      "nota": "'make a living' = ganarse la vida."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "boss",
+      "tipo": "sust.",
+      "es": "jefe",
+      "ejemplo": "My boss."
+    },
+    {
+      "palabra": "living",
+      "tipo": "sust.",
+      "es": "sustento",
+      "ejemplo": "Earn a living."
+    },
+    {
+      "palabra": "coffee",
+      "tipo": "sust.",
+      "es": "café",
+      "ejemplo": "A cup of coffee."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

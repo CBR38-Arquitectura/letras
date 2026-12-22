@@ -1,0 +1,44 @@
+{
+  "artista": "Pink Floyd",
+  "cancion": "Another Brick in the Wall, Pt. 2",
+  "nivel": "A2",
+  "expresiones": [
+    {
+      "frase": "we don't need no education",
+      "significado": "no necesitamos educación",
+      "nota": "Doble negación coloquial; lo correcto sería 'any education'."
+    },
+    {
+      "frase": "thought control",
+      "significado": "control del pensamiento",
+      "nota": "Sustantivo usado como adjetivo: 'thought' + 'control'."
+    },
+    {
+      "frase": "leave them kids alone",
+      "significado": "dejad en paz a los chicos",
+      "nota": "'leave alone' = dejar en paz; 'them kids' es coloquial por 'those kids'."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "brick",
+      "tipo": "sust.",
+      "es": "ladrillo",
+      "ejemplo": "The wall is made of bricks."
+    },
+    {
+      "palabra": "teacher",
+      "tipo": "sust.",
+      "es": "profesor",
+      "ejemplo": "My teacher is very kind."
+    },
+    {
+      "palabra": "classroom",
+      "tipo": "sust.",
+      "es": "aula",
+      "ejemplo": "The classroom was empty."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

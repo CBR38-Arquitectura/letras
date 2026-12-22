@@ -1,0 +1,40 @@
+{
+  "artista": "Blink-182",
+  "cancion": "All the Small Things",
+  "nivel": "A2",
+  "expresiones": [
+    {
+      "frase": "all the small things",
+      "significado": "todas las pequeñas cosas"
+    },
+    {
+      "frase": "true care, truth brings",
+      "significado": "cuidado verdadero, la verdad trae"
+    },
+    {
+      "frase": "say it ain't so",
+      "significado": "di que no es así"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "small",
+      "tipo": "adj.",
+      "es": "pequeño",
+      "ejemplo": "a small thing"
+    },
+    {
+      "palabra": "truth",
+      "tipo": "sust.",
+      "es": "verdad",
+      "ejemplo": "the truth"
+    },
+    {
+      "palabra": "lie",
+      "tipo": "verbo",
+      "es": "tumbarse; mentir",
+      "ejemplo": "I'll lie on the bed."
+    }
+  ],
+  "traducciones": {}
+}

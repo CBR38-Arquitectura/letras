@@ -1,0 +1,40 @@
+{
+  "artista": "AC/DC",
+  "cancion": "Back in Black",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "back in black",
+      "significado": "de vuelta, de negro"
+    },
+    {
+      "frase": "I've been looking at the sky",
+      "significado": "he estado mirando al cielo"
+    },
+    {
+      "frase": "let loose from the noose",
+      "significado": "suelto de la soga"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "noose",
+      "tipo": "sust.",
+      "es": "soga (de horca)",
+      "ejemplo": "the hangman's noose"
+    },
+    {
+      "palabra": "hearse",
+      "tipo": "sust.",
+      "es": "coche fúnebre",
+      "ejemplo": "a black hearse"
+    },
+    {
+      "palabra": "loose",
+      "tipo": "adj.",
+      "es": "suelto",
+      "ejemplo": "The screw is loose."
+    }
+  ],
+  "traducciones": {}
+}

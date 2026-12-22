@@ -1,0 +1,47 @@
+{
+  "artista": "Tracy Chapman",
+  "cancion": "Fast Car",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "you got a fast car",
+      "significado": "tienes un coche rápido"
+    },
+    {
+      "frase": "make a decision",
+      "significado": "tomar una decisión",
+      "nota": "'make', no 'take', en inglés británico y americano."
+    },
+    {
+      "frase": "leave tonight or live and die this way",
+      "significado": "irnos esta noche o vivir y morir así"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "checkout girl",
+      "tipo": "sust.",
+      "es": "cajera",
+      "ejemplo": "I work as a checkout girl."
+    },
+    {
+      "palabra": "shelter",
+      "tipo": "sust.",
+      "es": "refugio",
+      "ejemplo": "We need a shelter."
+    },
+    {
+      "palabra": "bottle",
+      "tipo": "sust.",
+      "es": "botella",
+      "ejemplo": "He lives with a bottle."
+    },
+    {
+      "palabra": "belong",
+      "tipo": "verbo",
+      "es": "pertenecer",
+      "ejemplo": "I felt I belonged."
+    }
+  ],
+  "traducciones": {}
+}

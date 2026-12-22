@@ -1,0 +1,30 @@
+{
+  "artista": "Bon Jovi",
+  "cancion": "Runaway",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "runaway",
+      "significado": "fugitiva, la que se escapa de casa"
+    },
+    {
+      "frase": "she's a little runaway",
+      "significado": "es una pequeña fugitiva"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "run away",
+      "tipo": "phrasal verb",
+      "es": "escaparse, huir",
+      "ejemplo": "He ran away from home."
+    },
+    {
+      "palabra": "lonely",
+      "tipo": "adj.",
+      "es": "solitario",
+      "ejemplo": "a lonely night"
+    }
+  ],
+  "traducciones": {}
+}

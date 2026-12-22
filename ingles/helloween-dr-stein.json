@@ -1,0 +1,39 @@
+{
+  "artista": "Helloween",
+  "cancion": "Dr. Stein",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "Dr. Stein grows funny creatures",
+      "significado": "el Dr. Stein cría criaturas raras",
+      "nota": "'grow' = criar, cultivar."
+    },
+    {
+      "frase": "lets them run",
+      "significado": "las deja correr",
+      "nota": "'let' + objeto + verbo."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "creature",
+      "tipo": "sust.",
+      "es": "criatura",
+      "ejemplo": "A strange creature."
+    },
+    {
+      "palabra": "clone",
+      "tipo": "verbo",
+      "es": "clonar",
+      "ejemplo": "Clone a sheep."
+    },
+    {
+      "palabra": "funny",
+      "tipo": "adj.",
+      "es": "gracioso, raro",
+      "ejemplo": "A funny smell."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

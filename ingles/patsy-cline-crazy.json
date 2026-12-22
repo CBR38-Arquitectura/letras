@@ -1,0 +1,39 @@
+{
+  "artista": "Patsy Cline",
+  "cancion": "Crazy",
+  "nivel": "A2",
+  "expresiones": [
+    {
+      "frase": "crazy for feeling so lonely",
+      "significado": "loca por sentirme tan sola",
+      "nota": "'for' + gerundio = por."
+    },
+    {
+      "frase": "I knew you'd love me",
+      "significado": "sabía que me querrías",
+      "nota": "Estilo indirecto."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "crazy",
+      "tipo": "adj.",
+      "es": "loco",
+      "ejemplo": "Go crazy."
+    },
+    {
+      "palabra": "lonely",
+      "tipo": "adj.",
+      "es": "sola",
+      "ejemplo": "Feel lonely."
+    },
+    {
+      "palabra": "worry",
+      "tipo": "verbo",
+      "es": "preocuparse",
+      "ejemplo": "Don't worry."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

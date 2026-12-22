@@ -1,0 +1,39 @@
+{
+  "artista": "Red Hot Chili Peppers",
+  "cancion": "Give It Away",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "give it away",
+      "significado": "dalo, regálalo",
+      "nota": "Verbo frasal: 'give away' = regalar, deshacerse de."
+    },
+    {
+      "frase": "what I've got",
+      "significado": "lo que tengo",
+      "nota": "'have got' = tener."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "greedy",
+      "tipo": "adj.",
+      "es": "codicioso",
+      "ejemplo": "Don't be greedy."
+    },
+    {
+      "palabra": "keep",
+      "tipo": "verbo",
+      "es": "quedarse, guardar",
+      "ejemplo": "Keep the change."
+    },
+    {
+      "palabra": "realize",
+      "tipo": "verbo",
+      "es": "darse cuenta",
+      "ejemplo": "I realized it late."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

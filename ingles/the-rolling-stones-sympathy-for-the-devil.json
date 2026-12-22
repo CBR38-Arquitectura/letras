@@ -1,0 +1,44 @@
+{
+  "artista": "The Rolling Stones",
+  "cancion": "Sympathy for the Devil",
+  "nivel": "C1",
+  "expresiones": [
+    {
+      "frase": "pleased to meet you",
+      "significado": "encantado de conocerle",
+      "nota": "Saludo formal al presentarse."
+    },
+    {
+      "frase": "hope you guess my name",
+      "significado": "espero que adivine mi nombre",
+      "nota": "'guess' = adivinar."
+    },
+    {
+      "frase": "what's puzzling you",
+      "significado": "lo que le desconcierta",
+      "nota": "'puzzle' = desconcertar, intrigar."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "sympathy",
+      "tipo": "sust.",
+      "es": "compasión, simpatía",
+      "ejemplo": "I have sympathy for him."
+    },
+    {
+      "palabra": "wealth",
+      "tipo": "sust.",
+      "es": "riqueza",
+      "ejemplo": "Wealth doesn't bring happiness."
+    },
+    {
+      "palabra": "taste",
+      "tipo": "sust.",
+      "es": "gusto",
+      "ejemplo": "She has good taste."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

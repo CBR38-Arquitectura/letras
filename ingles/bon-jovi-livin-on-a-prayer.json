@@ -1,0 +1,47 @@
+{
+  "artista": "Bon Jovi",
+  "cancion": "Livin' on a Prayer",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "livin' on a prayer",
+      "significado": "viviendo de una oración, de milagro",
+      "nota": "'livin'' = living."
+    },
+    {
+      "frase": "halfway there",
+      "significado": "a mitad de camino"
+    },
+    {
+      "frase": "take my hand",
+      "significado": "dame la mano"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "union",
+      "tipo": "sust.",
+      "es": "sindicato",
+      "ejemplo": "He's on strike with the union."
+    },
+    {
+      "palabra": "dock",
+      "tipo": "sust.",
+      "es": "muelle",
+      "ejemplo": "He worked on the docks."
+    },
+    {
+      "palabra": "strike",
+      "tipo": "sust.",
+      "es": "huelga",
+      "ejemplo": "The workers are on strike."
+    },
+    {
+      "palabra": "tough",
+      "tipo": "adj.",
+      "es": "duro, difícil",
+      "ejemplo": "Times are tough."
+    }
+  ],
+  "traducciones": {}
+}

@@ -1,0 +1,39 @@
+{
+  "artista": "Eric Clapton",
+  "cancion": "Tears in Heaven",
+  "nivel": "A2",
+  "expresiones": [
+    {
+      "frase": "would you know my name",
+      "significado": "¿sabrías mi nombre?",
+      "nota": "Condicional."
+    },
+    {
+      "frase": "I must be strong",
+      "significado": "debo ser fuerte",
+      "nota": "'must' = obligación."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "tears",
+      "tipo": "sust.",
+      "es": "lágrimas",
+      "ejemplo": "Tears of joy."
+    },
+    {
+      "palabra": "heaven",
+      "tipo": "sust.",
+      "es": "cielo",
+      "ejemplo": "In heaven."
+    },
+    {
+      "palabra": "strong",
+      "tipo": "adj.",
+      "es": "fuerte",
+      "ejemplo": "Be strong."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

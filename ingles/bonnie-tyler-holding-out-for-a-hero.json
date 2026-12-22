@@ -1,0 +1,41 @@
+{
+  "artista": "Bonnie Tyler",
+  "cancion": "Holding Out for a Hero",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "I need a hero",
+      "significado": "necesito un héroe"
+    },
+    {
+      "frase": "holding out for a hero",
+      "significado": "esperando a un héroe",
+      "nota": "'hold out for' = aguantar esperando algo."
+    },
+    {
+      "frase": "he's gotta be strong",
+      "significado": "tiene que ser fuerte"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "hero",
+      "tipo": "sust.",
+      "es": "héroe",
+      "ejemplo": "a real hero"
+    },
+    {
+      "palabra": "fresh",
+      "tipo": "adj.",
+      "es": "fresco",
+      "ejemplo": "fresh from the fight"
+    },
+    {
+      "palabra": "white knight",
+      "tipo": "sust.",
+      "es": "caballero blanco",
+      "ejemplo": "Where's the white knight?"
+    }
+  ],
+  "traducciones": {}
+}

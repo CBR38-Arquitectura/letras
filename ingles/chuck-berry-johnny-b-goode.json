@@ -1,0 +1,44 @@
+{
+  "artista": "Chuck Berry",
+  "cancion": "Johnny B. Goode",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "go, go",
+      "significado": "¡venga, vamos!",
+      "nota": "Grito de ánimo repetido."
+    },
+    {
+      "frase": "way back up in the woods",
+      "significado": "allá lejos, en el bosque",
+      "nota": "'way back' refuerza la distancia."
+    },
+    {
+      "frase": "play a guitar just like ringing a bell",
+      "significado": "tocar la guitarra con soltura",
+      "nota": "Comparación: tan fácil como tocar una campana."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "cabin",
+      "tipo": "sust.",
+      "es": "cabaña",
+      "ejemplo": "They lived in a log cabin."
+    },
+    {
+      "palabra": "railroad",
+      "tipo": "sust.",
+      "es": "ferrocarril",
+      "ejemplo": "He walked along the railroad."
+    },
+    {
+      "palabra": "rhythm",
+      "tipo": "sust.",
+      "es": "ritmo",
+      "ejemplo": "Keep the rhythm."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

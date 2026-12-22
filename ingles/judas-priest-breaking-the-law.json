@@ -1,0 +1,39 @@
+{
+  "artista": "Judas Priest",
+  "cancion": "Breaking the Law",
+  "nivel": "A2",
+  "expresiones": [
+    {
+      "frase": "breaking the law",
+      "significado": "saltándome la ley",
+      "nota": "'break the law' = delinquir."
+    },
+    {
+      "frase": "there I was",
+      "significado": "allí estaba yo",
+      "nota": "Inicio típico de relato."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "law",
+      "tipo": "sust.",
+      "es": "ley",
+      "ejemplo": "Obey the law."
+    },
+    {
+      "palabra": "wasted",
+      "tipo": "adj.",
+      "es": "malgastado",
+      "ejemplo": "Wasted years."
+    },
+    {
+      "palabra": "frustrated",
+      "tipo": "adj.",
+      "es": "frustrado",
+      "ejemplo": "I feel frustrated."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

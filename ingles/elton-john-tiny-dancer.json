@@ -1,0 +1,36 @@
+{
+  "artista": "Elton John",
+  "cancion": "Tiny Dancer",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "hold me closer, tiny dancer",
+      "significado": "abrázame más fuerte, pequeña bailarina"
+    },
+    {
+      "frase": "count the headlights on the highway",
+      "significado": "cuenta los faros en la autopista"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "tiny",
+      "tipo": "adj.",
+      "es": "diminuto",
+      "ejemplo": "a tiny house"
+    },
+    {
+      "palabra": "headlights",
+      "tipo": "sust.",
+      "es": "faros (de coche)",
+      "ejemplo": "Turn on the headlights."
+    },
+    {
+      "palabra": "seamstress",
+      "tipo": "sust.",
+      "es": "costurera",
+      "ejemplo": "the seamstress for the band"
+    }
+  ],
+  "traducciones": {}
+}

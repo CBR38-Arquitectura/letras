@@ -1,0 +1,40 @@
+{
+  "artista": "Bryan Adams",
+  "cancion": "Summer of '69",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "those were the best days of my life",
+      "significado": "esos fueron los mejores días de mi vida"
+    },
+    {
+      "frase": "I got my first real six-string",
+      "significado": "conseguí mi primera guitarra de seis cuerdas de verdad"
+    },
+    {
+      "frase": "played it till my fingers bled",
+      "significado": "la toqué hasta que me sangraron los dedos"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "five-and-dime",
+      "tipo": "sust.",
+      "es": "tienda de todo a cien",
+      "ejemplo": "bought it at the five-and-dime"
+    },
+    {
+      "palabra": "porch",
+      "tipo": "sust.",
+      "es": "porche",
+      "ejemplo": "on your mama's porch"
+    },
+    {
+      "palabra": "drive-in",
+      "tipo": "sust.",
+      "es": "autocine",
+      "ejemplo": "at the drive-in"
+    }
+  ],
+  "traducciones": {}
+}

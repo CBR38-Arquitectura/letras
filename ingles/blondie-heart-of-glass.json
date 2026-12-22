@@ -1,0 +1,44 @@
+{
+  "artista": "Blondie",
+  "cancion": "Heart of Glass",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "once I had a love",
+      "significado": "una vez tuve un amor",
+      "nota": "'once' = una vez, en el pasado."
+    },
+    {
+      "frase": "soon turned out",
+      "significado": "pronto resultó",
+      "nota": "'turn out' = resultar ser."
+    },
+    {
+      "frase": "heart of glass",
+      "significado": "corazón de cristal",
+      "nota": "Metáfora de fragilidad."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "glass",
+      "tipo": "sust.",
+      "es": "cristal, vidrio",
+      "ejemplo": "A glass of water."
+    },
+    {
+      "palabra": "trust",
+      "tipo": "sust.",
+      "es": "confianza",
+      "ejemplo": "Trust is important."
+    },
+    {
+      "palabra": "fool",
+      "tipo": "sust.",
+      "es": "tonto",
+      "ejemplo": "Don't be a fool."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

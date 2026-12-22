@@ -1,0 +1,60 @@
+{
+  "artista": "Coldplay",
+  "cancion": "Viva la Vida",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "i used to rule the world",
+      "significado": "antes gobernaba el mundo",
+      "nota": "'used to' + verbo = solía / antes (hábito pasado que ya no ocurre)."
+    },
+    {
+      "frase": "gave the word",
+      "significado": "daba la orden",
+      "nota": "'give the word' = dar la señal u orden."
+    },
+    {
+      "frase": "sweep the streets",
+      "significado": "barrer las calles",
+      "nota": "'sweep' = barrer."
+    },
+    {
+      "frase": "who would ever want to be king",
+      "significado": "quién querría ser rey",
+      "nota": "'ever' refuerza: ¿quién, en algún momento…?"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "rule",
+      "tipo": "verbo",
+      "es": "gobernar, reinar",
+      "ejemplo": "The queen ruled for 70 years."
+    },
+    {
+      "palabra": "choir",
+      "tipo": "sust.",
+      "es": "coro",
+      "ejemplo": "She sings in a choir."
+    },
+    {
+      "palabra": "foreign",
+      "tipo": "adj.",
+      "es": "extranjero",
+      "ejemplo": "a foreign country"
+    },
+    {
+      "palabra": "castle",
+      "tipo": "sust.",
+      "es": "castillo",
+      "ejemplo": "an old castle"
+    },
+    {
+      "palabra": "pillar",
+      "tipo": "sust.",
+      "es": "pilar, columna",
+      "ejemplo": "pillars of salt = estatuas de sal"
+    }
+  ],
+  "traducciones": {}
+}

@@ -1,0 +1,39 @@
+{
+  "artista": "Mötley Crüe",
+  "cancion": "Home Sweet Home",
+  "nivel": "A2",
+  "expresiones": [
+    {
+      "frase": "home sweet home",
+      "significado": "hogar, dulce hogar",
+      "nota": "Expresión fija."
+    },
+    {
+      "frase": "I'm on my way",
+      "significado": "voy de camino",
+      "nota": "'on my way' = en camino."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "home",
+      "tipo": "sust.",
+      "es": "hogar",
+      "ejemplo": "Back home."
+    },
+    {
+      "palabra": "sweet",
+      "tipo": "adj.",
+      "es": "dulce",
+      "ejemplo": "Sweet dreams."
+    },
+    {
+      "palabra": "road",
+      "tipo": "sust.",
+      "es": "carretera",
+      "ejemplo": "On the road."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

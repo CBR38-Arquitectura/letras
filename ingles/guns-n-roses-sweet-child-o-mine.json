@@ -1,0 +1,42 @@
+{
+  "artista": "Guns N' Roses",
+  "cancion": "Sweet Child O' Mine",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "sweet child o' mine",
+      "significado": "dulce niña mía",
+      "nota": "o' = of."
+    },
+    {
+      "frase": "where do we go now?",
+      "significado": "¿adónde vamos ahora?"
+    },
+    {
+      "frase": "her hair reminds me of a warm safe place",
+      "significado": "su pelo me recuerda a un lugar cálido y seguro",
+      "nota": "'remind of' = recordar a."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "remind",
+      "tipo": "verbo",
+      "es": "recordar a",
+      "ejemplo": "You remind me of my father."
+    },
+    {
+      "palabra": "childhood",
+      "tipo": "sust.",
+      "es": "infancia",
+      "ejemplo": "a happy childhood"
+    },
+    {
+      "palabra": "skies",
+      "tipo": "sust.",
+      "es": "cielos",
+      "ejemplo": "blue skies"
+    }
+  ],
+  "traducciones": {}
+}

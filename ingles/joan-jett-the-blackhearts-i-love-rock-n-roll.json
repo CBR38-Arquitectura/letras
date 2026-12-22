@@ -1,0 +1,36 @@
+{
+  "artista": "Joan Jett & the Blackhearts",
+  "cancion": "I Love Rock 'n' Roll",
+  "nivel": "A2",
+  "expresiones": [
+    {
+      "frase": "put another dime in the jukebox, baby",
+      "significado": "echa otra moneda en la máquina de discos"
+    },
+    {
+      "frase": "so come and take your time and dance with me",
+      "significado": "ven, tómate tu tiempo y baila conmigo"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "jukebox",
+      "tipo": "sust.",
+      "es": "máquina de discos",
+      "ejemplo": "Play it on the jukebox."
+    },
+    {
+      "palabra": "dime",
+      "tipo": "sust.",
+      "es": "moneda de 10 céntimos",
+      "ejemplo": "a dime"
+    },
+    {
+      "palabra": "record",
+      "tipo": "sust.",
+      "es": "disco",
+      "ejemplo": "my favorite record"
+    }
+  ],
+  "traducciones": {}
+}

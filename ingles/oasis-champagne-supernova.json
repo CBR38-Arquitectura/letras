@@ -1,0 +1,37 @@
+{
+  "artista": "Oasis",
+  "cancion": "Champagne Supernova",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "champagne supernova in the sky",
+      "significado": "supernova de champán en el cielo"
+    },
+    {
+      "frase": "where were you while we were getting high?",
+      "significado": "¿dónde estabas mientras nos colocábamos?",
+      "nota": "'get high' = drogarse, colocarse."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "slowly",
+      "tipo": "adv.",
+      "es": "lentamente",
+      "ejemplo": "walking slowly"
+    },
+    {
+      "palabra": "hall",
+      "tipo": "sust.",
+      "es": "pasillo, vestíbulo",
+      "ejemplo": "down the hall"
+    },
+    {
+      "palabra": "cannonball",
+      "tipo": "sust.",
+      "es": "bala de cañón",
+      "ejemplo": "faster than a cannonball"
+    }
+  ],
+  "traducciones": {}
+}

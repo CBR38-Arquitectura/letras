@@ -1,0 +1,42 @@
+{
+  "artista": "Creedence Clearwater Revival",
+  "cancion": "Fortunate Son",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "it ain't me",
+      "significado": "no soy yo",
+      "nota": "'ain't' coloquial."
+    },
+    {
+      "frase": "I ain't no senator's son",
+      "significado": "no soy hijo de senador"
+    },
+    {
+      "frase": "born silver spoon in hand",
+      "significado": "nacido con cuchara de plata",
+      "nota": "'born with a silver spoon' = nacer rico."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "fortunate",
+      "tipo": "adj.",
+      "es": "afortunado",
+      "ejemplo": "a fortunate man"
+    },
+    {
+      "palabra": "senator",
+      "tipo": "sust.",
+      "es": "senador",
+      "ejemplo": "a U.S. senator"
+    },
+    {
+      "palabra": "flag",
+      "tipo": "sust.",
+      "es": "bandera",
+      "ejemplo": "wave the flag"
+    }
+  ],
+  "traducciones": {}
+}

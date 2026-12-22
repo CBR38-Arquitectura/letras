@@ -1,0 +1,41 @@
+{
+  "artista": "Tom Petty",
+  "cancion": "Free Fallin'",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "free fallin'",
+      "significado": "en caída libre"
+    },
+    {
+      "frase": "a good girl",
+      "significado": "una buena chica"
+    },
+    {
+      "frase": "crazy 'bout Elvis",
+      "significado": "loca por Elvis",
+      "nota": "'bout = about."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "freeway",
+      "tipo": "sust.",
+      "es": "autopista",
+      "ejemplo": "Take the freeway."
+    },
+    {
+      "palabra": "vampire",
+      "tipo": "sust.",
+      "es": "vampiro",
+      "ejemplo": "a vampire movie"
+    },
+    {
+      "palabra": "brokenhearted",
+      "tipo": "adj.",
+      "es": "con el corazón roto",
+      "ejemplo": "She left me brokenhearted."
+    }
+  ],
+  "traducciones": {}
+}

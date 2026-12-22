@@ -1,0 +1,40 @@
+{
+  "artista": "Hoobastank",
+  "cancion": "The Reason",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "I'm not a perfect person",
+      "significado": "no soy una persona perfecta"
+    },
+    {
+      "frase": "I've found a reason for me",
+      "significado": "he encontrado una razón para mí"
+    },
+    {
+      "frase": "you're the reason",
+      "significado": "tú eres la razón"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "reason",
+      "tipo": "sust.",
+      "es": "razón, motivo",
+      "ejemplo": "for no reason"
+    },
+    {
+      "palabra": "hurt",
+      "tipo": "verbo",
+      "es": "herir",
+      "ejemplo": "I never meant to hurt you."
+    },
+    {
+      "palabra": "mean",
+      "tipo": "verbo",
+      "es": "tener intención",
+      "ejemplo": "I didn't mean it."
+    }
+  ],
+  "traducciones": {}
+}

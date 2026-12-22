@@ -1,0 +1,34 @@
+{
+  "artista": "Michael Jackson",
+  "cancion": "Rock with You",
+  "nivel": "A2",
+  "expresiones": [
+    {
+      "frase": "I wanna rock with you",
+      "significado": "quiero bailar contigo"
+    },
+    {
+      "frase": "all night",
+      "significado": "toda la noche"
+    },
+    {
+      "frase": "dance you into day",
+      "significado": "bailar contigo hasta el amanecer"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "rock",
+      "tipo": "verbo",
+      "es": "bailar, moverse",
+      "ejemplo": "Rock with me."
+    },
+    {
+      "palabra": "girl",
+      "tipo": "sust.",
+      "es": "chica",
+      "ejemplo": "Girl, close your eyes."
+    }
+  ],
+  "traducciones": {}
+}

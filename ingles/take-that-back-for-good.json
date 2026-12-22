@@ -1,0 +1,39 @@
+{
+  "artista": "Take That",
+  "cancion": "Back for Good",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "back for good",
+      "significado": "de vuelta para siempre",
+      "nota": "'for good' = para siempre."
+    },
+    {
+      "frase": "whatever I said",
+      "significado": "dijera lo que dijera",
+      "nota": "'whatever' = lo que sea."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "forgive",
+      "tipo": "verbo",
+      "es": "perdonar",
+      "ejemplo": "Forgive me."
+    },
+    {
+      "palabra": "cup",
+      "tipo": "sust.",
+      "es": "taza",
+      "ejemplo": "A coffee cup."
+    },
+    {
+      "palabra": "lipstick",
+      "tipo": "sust.",
+      "es": "pintalabios",
+      "ejemplo": "Red lipstick."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

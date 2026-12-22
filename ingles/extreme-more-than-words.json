@@ -1,0 +1,39 @@
+{
+  "artista": "Extreme",
+  "cancion": "More Than Words",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "more than words",
+      "significado": "más que palabras",
+      "nota": "'more than' = más que."
+    },
+    {
+      "frase": "how easy it would be",
+      "significado": "qué fácil sería",
+      "nota": "Exclamativa con 'how'."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "words",
+      "tipo": "sust.",
+      "es": "palabras",
+      "ejemplo": "Kind words."
+    },
+    {
+      "palabra": "feelings",
+      "tipo": "sust.",
+      "es": "sentimientos",
+      "ejemplo": "Real feelings."
+    },
+    {
+      "palabra": "touch",
+      "tipo": "verbo",
+      "es": "tocar",
+      "ejemplo": "Touch me."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

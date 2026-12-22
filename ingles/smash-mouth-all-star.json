@@ -1,0 +1,40 @@
+{
+  "artista": "Smash Mouth",
+  "cancion": "All Star",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "somebody once told me",
+      "significado": "alguien me dijo una vez"
+    },
+    {
+      "frase": "hey now, you're an all star",
+      "significado": "eh, eres una estrella"
+    },
+    {
+      "frase": "get your game on, go play",
+      "significado": "ponte en marcha, ve a jugar"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "all-star",
+      "tipo": "sust.",
+      "es": "estrella (deportiva)",
+      "ejemplo": "an all-star team"
+    },
+    {
+      "palabra": "shooting star",
+      "tipo": "sust.",
+      "es": "estrella fugaz",
+      "ejemplo": "a shooting star"
+    },
+    {
+      "palabra": "rock star",
+      "tipo": "sust.",
+      "es": "estrella de rock",
+      "ejemplo": "You're a rock star."
+    }
+  ],
+  "traducciones": {}
+}

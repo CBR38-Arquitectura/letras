@@ -1,0 +1,41 @@
+{
+  "artista": "Queen",
+  "cancion": "We Will Rock You",
+  "nivel": "A2",
+  "expresiones": [
+    {
+      "frase": "we will, we will rock you",
+      "significado": "te vamos a hacer vibrar"
+    },
+    {
+      "frase": "kicking your can all over the place",
+      "significado": "dando patadas a tu lata por todas partes"
+    },
+    {
+      "frase": "you got mud on your face",
+      "significado": "tienes barro en la cara",
+      "nota": "Expresión: quedar en ridículo."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "mud",
+      "tipo": "sust.",
+      "es": "barro",
+      "ejemplo": "Your boots are full of mud."
+    },
+    {
+      "palabra": "disgrace",
+      "tipo": "sust.",
+      "es": "vergüenza, deshonra",
+      "ejemplo": "a big disgrace"
+    },
+    {
+      "palabra": "kick",
+      "tipo": "verbo",
+      "es": "patear",
+      "ejemplo": "Kick the ball."
+    }
+  ],
+  "traducciones": {}
+}

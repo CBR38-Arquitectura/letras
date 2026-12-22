@@ -1,0 +1,44 @@
+{
+  "artista": "Green Day",
+  "cancion": "When I Come Around",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "I heard you crying loud",
+      "significado": "te oí llorar fuerte",
+      "nota": "'hear + persona + -ing'."
+    },
+    {
+      "frase": "when I come around",
+      "significado": "cuando aparezca, cuando vuelva",
+      "nota": "'come around' = pasar a ver, volver."
+    },
+    {
+      "frase": "I'm just a loser",
+      "significado": "solo soy un perdedor",
+      "nota": "'loser' = perdedor."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "loser",
+      "tipo": "sust.",
+      "es": "perdedor",
+      "ejemplo": "He's a bad loser."
+    },
+    {
+      "palabra": "loud",
+      "tipo": "adv.",
+      "es": "fuerte, alto",
+      "ejemplo": "Don't speak so loud."
+    },
+    {
+      "palabra": "waste",
+      "tipo": "verbo",
+      "es": "desperdiciar",
+      "ejemplo": "Don't waste your time."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

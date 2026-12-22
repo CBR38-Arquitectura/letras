@@ -1,0 +1,44 @@
+{
+  "artista": "Muse",
+  "cancion": "Supermassive Black Hole",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "glaciers melting in the dead of night",
+      "significado": "glaciares derritiéndose en plena noche",
+      "nota": "'in the dead of night' = en mitad de la noche."
+    },
+    {
+      "frase": "I thought I was a fool",
+      "significado": "creí que era un tonto",
+      "nota": "Pasado simple."
+    },
+    {
+      "frase": "you set my soul alight",
+      "significado": "me enciendes el alma",
+      "nota": "'set alight' = prender fuego."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "glacier",
+      "tipo": "sust.",
+      "es": "glaciar",
+      "ejemplo": "The glacier is melting."
+    },
+    {
+      "palabra": "black hole",
+      "tipo": "sust.",
+      "es": "agujero negro",
+      "ejemplo": "A supermassive black hole."
+    },
+    {
+      "palabra": "soul",
+      "tipo": "sust.",
+      "es": "alma",
+      "ejemplo": "Body and soul."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

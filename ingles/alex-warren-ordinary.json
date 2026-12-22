@@ -1,0 +1,28 @@
+{
+  "artista": "Alex Warren",
+  "cancion": "Ordinary",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "ordinary",
+      "significado": "corriente, normal",
+      "nota": "Ojo: no significa 'ordinario' en el sentido de vulgar."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "ordinary",
+      "tipo": "adj.",
+      "es": "normal, corriente",
+      "ejemplo": "an ordinary day"
+    },
+    {
+      "palabra": "heaven",
+      "tipo": "sust.",
+      "es": "cielo, paraíso",
+      "ejemplo": "It feels like heaven."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

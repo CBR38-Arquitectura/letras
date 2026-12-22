@@ -1,0 +1,44 @@
+{
+  "artista": "Deep Purple",
+  "cancion": "Smoke on the Water",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "fire in the sky",
+      "significado": "fuego en el cielo",
+      "nota": "Se refiere al incendio del casino de Montreux (1971)."
+    },
+    {
+      "frase": "we all came out",
+      "significado": "todos salimos / fuimos",
+      "nota": "'come out to' = ir a un sitio."
+    },
+    {
+      "frase": "burnt to the ground",
+      "significado": "quedó reducido a cenizas",
+      "nota": "'burn to the ground' = arder por completo."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "smoke",
+      "tipo": "sust.",
+      "es": "humo",
+      "ejemplo": "There's smoke in the kitchen."
+    },
+    {
+      "palabra": "shore",
+      "tipo": "sust.",
+      "es": "orilla",
+      "ejemplo": "We walked along the shore."
+    },
+    {
+      "palabra": "record",
+      "tipo": "verbo",
+      "es": "grabar",
+      "ejemplo": "They recorded a new album."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

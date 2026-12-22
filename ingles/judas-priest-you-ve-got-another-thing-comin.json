@@ -1,0 +1,39 @@
+{
+  "artista": "Judas Priest",
+  "cancion": "You've Got Another Thing Comin'",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "you've got another thing coming",
+      "significado": "estás muy equivocado",
+      "nota": "Expresión: te espera una sorpresa."
+    },
+    {
+      "frase": "one life",
+      "significado": "una vida",
+      "nota": "Solo se vive una vez."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "prize",
+      "tipo": "sust.",
+      "es": "premio",
+      "ejemplo": "Win the prize."
+    },
+    {
+      "palabra": "deal",
+      "tipo": "sust.",
+      "es": "trato",
+      "ejemplo": "It's a deal."
+    },
+    {
+      "palabra": "rule",
+      "tipo": "verbo",
+      "es": "mandar, gobernar",
+      "ejemplo": "Rule the world."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

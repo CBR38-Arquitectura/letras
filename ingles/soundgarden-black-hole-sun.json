@@ -1,0 +1,36 @@
+{
+  "artista": "Soundgarden",
+  "cancion": "Black Hole Sun",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "black hole sun, won't you come",
+      "significado": "sol de agujero negro, ¿no vendrás?"
+    },
+    {
+      "frase": "wash away the rain",
+      "significado": "llévate la lluvia"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "black hole",
+      "tipo": "sust.",
+      "es": "agujero negro",
+      "ejemplo": "a black hole in space"
+    },
+    {
+      "palabra": "wash away",
+      "tipo": "phrasal verb",
+      "es": "arrastrar, llevarse",
+      "ejemplo": "The rain washed it away."
+    },
+    {
+      "palabra": "rain",
+      "tipo": "sust.",
+      "es": "lluvia",
+      "ejemplo": "heavy rain"
+    }
+  ],
+  "traducciones": {}
+}

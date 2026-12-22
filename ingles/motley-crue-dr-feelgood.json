@@ -1,0 +1,39 @@
+{
+  "artista": "Mötley Crüe",
+  "cancion": "Dr. Feelgood",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "he's the one",
+      "significado": "él es quien…",
+      "nota": "'the one' = el indicado."
+    },
+    {
+      "frase": "let him go",
+      "significado": "déjalo ir",
+      "nota": "'let' + objeto + verbo."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "dealer",
+      "tipo": "sust.",
+      "es": "camello, traficante",
+      "ejemplo": "A drug dealer."
+    },
+    {
+      "palabra": "cop",
+      "tipo": "sust.",
+      "es": "poli",
+      "ejemplo": "A cop car."
+    },
+    {
+      "palabra": "cash",
+      "tipo": "sust.",
+      "es": "dinero en efectivo",
+      "ejemplo": "Pay in cash."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

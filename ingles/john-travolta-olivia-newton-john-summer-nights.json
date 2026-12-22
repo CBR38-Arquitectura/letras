@@ -1,0 +1,41 @@
+{
+  "artista": "John Travolta & Olivia Newton-John",
+  "cancion": "Summer Nights",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "summer lovin'",
+      "significado": "amor de verano"
+    },
+    {
+      "frase": "tell me more",
+      "significado": "cuéntame más"
+    },
+    {
+      "frase": "had me a blast",
+      "significado": "me lo pasé en grande",
+      "nota": "'have a blast' = pasarlo genial."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "blast",
+      "tipo": "sust.",
+      "es": "explosión; (coloq.) fiesta",
+      "ejemplo": "It was a blast."
+    },
+    {
+      "palabra": "crush",
+      "tipo": "sust.",
+      "es": "flechazo",
+      "ejemplo": "I have a crush on her."
+    },
+    {
+      "palabra": "cramp",
+      "tipo": "sust.",
+      "es": "calambre",
+      "ejemplo": "I got a cramp."
+    }
+  ],
+  "traducciones": {}
+}

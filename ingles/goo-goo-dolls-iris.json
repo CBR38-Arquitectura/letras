@@ -1,0 +1,40 @@
+{
+  "artista": "Goo Goo Dolls",
+  "cancion": "Iris",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "I don't want the world to see me",
+      "significado": "no quiero que el mundo me vea"
+    },
+    {
+      "frase": "I just want you to know who I am",
+      "significado": "solo quiero que sepas quién soy"
+    },
+    {
+      "frase": "everything's made to be broken",
+      "significado": "todo está hecho para romperse"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "broken",
+      "tipo": "adj.",
+      "es": "roto",
+      "ejemplo": "a broken heart"
+    },
+    {
+      "palabra": "bleed",
+      "tipo": "verbo",
+      "es": "sangrar",
+      "ejemplo": "You bleed just to know you're alive."
+    },
+    {
+      "palabra": "understand",
+      "tipo": "verbo",
+      "es": "entender",
+      "ejemplo": "I don't think they'd understand."
+    }
+  ],
+  "traducciones": {}
+}

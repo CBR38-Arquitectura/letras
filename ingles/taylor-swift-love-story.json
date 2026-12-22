@@ -1,0 +1,40 @@
+{
+  "artista": "Taylor Swift",
+  "cancion": "Love Story",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "it's a love story",
+      "significado": "es una historia de amor"
+    },
+    {
+      "frase": "just say yes",
+      "significado": "di que sí"
+    },
+    {
+      "frase": "you were Romeo",
+      "significado": "tú eras Romeo"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "balcony",
+      "tipo": "sust.",
+      "es": "balcón",
+      "ejemplo": "on the balcony"
+    },
+    {
+      "palabra": "scarlet",
+      "tipo": "adj.",
+      "es": "escarlata",
+      "ejemplo": "a scarlet letter"
+    },
+    {
+      "palabra": "princess",
+      "tipo": "sust.",
+      "es": "princesa",
+      "ejemplo": "You'll be the princess."
+    }
+  ],
+  "traducciones": {}
+}

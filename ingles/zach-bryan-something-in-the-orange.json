@@ -1,0 +1,39 @@
+{
+  "artista": "Zach Bryan",
+  "cancion": "Something in the Orange",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "something in the orange",
+      "significado": "algo en el naranja (del atardecer)",
+      "nota": "Imagen del atardecer."
+    },
+    {
+      "frase": "tells me we're not done",
+      "significado": "me dice que no hemos acabado",
+      "nota": "'be done' = haber terminado."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "orange",
+      "tipo": "sust.",
+      "es": "naranja",
+      "ejemplo": "Bright orange."
+    },
+    {
+      "palabra": "sunset",
+      "tipo": "sust.",
+      "es": "atardecer",
+      "ejemplo": "A red sunset."
+    },
+    {
+      "palabra": "lose",
+      "tipo": "verbo",
+      "es": "perder",
+      "ejemplo": "Lose you."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

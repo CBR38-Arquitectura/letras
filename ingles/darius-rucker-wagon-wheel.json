@@ -1,0 +1,39 @@
+{
+  "artista": "Darius Rucker",
+  "cancion": "Wagon Wheel",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "rock me mama",
+      "significado": "méceme, mamá",
+      "nota": "'rock' = mecer."
+    },
+    {
+      "frase": "headed down south",
+      "significado": "rumbo al sur",
+      "nota": "'be headed' = dirigirse."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "wagon",
+      "tipo": "sust.",
+      "es": "carreta",
+      "ejemplo": "An old wagon."
+    },
+    {
+      "palabra": "wheel",
+      "tipo": "sust.",
+      "es": "rueda",
+      "ejemplo": "A big wheel."
+    },
+    {
+      "palabra": "rain",
+      "tipo": "sust.",
+      "es": "lluvia",
+      "ejemplo": "In the rain."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

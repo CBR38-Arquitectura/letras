@@ -1,0 +1,40 @@
+{
+  "artista": "Billy Idol",
+  "cancion": "Rebel Yell",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "in the midnight hour",
+      "significado": "a medianoche"
+    },
+    {
+      "frase": "she cried more, more, more",
+      "significado": "ella pedía más, más, más"
+    },
+    {
+      "frase": "rebel yell",
+      "significado": "grito rebelde"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "yell",
+      "tipo": "sust./verbo",
+      "es": "grito; gritar",
+      "ejemplo": "Don't yell at me."
+    },
+    {
+      "palabra": "rebel",
+      "tipo": "sust.",
+      "es": "rebelde",
+      "ejemplo": "a rebel without a cause"
+    },
+    {
+      "palabra": "midnight",
+      "tipo": "sust.",
+      "es": "medianoche",
+      "ejemplo": "at midnight"
+    }
+  ],
+  "traducciones": {}
+}

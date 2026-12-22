@@ -1,0 +1,39 @@
+{
+  "artista": "Bee Gees",
+  "cancion": "How Deep Is Your Love",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "how deep is your love",
+      "significado": "¿cuán profundo es tu amor?",
+      "nota": "'how' + adj."
+    },
+    {
+      "frase": "we belong to you and me",
+      "significado": "pertenecemos a ti y a mí",
+      "nota": "'belong to' = pertenecer."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "deep",
+      "tipo": "adj.",
+      "es": "profundo",
+      "ejemplo": "Deep water."
+    },
+    {
+      "palabra": "fools",
+      "tipo": "sust.",
+      "es": "tontos",
+      "ejemplo": "A world of fools."
+    },
+    {
+      "palabra": "belong",
+      "tipo": "verbo",
+      "es": "pertenecer",
+      "ejemplo": "You belong here."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

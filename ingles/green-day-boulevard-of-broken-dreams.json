@@ -1,0 +1,40 @@
+{
+  "artista": "Green Day",
+  "cancion": "Boulevard of Broken Dreams",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "I walk alone",
+      "significado": "camino solo"
+    },
+    {
+      "frase": "I walk a lonely road",
+      "significado": "recorro un camino solitario"
+    },
+    {
+      "frase": "the boulevard of broken dreams",
+      "significado": "el bulevar de los sueños rotos"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "boulevard",
+      "tipo": "sust.",
+      "es": "bulevar, avenida",
+      "ejemplo": "a long boulevard"
+    },
+    {
+      "palabra": "shadow",
+      "tipo": "sust.",
+      "es": "sombra",
+      "ejemplo": "my shadow"
+    },
+    {
+      "palabra": "shallow",
+      "tipo": "adj.",
+      "es": "poco profundo; superficial",
+      "ejemplo": "a shallow heart"
+    }
+  ],
+  "traducciones": {}
+}

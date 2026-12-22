@@ -1,0 +1,39 @@
+{
+  "artista": "Eric Clapton",
+  "cancion": "Wonderful Tonight",
+  "nivel": "A2",
+  "expresiones": [
+    {
+      "frase": "you look wonderful tonight",
+      "significado": "estás preciosa esta noche",
+      "nota": "'look' + adj. = parecer, estar."
+    },
+    {
+      "frase": "it's late in the evening",
+      "significado": "es tarde, por la noche",
+      "nota": "'late in the' = a última hora de."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "wonderful",
+      "tipo": "adj.",
+      "es": "maravilloso",
+      "ejemplo": "A wonderful day."
+    },
+    {
+      "palabra": "hair",
+      "tipo": "sust.",
+      "es": "pelo",
+      "ejemplo": "Long hair."
+    },
+    {
+      "palabra": "headache",
+      "tipo": "sust.",
+      "es": "dolor de cabeza",
+      "ejemplo": "A bad headache."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

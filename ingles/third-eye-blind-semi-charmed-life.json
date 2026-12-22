@@ -1,0 +1,41 @@
+{
+  "artista": "Third Eye Blind",
+  "cancion": "Semi-Charmed Life",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "I want something else",
+      "significado": "quiero algo más"
+    },
+    {
+      "frase": "to get me through this",
+      "significado": "que me ayude a superar esto",
+      "nota": "'get through' = superar."
+    },
+    {
+      "frase": "semi-charmed kind of life",
+      "significado": "una vida medio encantada"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "charmed",
+      "tipo": "adj.",
+      "es": "encantado, afortunado",
+      "ejemplo": "a charmed life"
+    },
+    {
+      "palabra": "crystal",
+      "tipo": "sust.",
+      "es": "cristal",
+      "ejemplo": "crystal clear"
+    },
+    {
+      "palabra": "get through",
+      "tipo": "phrasal verb",
+      "es": "superar",
+      "ejemplo": "I'll get through it."
+    }
+  ],
+  "traducciones": {}
+}

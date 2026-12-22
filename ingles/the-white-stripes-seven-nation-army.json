@@ -1,0 +1,42 @@
+{
+  "artista": "The White Stripes",
+  "cancion": "Seven Nation Army",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "I'm gonna fight 'em off",
+      "significado": "voy a quitármelos de encima",
+      "nota": "'fight off' = repeler."
+    },
+    {
+      "frase": "a seven nation army couldn't hold me back",
+      "significado": "un ejército de siete naciones no podría detenerme",
+      "nota": "'hold back' = contener."
+    },
+    {
+      "frase": "taking their time right behind my back",
+      "significado": "tomándose su tiempo a mis espaldas"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "army",
+      "tipo": "sust.",
+      "es": "ejército",
+      "ejemplo": "the army"
+    },
+    {
+      "palabra": "rumor",
+      "tipo": "sust.",
+      "es": "rumor",
+      "ejemplo": "It's just a rumor."
+    },
+    {
+      "palabra": "bleed",
+      "tipo": "verbo",
+      "es": "sangrar",
+      "ejemplo": "I'm bleeding."
+    }
+  ],
+  "traducciones": {}
+}

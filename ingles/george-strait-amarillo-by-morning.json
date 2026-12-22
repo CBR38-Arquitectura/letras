@@ -1,0 +1,39 @@
+{
+  "artista": "George Strait",
+  "cancion": "Amarillo by Morning",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "Amarillo by morning",
+      "significado": "en Amarillo por la mañana",
+      "nota": "'by' = para (plazo)."
+    },
+    {
+      "frase": "up from San Antone",
+      "significado": "desde San Antonio",
+      "nota": "'San Antone' = San Antonio (coloquial)."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "morning",
+      "tipo": "sust.",
+      "es": "mañana",
+      "ejemplo": "Good morning."
+    },
+    {
+      "palabra": "rodeo",
+      "tipo": "sust.",
+      "es": "rodeo",
+      "ejemplo": "A local rodeo."
+    },
+    {
+      "palabra": "saddle",
+      "tipo": "sust.",
+      "es": "silla de montar",
+      "ejemplo": "An old saddle."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

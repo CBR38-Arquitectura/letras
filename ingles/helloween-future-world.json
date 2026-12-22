@@ -1,0 +1,39 @@
+{
+  "artista": "Helloween",
+  "cancion": "Future World",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "future world",
+      "significado": "mundo futuro",
+      "nota": "Sustantivo como adjetivo."
+    },
+    {
+      "frase": "no need to cry",
+      "significado": "no hace falta llorar",
+      "nota": "'no need to'."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "future",
+      "tipo": "sust.",
+      "es": "futuro",
+      "ejemplo": "In the future."
+    },
+    {
+      "palabra": "free",
+      "tipo": "adj.",
+      "es": "libre",
+      "ejemplo": "Feel free."
+    },
+    {
+      "palabra": "pain",
+      "tipo": "sust.",
+      "es": "dolor",
+      "ejemplo": "No pain."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

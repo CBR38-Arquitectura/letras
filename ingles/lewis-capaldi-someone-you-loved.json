@@ -1,0 +1,41 @@
+{
+  "artista": "Lewis Capaldi",
+  "cancion": "Someone You Loved",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "someone you loved",
+      "significado": "alguien a quien amabas",
+      "nota": "Se omite 'that': someone (that) you loved."
+    },
+    {
+      "frase": "I'm going under",
+      "significado": "me estoy hundiendo"
+    },
+    {
+      "frase": "let my guard down",
+      "significado": "bajar la guardia"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "guard",
+      "tipo": "sust.",
+      "es": "guardia",
+      "ejemplo": "Let your guard down."
+    },
+    {
+      "palabra": "heal",
+      "tipo": "verbo",
+      "es": "curar",
+      "ejemplo": "Time will heal."
+    },
+    {
+      "palabra": "arms",
+      "tipo": "sust.",
+      "es": "brazos",
+      "ejemplo": "in your arms"
+    }
+  ],
+  "traducciones": {}
+}

@@ -1,0 +1,39 @@
+{
+  "artista": "Carrie Underwood",
+  "cancion": "Before He Cheats",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "before he cheats",
+      "significado": "antes de que engañe",
+      "nota": "'cheat' = ser infiel."
+    },
+    {
+      "frase": "next time",
+      "significado": "la próxima vez",
+      "nota": "Expresión de tiempo."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "cheat",
+      "tipo": "verbo",
+      "es": "engañar",
+      "ejemplo": "Don't cheat."
+    },
+    {
+      "palabra": "truck",
+      "tipo": "sust.",
+      "es": "camioneta",
+      "ejemplo": "A pickup truck."
+    },
+    {
+      "palabra": "headlights",
+      "tipo": "sust.",
+      "es": "faros",
+      "ejemplo": "Bright headlights."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

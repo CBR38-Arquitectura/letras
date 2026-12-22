@@ -1,0 +1,40 @@
+{
+  "artista": "Nirvana",
+  "cancion": "Come as You Are",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "come as you are",
+      "significado": "ven como eres"
+    },
+    {
+      "frase": "as I want you to be",
+      "significado": "como quiero que seas"
+    },
+    {
+      "frase": "take your time, hurry up",
+      "significado": "tómate tu tiempo, date prisa"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "hurry",
+      "tipo": "verbo",
+      "es": "darse prisa",
+      "ejemplo": "Hurry up!"
+    },
+    {
+      "palabra": "friend",
+      "tipo": "sust.",
+      "es": "amigo",
+      "ejemplo": "as a friend"
+    },
+    {
+      "palabra": "mud",
+      "tipo": "sust.",
+      "es": "barro",
+      "ejemplo": "soaked in mud"
+    }
+  ],
+  "traducciones": {}
+}

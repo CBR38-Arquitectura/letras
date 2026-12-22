@@ -1,0 +1,37 @@
+{
+  "artista": "The Rolling Stones",
+  "cancion": "Satisfaction",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "I can't get no satisfaction",
+      "significado": "no consigo ninguna satisfacción",
+      "nota": "Doble negación coloquial; lo correcto sería 'can't get any'."
+    },
+    {
+      "frase": "'cause I try and I try",
+      "significado": "porque lo intento y lo intento"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "satisfaction",
+      "tipo": "sust.",
+      "es": "satisfacción",
+      "ejemplo": "customer satisfaction"
+    },
+    {
+      "palabra": "useless",
+      "tipo": "adj.",
+      "es": "inútil",
+      "ejemplo": "useless information"
+    },
+    {
+      "palabra": "try",
+      "tipo": "verbo",
+      "es": "intentar",
+      "ejemplo": "I try and I try."
+    }
+  ],
+  "traducciones": {}
+}

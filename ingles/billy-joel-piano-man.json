@@ -1,0 +1,41 @@
+{
+  "artista": "Billy Joel",
+  "cancion": "Piano Man",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "sing us a song, you're the piano man",
+      "significado": "cántanos una canción, eres el pianista"
+    },
+    {
+      "frase": "we're all in the mood for a melody",
+      "significado": "a todos nos apetece una melodía",
+      "nota": "'be in the mood for' = apetecer."
+    },
+    {
+      "frase": "make love to his tonic and gin",
+      "significado": "hacer el amor a su gin-tonic (beber solo)"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "mood",
+      "tipo": "sust.",
+      "es": "humor, estado de ánimo",
+      "ejemplo": "I'm in a good mood."
+    },
+    {
+      "palabra": "regular",
+      "tipo": "sust.",
+      "es": "cliente habitual",
+      "ejemplo": "the regular crowd"
+    },
+    {
+      "palabra": "tip",
+      "tipo": "sust.",
+      "es": "propina",
+      "ejemplo": "Leave a tip."
+    }
+  ],
+  "traducciones": {}
+}

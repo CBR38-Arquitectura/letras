@@ -1,0 +1,44 @@
+{
+  "artista": "Little Richard",
+  "cancion": "Tutti Frutti",
+  "nivel": "A2",
+  "expresiones": [
+    {
+      "frase": "she knows how to love me",
+      "significado": "sabe cómo quererme",
+      "nota": "'know how to + verbo' = saber hacer algo."
+    },
+    {
+      "frase": "rock to the east",
+      "significado": "bailar rock hacia el este",
+      "nota": "Juego de palabras de la canción."
+    },
+    {
+      "frase": "drives me crazy",
+      "significado": "me vuelve loco",
+      "nota": "'drive someone crazy' = volver loco a alguien."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "girl",
+      "tipo": "sust.",
+      "es": "chica",
+      "ejemplo": "That girl can dance."
+    },
+    {
+      "palabra": "crazy",
+      "tipo": "adj.",
+      "es": "loco",
+      "ejemplo": "This song is crazy."
+    },
+    {
+      "palabra": "baby",
+      "tipo": "sust.",
+      "es": "cariño (apelativo)",
+      "ejemplo": "Come on, baby."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

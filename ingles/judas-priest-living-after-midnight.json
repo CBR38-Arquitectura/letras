@@ -1,0 +1,39 @@
+{
+  "artista": "Judas Priest",
+  "cancion": "Living After Midnight",
+  "nivel": "A2",
+  "expresiones": [
+    {
+      "frase": "living after midnight",
+      "significado": "viviendo pasada la medianoche",
+      "nota": "'after' = después de."
+    },
+    {
+      "frase": "rockin' to the dawn",
+      "significado": "con rock hasta el amanecer",
+      "nota": "'dawn' = amanecer."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "midnight",
+      "tipo": "sust.",
+      "es": "medianoche",
+      "ejemplo": "At midnight."
+    },
+    {
+      "palabra": "dawn",
+      "tipo": "sust.",
+      "es": "amanecer",
+      "ejemplo": "At dawn."
+    },
+    {
+      "palabra": "loose",
+      "tipo": "adj.",
+      "es": "suelto",
+      "ejemplo": "Get loose."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

@@ -1,0 +1,44 @@
+{
+  "artista": "Ozzy Osbourne",
+  "cancion": "Crazy Train",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "all aboard!",
+      "significado": "¡pasajeros al tren!",
+      "nota": "Grito del revisor."
+    },
+    {
+      "frase": "going off the rails",
+      "significado": "descarrilando",
+      "nota": "'go off the rails' = perder el control."
+    },
+    {
+      "frase": "I'm going off",
+      "significado": "me estoy volviendo loco",
+      "nota": "Uso coloquial."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "train",
+      "tipo": "sust.",
+      "es": "tren",
+      "ejemplo": "The train is late."
+    },
+    {
+      "palabra": "crazy",
+      "tipo": "adj.",
+      "es": "loco",
+      "ejemplo": "That's crazy."
+    },
+    {
+      "palabra": "heritage",
+      "tipo": "sust.",
+      "es": "herencia",
+      "ejemplo": "Our cultural heritage."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

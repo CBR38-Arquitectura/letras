@@ -1,0 +1,39 @@
+{
+  "artista": "Red Hot Chili Peppers",
+  "cancion": "Dani California",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "too young to die",
+      "significado": "demasiado joven para morir",
+      "nota": "'too + adj. + to' = demasiado … para."
+    },
+    {
+      "frase": "on the run",
+      "significado": "huyendo",
+      "nota": "'be on the run' = estar fugado."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "gun",
+      "tipo": "sust.",
+      "es": "pistola",
+      "ejemplo": "A loaded gun."
+    },
+    {
+      "palabra": "bride",
+      "tipo": "sust.",
+      "es": "novia (en la boda)",
+      "ejemplo": "A teenage bride."
+    },
+    {
+      "palabra": "county",
+      "tipo": "sust.",
+      "es": "condado",
+      "ejemplo": "A small county."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

@@ -1,0 +1,39 @@
+{
+  "artista": "Motörhead",
+  "cancion": "Killed by Death",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "killed by death",
+      "significado": "matado por la muerte",
+      "nota": "Humor absurdo."
+    },
+    {
+      "frase": "if you squeal",
+      "significado": "si chillas",
+      "nota": "'squeal' = chillar, delatar."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "motorcycle",
+      "tipo": "sust.",
+      "es": "moto",
+      "ejemplo": "Ride a motorcycle."
+    },
+    {
+      "palabra": "death",
+      "tipo": "sust.",
+      "es": "muerte",
+      "ejemplo": "Life and death."
+    },
+    {
+      "palabra": "squeal",
+      "tipo": "verbo",
+      "es": "chillar",
+      "ejemplo": "The pig squealed."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

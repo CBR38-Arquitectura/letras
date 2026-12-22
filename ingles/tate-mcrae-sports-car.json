@@ -1,0 +1,27 @@
+{
+  "artista": "Tate McRae",
+  "cancion": "Sports car",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "sports car",
+      "significado": "deportivo (coche)"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "speed",
+      "tipo": "sust.",
+      "es": "velocidad",
+      "ejemplo": "at full speed"
+    },
+    {
+      "palabra": "drive",
+      "tipo": "verbo",
+      "es": "conducir",
+      "ejemplo": "Let's go for a drive."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

@@ -1,0 +1,44 @@
+{
+  "artista": "Pink Floyd",
+  "cancion": "Wish You Were Here",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "so, so you think you can tell",
+      "significado": "así que crees que sabes distinguir",
+      "nota": "'tell' = distinguir, diferenciar."
+    },
+    {
+      "frase": "how I wish",
+      "significado": "cuánto desearía",
+      "nota": "'wish' + pasado = deseo irreal."
+    },
+    {
+      "frase": "year after year",
+      "significado": "año tras año",
+      "nota": "Estructura 'X after X' = repetición."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "wish",
+      "tipo": "verbo",
+      "es": "desear",
+      "ejemplo": "I wish you were here."
+    },
+    {
+      "palabra": "fishbowl",
+      "tipo": "sust.",
+      "es": "pecera",
+      "ejemplo": "Two fish in a fishbowl."
+    },
+    {
+      "palabra": "soul",
+      "tipo": "sust.",
+      "es": "alma",
+      "ejemplo": "Two lost souls."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

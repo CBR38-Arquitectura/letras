@@ -1,0 +1,40 @@
+{
+  "artista": "Aerosmith",
+  "cancion": "Walk This Way",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "walk this way",
+      "significado": "camina así"
+    },
+    {
+      "frase": "talk this way",
+      "significado": "habla así"
+    },
+    {
+      "frase": "just give me a kiss",
+      "significado": "solo dame un beso"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "backstroke",
+      "tipo": "sust.",
+      "es": "estilo espalda (natación)",
+      "ejemplo": "swim backstroke"
+    },
+    {
+      "palabra": "cheerleader",
+      "tipo": "sust.",
+      "es": "animadora",
+      "ejemplo": "a high school cheerleader"
+    },
+    {
+      "palabra": "kiss",
+      "tipo": "sust.",
+      "es": "beso",
+      "ejemplo": "a goodnight kiss"
+    }
+  ],
+  "traducciones": {}
+}

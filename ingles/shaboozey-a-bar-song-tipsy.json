@@ -1,0 +1,41 @@
+{
+  "artista": "Shaboozey",
+  "cancion": "A Bar Song (Tipsy)",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "pour me something",
+      "significado": "sírveme algo"
+    },
+    {
+      "frase": "tipsy",
+      "significado": "achispado"
+    },
+    {
+      "frase": "one, here comes the two to the three to the four",
+      "significado": "uno, y llega el dos, el tres, el cuatro",
+      "nota": "Cuenta de las copas."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "tipsy",
+      "tipo": "adj.",
+      "es": "achispado",
+      "ejemplo": "I'm a bit tipsy."
+    },
+    {
+      "palabra": "pour",
+      "tipo": "verbo",
+      "es": "servir (un líquido)",
+      "ejemplo": "Pour me a drink."
+    },
+    {
+      "palabra": "shot",
+      "tipo": "sust.",
+      "es": "chupito",
+      "ejemplo": "a shot of tequila"
+    }
+  ],
+  "traducciones": {}
+}

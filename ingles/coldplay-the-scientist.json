@@ -1,0 +1,40 @@
+{
+  "artista": "Coldplay",
+  "cancion": "The Scientist",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "nobody said it was easy",
+      "significado": "nadie dijo que fuera fácil"
+    },
+    {
+      "frase": "let's go back to the start",
+      "significado": "volvamos al principio"
+    },
+    {
+      "frase": "tell me you love me",
+      "significado": "dime que me quieres"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "apart",
+      "tipo": "adv.",
+      "es": "separados",
+      "ejemplo": "We live apart."
+    },
+    {
+      "palabra": "puzzle",
+      "tipo": "sust.",
+      "es": "rompecabezas",
+      "ejemplo": "It's a puzzle to me."
+    },
+    {
+      "palabra": "chase",
+      "tipo": "verbo",
+      "es": "perseguir",
+      "ejemplo": "Stop chasing the past."
+    }
+  ],
+  "traducciones": {}
+}

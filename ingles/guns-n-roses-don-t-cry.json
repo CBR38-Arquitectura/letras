@@ -1,0 +1,39 @@
+{
+  "artista": "Guns N' Roses",
+  "cancion": "Don't Cry",
+  "nivel": "A2",
+  "expresiones": [
+    {
+      "frase": "don't cry",
+      "significado": "no llores",
+      "nota": "Imperativo negativo."
+    },
+    {
+      "frase": "tonight",
+      "significado": "esta noche",
+      "nota": "Una sola palabra."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "cry",
+      "tipo": "verbo",
+      "es": "llorar",
+      "ejemplo": "Don't cry."
+    },
+    {
+      "palabra": "love",
+      "tipo": "sust.",
+      "es": "amor",
+      "ejemplo": "Still in love."
+    },
+    {
+      "palabra": "someday",
+      "tipo": "adv.",
+      "es": "algún día",
+      "ejemplo": "Someday I'll know."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

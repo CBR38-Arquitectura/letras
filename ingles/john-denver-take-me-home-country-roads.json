@@ -1,0 +1,39 @@
+{
+  "artista": "John Denver",
+  "cancion": "Take Me Home, Country Roads",
+  "nivel": "A2",
+  "expresiones": [
+    {
+      "frase": "take me home",
+      "significado": "llévame a casa",
+      "nota": "Imperativo."
+    },
+    {
+      "frase": "country roads",
+      "significado": "carreteras rurales",
+      "nota": "'country' = campo."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "roads",
+      "tipo": "sust.",
+      "es": "carreteras",
+      "ejemplo": "Long roads."
+    },
+    {
+      "palabra": "mountain",
+      "tipo": "sust.",
+      "es": "montaña",
+      "ejemplo": "Blue mountains."
+    },
+    {
+      "palabra": "river",
+      "tipo": "sust.",
+      "es": "río",
+      "ejemplo": "A big river."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

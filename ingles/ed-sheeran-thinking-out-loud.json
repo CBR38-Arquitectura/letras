@@ -1,0 +1,39 @@
+{
+  "artista": "Ed Sheeran",
+  "cancion": "Thinking Out Loud",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "thinking out loud",
+      "significado": "pensando en voz alta",
+      "nota": "'out loud' = en voz alta."
+    },
+    {
+      "frase": "we found love right where we are",
+      "significado": "encontramos el amor justo donde estamos",
+      "nota": "'right where' = justo donde."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "loud",
+      "tipo": "adj.",
+      "es": "alto (sonido)",
+      "ejemplo": "Too loud."
+    },
+    {
+      "palabra": "memory",
+      "tipo": "sust.",
+      "es": "memoria",
+      "ejemplo": "Lose my memory."
+    },
+    {
+      "palabra": "fall",
+      "tipo": "verbo",
+      "es": "enamorarse ('fall in love')",
+      "ejemplo": "Fall in love."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

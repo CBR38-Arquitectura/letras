@@ -1,0 +1,40 @@
+{
+  "artista": "Linkin Park",
+  "cancion": "In the End",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "it doesn't even matter",
+      "significado": "ni siquiera importa"
+    },
+    {
+      "frase": "I tried so hard and got so far",
+      "significado": "lo intenté con todas mis fuerzas y llegué tan lejos"
+    },
+    {
+      "frase": "in the end",
+      "significado": "al final"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "matter",
+      "tipo": "verbo",
+      "es": "importar",
+      "ejemplo": "It doesn't matter."
+    },
+    {
+      "palabra": "wasted",
+      "tipo": "adj.",
+      "es": "desperdiciado",
+      "ejemplo": "I wasted it all."
+    },
+    {
+      "palabra": "pendulum",
+      "tipo": "sust.",
+      "es": "péndulo",
+      "ejemplo": "swinging like a pendulum"
+    }
+  ],
+  "traducciones": {}
+}

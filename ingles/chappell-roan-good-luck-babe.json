@@ -1,0 +1,41 @@
+{
+  "artista": "Chappell Roan",
+  "cancion": "Good Luck, Babe!",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "good luck, babe",
+      "significado": "buena suerte, cariño",
+      "nota": "Dicho con ironía."
+    },
+    {
+      "frase": "you can't stop it",
+      "significado": "no puedes pararlo"
+    },
+    {
+      "frase": "you'd have to stop the world just to stop the feeling",
+      "significado": "tendrías que parar el mundo solo para parar el sentimiento"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "luck",
+      "tipo": "sust.",
+      "es": "suerte",
+      "ejemplo": "Good luck!"
+    },
+    {
+      "palabra": "pretend",
+      "tipo": "verbo",
+      "es": "fingir",
+      "ejemplo": "Stop pretending."
+    },
+    {
+      "palabra": "feeling",
+      "tipo": "sust.",
+      "es": "sentimiento",
+      "ejemplo": "I can't stop the feeling."
+    }
+  ],
+  "traducciones": {}
+}

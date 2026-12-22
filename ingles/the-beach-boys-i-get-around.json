@@ -1,0 +1,39 @@
+{
+  "artista": "The Beach Boys",
+  "cancion": "I Get Around",
+  "nivel": "A2",
+  "expresiones": [
+    {
+      "frase": "I get around",
+      "significado": "me muevo mucho",
+      "nota": "Ir de un sitio a otro; también, ligar mucho."
+    },
+    {
+      "frase": "round round get around",
+      "significado": "vueltas y más vueltas",
+      "nota": "Juego sonoro."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "town",
+      "tipo": "sust.",
+      "es": "ciudad, pueblo",
+      "ejemplo": "Around town."
+    },
+    {
+      "palabra": "strip",
+      "tipo": "sust.",
+      "es": "avenida principal",
+      "ejemplo": "Driving down the strip."
+    },
+    {
+      "palabra": "real",
+      "tipo": "adj.",
+      "es": "auténtico",
+      "ejemplo": "The real thing."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

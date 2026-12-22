@@ -1,0 +1,39 @@
+{
+  "artista": "Dio",
+  "cancion": "We Rock",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "we rock",
+      "significado": "somos lo más; hacemos rock",
+      "nota": "'rock' = verbo informal."
+    },
+    {
+      "frase": "stand up and fight",
+      "significado": "levántate y lucha",
+      "nota": "Verbos encadenados."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "fight",
+      "tipo": "verbo",
+      "es": "luchar",
+      "ejemplo": "Fight back."
+    },
+    {
+      "palabra": "hold",
+      "tipo": "verbo",
+      "es": "sujetar",
+      "ejemplo": "Hold on."
+    },
+    {
+      "palabra": "crowd",
+      "tipo": "sust.",
+      "es": "multitud",
+      "ejemplo": "A huge crowd."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

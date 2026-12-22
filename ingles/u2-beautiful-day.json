@@ -1,0 +1,39 @@
+{
+  "artista": "U2",
+  "cancion": "Beautiful Day",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "don't let it get away",
+      "significado": "no dejes que se escape",
+      "nota": "'get away' = escaparse."
+    },
+    {
+      "frase": "stuck in a moment",
+      "significado": "atascado en un momento",
+      "nota": "'be stuck' = estar atascado."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "traffic",
+      "tipo": "sust.",
+      "es": "tráfico",
+      "ejemplo": "Heavy traffic."
+    },
+    {
+      "palabra": "reach",
+      "tipo": "verbo",
+      "es": "alcanzar",
+      "ejemplo": "Reach me."
+    },
+    {
+      "palabra": "view",
+      "tipo": "sust.",
+      "es": "vista",
+      "ejemplo": "A great view."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

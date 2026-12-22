@@ -1,0 +1,39 @@
+{
+  "artista": "Mötley Crüe",
+  "cancion": "Girls, Girls, Girls",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "girls, girls, girls",
+      "significado": "chicas, chicas, chicas",
+      "nota": "Repetición enfática."
+    },
+    {
+      "frase": "long legs",
+      "significado": "piernas largas",
+      "nota": "Adjetivo antes del nombre."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "legs",
+      "tipo": "sust.",
+      "es": "piernas",
+      "ejemplo": "Long legs."
+    },
+    {
+      "palabra": "bike",
+      "tipo": "sust.",
+      "es": "moto, bici",
+      "ejemplo": "Ride a bike."
+    },
+    {
+      "palabra": "leather",
+      "tipo": "sust.",
+      "es": "cuero",
+      "ejemplo": "A leather jacket."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

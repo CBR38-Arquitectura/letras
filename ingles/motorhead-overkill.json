@@ -1,0 +1,39 @@
+{
+  "artista": "Motörhead",
+  "cancion": "Overkill",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "only way to feel the noise",
+      "significado": "única forma de sentir el ruido",
+      "nota": "'the only way to'."
+    },
+    {
+      "frase": "on your feet",
+      "significado": "en pie",
+      "nota": "De pie."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "overkill",
+      "tipo": "sust.",
+      "es": "exceso, pasarse",
+      "ejemplo": "That's overkill."
+    },
+    {
+      "palabra": "noise",
+      "tipo": "sust.",
+      "es": "ruido",
+      "ejemplo": "Too much noise."
+    },
+    {
+      "palabra": "knees",
+      "tipo": "sust.",
+      "es": "rodillas",
+      "ejemplo": "On your knees."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

@@ -1,0 +1,40 @@
+{
+  "artista": "Michael Jackson",
+  "cancion": "Billie Jean",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "Billie Jean is not my lover",
+      "significado": "Billie Jean no es mi amante"
+    },
+    {
+      "frase": "the kid is not my son",
+      "significado": "el niño no es mi hijo"
+    },
+    {
+      "frase": "be careful what you do",
+      "significado": "ten cuidado con lo que haces"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "lover",
+      "tipo": "sust.",
+      "es": "amante",
+      "ejemplo": "a secret lover"
+    },
+    {
+      "palabra": "lie",
+      "tipo": "sust./verbo",
+      "es": "mentira; mentir",
+      "ejemplo": "Don't tell lies."
+    },
+    {
+      "palabra": "careful",
+      "tipo": "adj.",
+      "es": "cuidadoso",
+      "ejemplo": "Be careful!"
+    }
+  ],
+  "traducciones": {}
+}

@@ -1,0 +1,39 @@
+{
+  "artista": "Foreigner",
+  "cancion": "I Want to Know What Love Is",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "I want to know what love is",
+      "significado": "quiero saber qué es el amor",
+      "nota": "Pregunta indirecta: orden afirmativo."
+    },
+    {
+      "frase": "I wanna feel",
+      "significado": "quiero sentir",
+      "nota": "'wanna' = want to."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "heartache",
+      "tipo": "sust.",
+      "es": "pena de amor",
+      "ejemplo": "No more heartache."
+    },
+    {
+      "palabra": "pain",
+      "tipo": "sust.",
+      "es": "dolor",
+      "ejemplo": "Pain and love."
+    },
+    {
+      "palabra": "show",
+      "tipo": "verbo",
+      "es": "mostrar",
+      "ejemplo": "Show me."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

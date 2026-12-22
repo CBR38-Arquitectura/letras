@@ -1,0 +1,39 @@
+{
+  "artista": "Florida Georgia Line",
+  "cancion": "Cruise",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "baby you a song",
+      "significado": "nena, eres una canción",
+      "nota": "Elisión del verbo (informal)."
+    },
+    {
+      "frase": "roll the windows down",
+      "significado": "baja las ventanillas",
+      "nota": "'roll down' = bajar."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "cruise",
+      "tipo": "verbo",
+      "es": "pasear en coche",
+      "ejemplo": "Cruise around."
+    },
+    {
+      "palabra": "windows",
+      "tipo": "sust.",
+      "es": "ventanillas",
+      "ejemplo": "Open the windows."
+    },
+    {
+      "palabra": "tan",
+      "tipo": "adj.",
+      "es": "bronceado",
+      "ejemplo": "Tan legs."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

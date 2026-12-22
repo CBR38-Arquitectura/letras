@@ -1,0 +1,39 @@
+{
+  "artista": "Chris Stapleton",
+  "cancion": "Tennessee Whiskey",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "smooth as Tennessee whiskey",
+      "significado": "suave como el whisky de Tennessee",
+      "nota": "Comparación 'as … as'."
+    },
+    {
+      "frase": "sweet as strawberry wine",
+      "significado": "dulce como el vino de fresa",
+      "nota": "Comparación."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "smooth",
+      "tipo": "adj.",
+      "es": "suave",
+      "ejemplo": "Smooth skin."
+    },
+    {
+      "palabra": "bottom",
+      "tipo": "sust.",
+      "es": "fondo",
+      "ejemplo": "The bottom of a bottle."
+    },
+    {
+      "palabra": "wine",
+      "tipo": "sust.",
+      "es": "vino",
+      "ejemplo": "Red wine."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

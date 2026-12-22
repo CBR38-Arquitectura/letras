@@ -1,0 +1,42 @@
+{
+  "artista": "Norah Jones",
+  "cancion": "Don't Know Why",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "don't know why",
+      "significado": "no sé por qué",
+      "nota": "En inglés hablado se omite a menudo el 'I'."
+    },
+    {
+      "frase": "waited 'til I saw the sun",
+      "significado": "esperé hasta ver salir el sol",
+      "nota": "'til = until (hasta)."
+    },
+    {
+      "frase": "left you by the house of fun",
+      "significado": "te dejé en la casa de la diversión"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "wish",
+      "tipo": "verbo",
+      "es": "desear",
+      "ejemplo": "I wish I could stay."
+    },
+    {
+      "palabra": "empty",
+      "tipo": "adj.",
+      "es": "vacío",
+      "ejemplo": "The room was empty."
+    },
+    {
+      "palabra": "drum",
+      "tipo": "sust.",
+      "es": "tambor",
+      "ejemplo": "He plays the drums."
+    }
+  ],
+  "traducciones": {}
+}

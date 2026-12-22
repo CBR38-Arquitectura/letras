@@ -1,0 +1,44 @@
+{
+  "artista": "Led Zeppelin",
+  "cancion": "Black Dog",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "hey, hey, mama",
+      "significado": "oye, nena",
+      "nota": "Interjección típica del blues."
+    },
+    {
+      "frase": "watch your honey drip",
+      "significado": "ver tu miel gotear",
+      "nota": "Imagen sensual; 'drip' = gotear."
+    },
+    {
+      "frase": "can't keep away",
+      "significado": "no puedo mantenerme lejos",
+      "nota": "'keep away' = mantenerse alejado."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "drip",
+      "tipo": "verbo",
+      "es": "gotear",
+      "ejemplo": "The tap is dripping."
+    },
+    {
+      "palabra": "shake",
+      "tipo": "verbo",
+      "es": "sacudir, agitar",
+      "ejemplo": "Shake the bottle."
+    },
+    {
+      "palabra": "eyes",
+      "tipo": "sust.",
+      "es": "ojos",
+      "ejemplo": "She has blue eyes."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

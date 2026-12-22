@@ -1,0 +1,36 @@
+{
+  "artista": "Green Day",
+  "cancion": "American Idiot",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "don't wanna be an American idiot",
+      "significado": "no quiero ser un idiota americano"
+    },
+    {
+      "frase": "welcome to a new kind of tension",
+      "significado": "bienvenido a un nuevo tipo de tensión"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "idiot",
+      "tipo": "sust.",
+      "es": "idiota",
+      "ejemplo": "Don't be an idiot."
+    },
+    {
+      "palabra": "tension",
+      "tipo": "sust.",
+      "es": "tensión",
+      "ejemplo": "a lot of tension"
+    },
+    {
+      "palabra": "hysteria",
+      "tipo": "sust.",
+      "es": "histeria",
+      "ejemplo": "mass hysteria"
+    }
+  ],
+  "traducciones": {}
+}

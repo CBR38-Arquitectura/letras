@@ -1,0 +1,41 @@
+{
+  "artista": "Fleetwood Mac",
+  "cancion": "Go Your Own Way",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "go your own way",
+      "significado": "sigue tu propio camino"
+    },
+    {
+      "frase": "you can call it another lonely day",
+      "significado": "puedes llamarlo otro día solitario"
+    },
+    {
+      "frase": "shacking up",
+      "significado": "vivir juntos (sin casarse), juntarse",
+      "nota": "Informal."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "lonely",
+      "tipo": "adj.",
+      "es": "solitario",
+      "ejemplo": "another lonely day"
+    },
+    {
+      "palabra": "packing up",
+      "tipo": "verbo",
+      "es": "hacer las maletas",
+      "ejemplo": "She's packing up."
+    },
+    {
+      "palabra": "give you my world",
+      "tipo": "expr.",
+      "es": "darte mi mundo",
+      "ejemplo": "I'd give you my world."
+    }
+  ],
+  "traducciones": {}
+}

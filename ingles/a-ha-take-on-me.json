@@ -1,0 +1,41 @@
+{
+  "artista": "a-ha",
+  "cancion": "Take On Me",
+  "nivel": "A2",
+  "expresiones": [
+    {
+      "frase": "take on me",
+      "significado": "acéptame, atrévete conmigo",
+      "nota": "'take on' = asumir, enfrentarse a."
+    },
+    {
+      "frase": "take me on",
+      "significado": "acéptame, sal conmigo"
+    },
+    {
+      "frase": "I'll be gone",
+      "significado": "me habré ido"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "shy",
+      "tipo": "adj.",
+      "es": "tímido",
+      "ejemplo": "Don't be shy."
+    },
+    {
+      "palabra": "okay",
+      "tipo": "adv.",
+      "es": "bien, vale",
+      "ejemplo": "It's okay."
+    },
+    {
+      "palabra": "stumble",
+      "tipo": "verbo",
+      "es": "tropezar",
+      "ejemplo": "I stumbled on the stairs."
+    }
+  ],
+  "traducciones": {}
+}

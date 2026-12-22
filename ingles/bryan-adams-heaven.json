@@ -1,0 +1,40 @@
+{
+  "artista": "Bryan Adams",
+  "cancion": "Heaven",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "you're all that I want",
+      "significado": "eres todo lo que quiero"
+    },
+    {
+      "frase": "I'm in heaven",
+      "significado": "estoy en el cielo"
+    },
+    {
+      "frase": "we're in heaven",
+      "significado": "estamos en el cielo"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "heaven",
+      "tipo": "sust.",
+      "es": "cielo",
+      "ejemplo": "in heaven"
+    },
+    {
+      "palabra": "arms",
+      "tipo": "sust.",
+      "es": "brazos",
+      "ejemplo": "lying here in your arms"
+    },
+    {
+      "palabra": "dreams",
+      "tipo": "sust.",
+      "es": "sueños",
+      "ejemplo": "dreams come true"
+    }
+  ],
+  "traducciones": {}
+}

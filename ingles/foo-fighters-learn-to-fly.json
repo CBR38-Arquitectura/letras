@@ -1,0 +1,40 @@
+{
+  "artista": "Foo Fighters",
+  "cancion": "Learn to Fly",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "I'm looking to the sky to save me",
+      "significado": "miro al cielo para que me salve"
+    },
+    {
+      "frase": "looking for a sign of life",
+      "significado": "buscando una señal de vida"
+    },
+    {
+      "frase": "learn to fly",
+      "significado": "aprender a volar"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "sign",
+      "tipo": "sust.",
+      "es": "señal",
+      "ejemplo": "a sign of life"
+    },
+    {
+      "palabra": "fly",
+      "tipo": "verbo",
+      "es": "volar",
+      "ejemplo": "Birds fly."
+    },
+    {
+      "palabra": "alive",
+      "tipo": "adj.",
+      "es": "vivo",
+      "ejemplo": "Make me feel alive."
+    }
+  ],
+  "traducciones": {}
+}

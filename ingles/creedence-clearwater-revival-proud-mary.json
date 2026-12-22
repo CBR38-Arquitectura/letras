@@ -1,0 +1,44 @@
+{
+  "artista": "Creedence Clearwater Revival",
+  "cancion": "Proud Mary",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "keep on burning",
+      "significado": "seguir ardiendo / seguir adelante con fuerza",
+      "nota": "'keep on + -ing' = seguir haciendo algo."
+    },
+    {
+      "frase": "rolling on the river",
+      "significado": "navegando por el río",
+      "nota": "'roll' aquí = avanzar con un movimiento continuo."
+    },
+    {
+      "frase": "left a good job in the city",
+      "significado": "dejó un buen trabajo en la ciudad",
+      "nota": "'leave' = dejar, abandonar."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "wheel",
+      "tipo": "sust.",
+      "es": "rueda (de paletas del barco)",
+      "ejemplo": "The big wheel keeps turning."
+    },
+    {
+      "palabra": "proud",
+      "tipo": "adj.",
+      "es": "orgulloso",
+      "ejemplo": "I'm proud of you."
+    },
+    {
+      "palabra": "boss",
+      "tipo": "sust.",
+      "es": "jefe",
+      "ejemplo": "My boss is on holiday."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

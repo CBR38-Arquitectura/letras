@@ -1,0 +1,39 @@
+{
+  "artista": "Ronan Keating",
+  "cancion": "When You Say Nothing at All",
+  "nivel": "A2",
+  "expresiones": [
+    {
+      "frase": "you say it best",
+      "significado": "lo dices mejor que nadie",
+      "nota": "Superlativo."
+    },
+    {
+      "frase": "when you say nothing at all",
+      "significado": "cuando no dices nada",
+      "nota": "'at all' intensifica."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "smile",
+      "tipo": "sust.",
+      "es": "sonrisa",
+      "ejemplo": "Your smile."
+    },
+    {
+      "palabra": "truth",
+      "tipo": "sust.",
+      "es": "verdad",
+      "ejemplo": "The truth."
+    },
+    {
+      "palabra": "deaf",
+      "tipo": "adj.",
+      "es": "sordo",
+      "ejemplo": "Deaf to the world."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

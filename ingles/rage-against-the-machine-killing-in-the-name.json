@@ -1,0 +1,44 @@
+{
+  "artista": "Rage Against the Machine",
+  "cancion": "Killing in the Name",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "killing in the name of",
+      "significado": "matando en nombre de",
+      "nota": "'in the name of' = en nombre de."
+    },
+    {
+      "frase": "now you do what they told ya",
+      "significado": "ahora haces lo que te dijeron",
+      "nota": "'ya' = 'you', coloquial."
+    },
+    {
+      "frase": "those who died are justified",
+      "significado": "los que murieron están justificados",
+      "nota": "'those who' = los que."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "name",
+      "tipo": "sust.",
+      "es": "nombre",
+      "ejemplo": "What's your name?"
+    },
+    {
+      "palabra": "force",
+      "tipo": "sust.",
+      "es": "fuerza, cuerpo (policial)",
+      "ejemplo": "The police force."
+    },
+    {
+      "palabra": "justify",
+      "tipo": "verbo",
+      "es": "justificar",
+      "ejemplo": "Nothing justifies violence."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

@@ -1,0 +1,40 @@
+{
+  "artista": "Benson Boone",
+  "cancion": "Beautiful Things",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "please stay",
+      "significado": "por favor, quédate"
+    },
+    {
+      "frase": "I want you, I need you",
+      "significado": "te quiero, te necesito"
+    },
+    {
+      "frase": "beautiful things",
+      "significado": "cosas bonitas"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "afraid",
+      "tipo": "adj.",
+      "es": "asustado, con miedo",
+      "ejemplo": "I'm afraid of losing you."
+    },
+    {
+      "palabra": "lately",
+      "tipo": "adv.",
+      "es": "últimamente",
+      "ejemplo": "I've been happy lately."
+    },
+    {
+      "palabra": "grateful",
+      "tipo": "adj.",
+      "es": "agradecido",
+      "ejemplo": "I'm grateful for you."
+    }
+  ],
+  "traducciones": {}
+}

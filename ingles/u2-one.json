@@ -1,0 +1,39 @@
+{
+  "artista": "U2",
+  "cancion": "One",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "is it getting better",
+      "significado": "¿va mejorando?",
+      "nota": "'get better' = mejorar."
+    },
+    {
+      "frase": "carry each other",
+      "significado": "llevarnos el uno al otro",
+      "nota": "'each other' = mutuamente."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "blame",
+      "tipo": "sust.",
+      "es": "culpa",
+      "ejemplo": "Take the blame."
+    },
+    {
+      "palabra": "carry",
+      "tipo": "verbo",
+      "es": "llevar, cargar",
+      "ejemplo": "Carry the bag."
+    },
+    {
+      "palabra": "same",
+      "tipo": "adj.",
+      "es": "igual, mismo",
+      "ejemplo": "Not the same."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

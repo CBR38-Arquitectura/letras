@@ -1,0 +1,40 @@
+{
+  "artista": "The Clash",
+  "cancion": "Should I Stay or Should I Go",
+  "nivel": "A2",
+  "expresiones": [
+    {
+      "frase": "should I stay or should I go",
+      "significado": "¿me quedo o me voy?"
+    },
+    {
+      "frase": "if I go there will be trouble",
+      "significado": "si me voy habrá problemas"
+    },
+    {
+      "frase": "an' if I stay it will be double",
+      "significado": "y si me quedo será el doble"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "trouble",
+      "tipo": "sust.",
+      "es": "problemas",
+      "ejemplo": "Are you in trouble?"
+    },
+    {
+      "palabra": "double",
+      "tipo": "adj.",
+      "es": "doble",
+      "ejemplo": "double trouble"
+    },
+    {
+      "palabra": "stay",
+      "tipo": "verbo",
+      "es": "quedarse",
+      "ejemplo": "Stay here."
+    }
+  ],
+  "traducciones": {}
+}

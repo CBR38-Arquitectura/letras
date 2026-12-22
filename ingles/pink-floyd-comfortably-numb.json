@@ -1,0 +1,44 @@
+{
+  "artista": "Pink Floyd",
+  "cancion": "Comfortably Numb",
+  "nivel": "C1",
+  "expresiones": [
+    {
+      "frase": "is there anybody in there?",
+      "significado": "¿hay alguien ahí dentro?",
+      "nota": "'anybody' en preguntas."
+    },
+    {
+      "frase": "I have become comfortably numb",
+      "significado": "me he quedado cómodamente insensible",
+      "nota": "'become' = volverse, llegar a ser."
+    },
+    {
+      "frase": "the child is grown",
+      "significado": "el niño ha crecido",
+      "nota": "'be grown' = ser adulto."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "numb",
+      "tipo": "adj.",
+      "es": "entumecido, insensible",
+      "ejemplo": "My hands are numb."
+    },
+    {
+      "palabra": "pain",
+      "tipo": "sust.",
+      "es": "dolor",
+      "ejemplo": "I feel no pain."
+    },
+    {
+      "palabra": "fever",
+      "tipo": "sust.",
+      "es": "fiebre",
+      "ejemplo": "He has a fever."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

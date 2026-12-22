@@ -1,0 +1,39 @@
+{
+  "artista": "Poison",
+  "cancion": "Every Rose Has Its Thorn",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "every rose has its thorn",
+      "significado": "toda rosa tiene su espina",
+      "nota": "Refrán: lo bueno trae algo malo."
+    },
+    {
+      "frase": "sad sad song",
+      "significado": "canción muy triste",
+      "nota": "Repetición enfática."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "rose",
+      "tipo": "sust.",
+      "es": "rosa",
+      "ejemplo": "A red rose."
+    },
+    {
+      "palabra": "thorn",
+      "tipo": "sust.",
+      "es": "espina",
+      "ejemplo": "Sharp thorns."
+    },
+    {
+      "palabra": "cowboy",
+      "tipo": "sust.",
+      "es": "vaquero",
+      "ejemplo": "An old cowboy."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

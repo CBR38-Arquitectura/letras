@@ -1,0 +1,22 @@
+{
+  "artista": "Bruno Mars",
+  "cancion": "I Just Might",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "I just might",
+      "significado": "puede que sí, igual lo hago",
+      "nota": "'might' = posibilidad; 'just' añade que es probable."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "might",
+      "tipo": "modal",
+      "es": "podría (posibilidad)",
+      "ejemplo": "It might rain."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

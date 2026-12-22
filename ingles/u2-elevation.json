@@ -1,0 +1,39 @@
+{
+  "artista": "U2",
+  "cancion": "Elevation",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "love lift me up",
+      "significado": "amor, elévame",
+      "nota": "'lift up' = levantar."
+    },
+    {
+      "frase": "out of these blues",
+      "significado": "fuera de esta tristeza",
+      "nota": "'the blues' = melancolía."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "elevation",
+      "tipo": "sust.",
+      "es": "elevación",
+      "ejemplo": "High elevation."
+    },
+    {
+      "palabra": "mole",
+      "tipo": "sust.",
+      "es": "topo",
+      "ejemplo": "A mole digs."
+    },
+    {
+      "palabra": "soul",
+      "tipo": "sust.",
+      "es": "alma",
+      "ejemplo": "Body and soul."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

@@ -1,0 +1,40 @@
+{
+  "artista": "Avril Lavigne",
+  "cancion": "Sk8er Boi",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "he was a boy, she was a girl",
+      "significado": "él era un chico, ella una chica"
+    },
+    {
+      "frase": "can I make it any more obvious?",
+      "significado": "¿puedo dejarlo más claro?"
+    },
+    {
+      "frase": "see you later, boy",
+      "significado": "hasta luego, chico"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "skater",
+      "tipo": "sust.",
+      "es": "patinador",
+      "ejemplo": "a skater boy"
+    },
+    {
+      "palabra": "obvious",
+      "tipo": "adj.",
+      "es": "obvio",
+      "ejemplo": "It's obvious."
+    },
+    {
+      "palabra": "nose",
+      "tipo": "sust.",
+      "es": "nariz",
+      "ejemplo": "her nose up in the air"
+    }
+  ],
+  "traducciones": {}
+}

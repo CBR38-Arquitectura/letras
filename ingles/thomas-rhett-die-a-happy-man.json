@@ -1,0 +1,39 @@
+{
+  "artista": "Thomas Rhett",
+  "cancion": "Die a Happy Man",
+  "nivel": "A2",
+  "expresiones": [
+    {
+      "frase": "I would die a happy man",
+      "significado": "moriría feliz",
+      "nota": "Condicional."
+    },
+    {
+      "frase": "baby last night",
+      "significado": "anoche, cariño",
+      "nota": "'last night' = anoche."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "happy",
+      "tipo": "adj.",
+      "es": "feliz",
+      "ejemplo": "A happy man."
+    },
+    {
+      "palabra": "dance",
+      "tipo": "verbo",
+      "es": "bailar",
+      "ejemplo": "Dance with me."
+    },
+    {
+      "palabra": "dress",
+      "tipo": "sust.",
+      "es": "vestido",
+      "ejemplo": "A red dress."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

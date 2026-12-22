@@ -1,0 +1,44 @@
+{
+  "artista": "The Doors",
+  "cancion": "Break On Through (To the Other Side)",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "break on through",
+      "significado": "abrirse paso",
+      "nota": "'break through' = atravesar una barrera."
+    },
+    {
+      "frase": "the other side",
+      "significado": "el otro lado",
+      "nota": "Metáfora de otro estado de conciencia."
+    },
+    {
+      "frase": "day destroys the night",
+      "significado": "el día destruye la noche",
+      "nota": "Presente simple para verdades generales."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "side",
+      "tipo": "sust.",
+      "es": "lado",
+      "ejemplo": "Stay by my side."
+    },
+    {
+      "palabra": "destroy",
+      "tipo": "verbo",
+      "es": "destruir",
+      "ejemplo": "The storm destroyed the house."
+    },
+    {
+      "palabra": "island",
+      "tipo": "sust.",
+      "es": "isla",
+      "ejemplo": "We sailed to an island."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

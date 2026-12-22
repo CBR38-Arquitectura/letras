@@ -1,0 +1,44 @@
+{
+  "artista": "Led Zeppelin",
+  "cancion": "Whole Lotta Love",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "whole lotta love",
+      "significado": "un montón de amor",
+      "nota": "'lotta' = 'lot of', coloquial."
+    },
+    {
+      "frase": "way down inside",
+      "significado": "muy en el fondo",
+      "nota": "'way' intensifica: muy, mucho."
+    },
+    {
+      "frase": "you need coolin'",
+      "significado": "necesitas calmarte",
+      "nota": "'cool down' = calmarse; 'coolin'' = 'cooling'."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "schooling",
+      "tipo": "sust.",
+      "es": "educación, formación",
+      "ejemplo": "He had little schooling."
+    },
+    {
+      "palabra": "inside",
+      "tipo": "adv.",
+      "es": "dentro",
+      "ejemplo": "Come inside."
+    },
+    {
+      "palabra": "need",
+      "tipo": "verbo",
+      "es": "necesitar",
+      "ejemplo": "I need you."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

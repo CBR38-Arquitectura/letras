@@ -1,0 +1,39 @@
+{
+  "artista": "Dio",
+  "cancion": "The Last in Line",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "the last in line",
+      "significado": "los últimos de la fila",
+      "nota": "'line' = cola, fila."
+    },
+    {
+      "frase": "we'll know for the first time",
+      "significado": "lo sabremos por primera vez",
+      "nota": "'for the first time'."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "line",
+      "tipo": "sust.",
+      "es": "fila",
+      "ejemplo": "In line."
+    },
+    {
+      "palabra": "chance",
+      "tipo": "sust.",
+      "es": "oportunidad",
+      "ejemplo": "A second chance."
+    },
+    {
+      "palabra": "power",
+      "tipo": "sust.",
+      "es": "poder",
+      "ejemplo": "Power and glory."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

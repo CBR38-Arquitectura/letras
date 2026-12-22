@@ -1,0 +1,59 @@
+{
+  "artista": "Rick Astley",
+  "cancion": "Never Gonna Give You Up",
+  "nivel": "A2-B1",
+  "expresiones": [
+    {
+      "frase": "give you up",
+      "significado": "renunciar a ti, dejarte",
+      "nota": "'give up' = rendirse o dejar algo."
+    },
+    {
+      "frase": "let you down",
+      "significado": "decepcionarte, fallarte",
+      "nota": "Phrasal verb muy común."
+    },
+    {
+      "frase": "run around",
+      "significado": "andar por ahí (con otros), dar vueltas",
+      "nota": "Aquí, ir de flor en flor."
+    },
+    {
+      "frase": "desert you",
+      "significado": "abandonarte",
+      "nota": "'desert' verbo = abandonar; sustantivo = desierto."
+    },
+    {
+      "frase": "tell a lie",
+      "significado": "decir una mentira",
+      "nota": "Se dice 'tell a lie', no 'say a lie'."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "gonna",
+      "tipo": "informal",
+      "es": "going to (voy a)",
+      "ejemplo": "I'm gonna call you."
+    },
+    {
+      "palabra": "ache",
+      "tipo": "sust./verbo",
+      "es": "dolor; doler",
+      "ejemplo": "I have a headache."
+    },
+    {
+      "palabra": "shy",
+      "tipo": "adj.",
+      "es": "tímido",
+      "ejemplo": "Don't be shy."
+    },
+    {
+      "palabra": "feeling",
+      "tipo": "sust.",
+      "es": "sentimiento, sensación",
+      "ejemplo": "I have a good feeling."
+    }
+  ],
+  "traducciones": {}
+}

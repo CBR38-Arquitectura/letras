@@ -1,0 +1,38 @@
+{
+  "artista": "Green Day",
+  "cancion": "Basket Case",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "do you have the time to listen to me whine?",
+      "significado": "¿tienes tiempo para oírme quejarme?",
+      "nota": "'whine' = lloriquear."
+    },
+    {
+      "frase": "I think I'm cracking up",
+      "significado": "creo que me estoy volviendo loco",
+      "nota": "'crack up' = perder la cabeza."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "basket case",
+      "tipo": "sust.",
+      "es": "persona hecha polvo, un manojo de nervios",
+      "ejemplo": "I'm a basket case."
+    },
+    {
+      "palabra": "whine",
+      "tipo": "verbo",
+      "es": "quejarse",
+      "ejemplo": "Stop whining."
+    },
+    {
+      "palabra": "paranoid",
+      "tipo": "adj.",
+      "es": "paranoico",
+      "ejemplo": "I'm paranoid."
+    }
+  ],
+  "traducciones": {}
+}

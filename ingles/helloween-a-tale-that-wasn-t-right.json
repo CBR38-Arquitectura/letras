@@ -1,0 +1,39 @@
+{
+  "artista": "Helloween",
+  "cancion": "A Tale That Wasn't Right",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "a tale that wasn't right",
+      "significado": "un cuento que no era cierto",
+      "nota": "'tale' = cuento."
+    },
+    {
+      "frase": "I feel the pain",
+      "significado": "siento el dolor",
+      "nota": "Presente simple."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "tale",
+      "tipo": "sust.",
+      "es": "cuento",
+      "ejemplo": "A fairy tale."
+    },
+    {
+      "palabra": "tears",
+      "tipo": "sust.",
+      "es": "lágrimas",
+      "ejemplo": "Tears of joy."
+    },
+    {
+      "palabra": "pain",
+      "tipo": "sust.",
+      "es": "dolor",
+      "ejemplo": "Deep pain."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

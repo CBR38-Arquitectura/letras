@@ -1,0 +1,41 @@
+{
+  "artista": "Ed Sheeran",
+  "cancion": "Perfect",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "I found a love",
+      "significado": "encontré un amor"
+    },
+    {
+      "frase": "dancing in the dark",
+      "significado": "bailando a oscuras"
+    },
+    {
+      "frase": "you look perfect tonight",
+      "significado": "esta noche estás perfecta",
+      "nota": "'look' + adjetivo = tener aspecto, estar."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "barefoot",
+      "tipo": "adj./adv.",
+      "es": "descalzo",
+      "ejemplo": "We walked barefoot on the grass."
+    },
+    {
+      "palabra": "darling",
+      "tipo": "sust.",
+      "es": "cariño",
+      "ejemplo": "Good night, darling."
+    },
+    {
+      "palabra": "whisper",
+      "tipo": "verbo",
+      "es": "susurrar",
+      "ejemplo": "She whispered my name."
+    }
+  ],
+  "traducciones": {}
+}

@@ -1,0 +1,44 @@
+{
+  "artista": "Whitesnake",
+  "cancion": "Here I Go Again",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "here I go again on my own",
+      "significado": "aquí voy otra vez, solo",
+      "nota": "'on my own' = solo, por mi cuenta."
+    },
+    {
+      "frase": "I've made up my mind",
+      "significado": "lo he decidido",
+      "nota": "'make up your mind' = decidirse."
+    },
+    {
+      "frase": "I ain't wasting no more time",
+      "significado": "no pienso perder más tiempo",
+      "nota": "Doble negación coloquial."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "lonely",
+      "tipo": "adj.",
+      "es": "solitario",
+      "ejemplo": "A lonely road."
+    },
+    {
+      "palabra": "drifter",
+      "tipo": "sust.",
+      "es": "vagabundo",
+      "ejemplo": "He's a drifter."
+    },
+    {
+      "palabra": "waste",
+      "tipo": "verbo",
+      "es": "malgastar",
+      "ejemplo": "Don't waste time."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

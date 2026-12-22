@@ -1,0 +1,39 @@
+{
+  "artista": "Celine Dion",
+  "cancion": "My Heart Will Go On",
+  "nivel": "A2",
+  "expresiones": [
+    {
+      "frase": "my heart will go on",
+      "significado": "mi corazón seguirá",
+      "nota": "'go on' = continuar."
+    },
+    {
+      "frase": "near, far, wherever you are",
+      "significado": "cerca, lejos, dondequiera que estés",
+      "nota": "'wherever' = dondequiera."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "near",
+      "tipo": "adj.",
+      "es": "cerca",
+      "ejemplo": "Near me."
+    },
+    {
+      "palabra": "far",
+      "tipo": "adj.",
+      "es": "lejos",
+      "ejemplo": "Far away."
+    },
+    {
+      "palabra": "dream",
+      "tipo": "sust.",
+      "es": "sueño",
+      "ejemplo": "In my dreams."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

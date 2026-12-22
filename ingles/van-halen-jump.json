@@ -1,0 +1,44 @@
+{
+  "artista": "Van Halen",
+  "cancion": "Jump",
+  "nivel": "A2",
+  "expresiones": [
+    {
+      "frase": "might as well jump",
+      "significado": "más vale saltar",
+      "nota": "'might as well' = ya puestos, más vale."
+    },
+    {
+      "frase": "go ahead",
+      "significado": "adelante",
+      "nota": "Para animar a alguien."
+    },
+    {
+      "frase": "I get up and nothing gets me down",
+      "significado": "me levanto y nada me hunde",
+      "nota": "'get down' = deprimir."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "jump",
+      "tipo": "verbo",
+      "es": "saltar",
+      "ejemplo": "Jump high!"
+    },
+    {
+      "palabra": "roll",
+      "tipo": "verbo",
+      "es": "rodar",
+      "ejemplo": "Roll with the punches."
+    },
+    {
+      "palabra": "tough",
+      "tipo": "adj.",
+      "es": "duro",
+      "ejemplo": "Life is tough."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

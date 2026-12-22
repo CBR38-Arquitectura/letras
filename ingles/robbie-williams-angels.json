@@ -1,0 +1,39 @@
+{
+  "artista": "Robbie Williams",
+  "cancion": "Angels",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "I'm loving angels instead",
+      "significado": "en cambio amo a los ángeles",
+      "nota": "'instead' = en su lugar."
+    },
+    {
+      "frase": "through it all",
+      "significado": "a pesar de todo",
+      "nota": "Pase lo que pase."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "angel",
+      "tipo": "sust.",
+      "es": "ángel",
+      "ejemplo": "An angel."
+    },
+    {
+      "palabra": "protection",
+      "tipo": "sust.",
+      "es": "protección",
+      "ejemplo": "Under protection."
+    },
+    {
+      "palabra": "waterfall",
+      "tipo": "sust.",
+      "es": "cascada",
+      "ejemplo": "A big waterfall."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

@@ -1,0 +1,44 @@
+{
+  "artista": "Ritchie Valens",
+  "cancion": "La Bamba",
+  "nivel": "A2",
+  "expresiones": [
+    {
+      "frase": "para bailar la bamba",
+      "significado": "para bailar la bamba",
+      "nota": "La letra está en español: canción tradicional de Veracruz."
+    },
+    {
+      "frase": "una poca de gracia",
+      "significado": "un poco de gracia",
+      "nota": "Forma popular mexicana."
+    },
+    {
+      "frase": "arriba y arriba",
+      "significado": "más y más arriba",
+      "nota": "Grito de ánimo."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "dance",
+      "tipo": "verbo",
+      "es": "bailar",
+      "ejemplo": "Let's dance."
+    },
+    {
+      "palabra": "captain",
+      "tipo": "sust.",
+      "es": "capitán",
+      "ejemplo": "Yo no soy marinero, soy capitán = I'm not a sailor, I'm a captain."
+    },
+    {
+      "palabra": "sailor",
+      "tipo": "sust.",
+      "es": "marinero",
+      "ejemplo": "My grandfather was a sailor."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

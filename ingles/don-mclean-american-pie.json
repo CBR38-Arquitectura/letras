@@ -1,0 +1,40 @@
+{
+  "artista": "Don McLean",
+  "cancion": "American Pie",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "the day the music died",
+      "significado": "el día en que murió la música"
+    },
+    {
+      "frase": "bye, bye, Miss American Pie",
+      "significado": "adiós, señorita tarta americana"
+    },
+    {
+      "frase": "drove my Chevy to the levee but the levee was dry",
+      "significado": "llevé mi Chevrolet al dique, pero el dique estaba seco"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "levee",
+      "tipo": "sust.",
+      "es": "dique",
+      "ejemplo": "The levee broke."
+    },
+    {
+      "palabra": "whiskey",
+      "tipo": "sust.",
+      "es": "whisky",
+      "ejemplo": "whiskey and rye"
+    },
+    {
+      "palabra": "jester",
+      "tipo": "sust.",
+      "es": "bufón",
+      "ejemplo": "the jester sang for the king"
+    }
+  ],
+  "traducciones": {}
+}

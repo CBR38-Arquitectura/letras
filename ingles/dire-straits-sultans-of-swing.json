@@ -1,0 +1,44 @@
+{
+  "artista": "Dire Straits",
+  "cancion": "Sultans of Swing",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "you get a shiver in the dark",
+      "significado": "te da un escalofrío en la oscuridad",
+      "nota": "'get a shiver' = sentir un escalofrío."
+    },
+    {
+      "frase": "they don't give a damn",
+      "significado": "les importa un bledo",
+      "nota": "Expresión coloquial y algo fuerte."
+    },
+    {
+      "frase": "goodnight, now it's time to go home",
+      "significado": "buenas noches, es hora de irse a casa",
+      "nota": "'it's time to' = es hora de."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "shiver",
+      "tipo": "sust.",
+      "es": "escalofrío",
+      "ejemplo": "A shiver ran down my spine."
+    },
+    {
+      "palabra": "band",
+      "tipo": "sust.",
+      "es": "grupo musical",
+      "ejemplo": "The band plays jazz."
+    },
+    {
+      "palabra": "rain",
+      "tipo": "sust.",
+      "es": "lluvia",
+      "ejemplo": "It's raining."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

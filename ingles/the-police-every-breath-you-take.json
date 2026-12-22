@@ -1,0 +1,41 @@
+{
+  "artista": "The Police",
+  "cancion": "Every Breath You Take",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "every breath you take",
+      "significado": "cada vez que respiras"
+    },
+    {
+      "frase": "I'll be watching you",
+      "significado": "te estaré vigilando"
+    },
+    {
+      "frase": "every move you make",
+      "significado": "cada movimiento que hagas",
+      "nota": "'make a move' = moverse."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "breath",
+      "tipo": "sust.",
+      "es": "respiración",
+      "ejemplo": "Take a deep breath."
+    },
+    {
+      "palabra": "bond",
+      "tipo": "sust.",
+      "es": "vínculo",
+      "ejemplo": "a strong bond"
+    },
+    {
+      "palabra": "vow",
+      "tipo": "sust.",
+      "es": "promesa, voto",
+      "ejemplo": "wedding vows"
+    }
+  ],
+  "traducciones": {}
+}

@@ -1,0 +1,40 @@
+{
+  "artista": "Fleetwood Mac",
+  "cancion": "Dreams",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "thunder only happens when it's raining",
+      "significado": "el trueno solo llega cuando llueve"
+    },
+    {
+      "frase": "players only love you when they're playing",
+      "significado": "los mujeriegos solo te quieren mientras juegan"
+    },
+    {
+      "frase": "you'll know",
+      "significado": "lo sabrás"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "thunder",
+      "tipo": "sust.",
+      "es": "trueno",
+      "ejemplo": "thunder and lightning"
+    },
+    {
+      "palabra": "player",
+      "tipo": "sust.",
+      "es": "mujeriego; jugador",
+      "ejemplo": "He's a player."
+    },
+    {
+      "palabra": "loneliness",
+      "tipo": "sust.",
+      "es": "soledad",
+      "ejemplo": "your loneliness"
+    }
+  ],
+  "traducciones": {}
+}

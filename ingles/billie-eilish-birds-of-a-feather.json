@@ -1,0 +1,42 @@
+{
+  "artista": "Billie Eilish",
+  "cancion": "BIRDS OF A FEATHER",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "birds of a feather",
+      "significado": "Dios los cría y ellos se juntan",
+      "nota": "Del refrán 'Birds of a feather flock together'."
+    },
+    {
+      "frase": "till the day that I die",
+      "significado": "hasta el día en que me muera"
+    },
+    {
+      "frase": "I want you to stay",
+      "significado": "quiero que te quedes",
+      "nota": "Estructura: want + persona + to + verbo."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "feather",
+      "tipo": "sust.",
+      "es": "pluma",
+      "ejemplo": "a white feather"
+    },
+    {
+      "palabra": "grave",
+      "tipo": "sust.",
+      "es": "tumba",
+      "ejemplo": "from the cradle to the grave"
+    },
+    {
+      "palabra": "flock",
+      "tipo": "verbo",
+      "es": "agruparse",
+      "ejemplo": "Birds flock together."
+    }
+  ],
+  "traducciones": {}
+}

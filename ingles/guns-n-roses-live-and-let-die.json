@@ -1,0 +1,39 @@
+{
+  "artista": "Guns N' Roses",
+  "cancion": "Live and Let Die",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "live and let live",
+      "significado": "vive y deja vivir",
+      "nota": "Refrán que la canción retuerce."
+    },
+    {
+      "frase": "this ever-changing world",
+      "significado": "este mundo que no para de cambiar",
+      "nota": "'ever-' + gerundio = siempre."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "heart",
+      "tipo": "sust.",
+      "es": "corazón",
+      "ejemplo": "An open heart."
+    },
+    {
+      "palabra": "cry",
+      "tipo": "verbo",
+      "es": "llorar, gritar",
+      "ejemplo": "Make you cry."
+    },
+    {
+      "palabra": "die",
+      "tipo": "verbo",
+      "es": "morir",
+      "ejemplo": "Never die."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

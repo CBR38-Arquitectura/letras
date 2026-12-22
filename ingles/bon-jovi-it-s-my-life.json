@@ -1,0 +1,41 @@
+{
+  "artista": "Bon Jovi",
+  "cancion": "It's My Life",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "it's now or never",
+      "significado": "ahora o nunca"
+    },
+    {
+      "frase": "I ain't gonna live forever",
+      "significado": "no voy a vivir para siempre",
+      "nota": "'ain't' = am not / isn't (coloquial)."
+    },
+    {
+      "frase": "my heart is like an open highway",
+      "significado": "mi corazón es como una autopista abierta"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "forever",
+      "tipo": "adv.",
+      "es": "para siempre",
+      "ejemplo": "Nothing lasts forever."
+    },
+    {
+      "palabra": "crowd",
+      "tipo": "sust.",
+      "es": "multitud",
+      "ejemplo": "Stand out from the crowd."
+    },
+    {
+      "palabra": "back down",
+      "tipo": "phrasal verb",
+      "es": "echarse atrás",
+      "ejemplo": "Don't back down."
+    }
+  ],
+  "traducciones": {}
+}

@@ -1,0 +1,40 @@
+{
+  "artista": "The Cranberries",
+  "cancion": "Zombie",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "in your head",
+      "significado": "en tu cabeza"
+    },
+    {
+      "frase": "what's in your head",
+      "significado": "qué hay en tu cabeza"
+    },
+    {
+      "frase": "another head hangs lowly",
+      "significado": "otra cabeza cuelga, abatida"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "zombie",
+      "tipo": "sust.",
+      "es": "zombi",
+      "ejemplo": "the zombies"
+    },
+    {
+      "palabra": "tank",
+      "tipo": "sust.",
+      "es": "tanque",
+      "ejemplo": "tanks and bombs"
+    },
+    {
+      "palabra": "bomb",
+      "tipo": "sust.",
+      "es": "bomba",
+      "ejemplo": "a bomb"
+    }
+  ],
+  "traducciones": {}
+}

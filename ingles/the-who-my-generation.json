@@ -1,0 +1,44 @@
+{
+  "artista": "The Who",
+  "cancion": "My Generation",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "talkin' 'bout my generation",
+      "significado": "hablando de mi generación",
+      "nota": "'bout' = 'about', forma coloquial."
+    },
+    {
+      "frase": "people try to put us down",
+      "significado": "la gente intenta menospreciarnos",
+      "nota": "'put down' = humillar, menospreciar."
+    },
+    {
+      "frase": "hope I die before I get old",
+      "significado": "espero morir antes de hacerme viejo",
+      "nota": "'get old' = envejecer."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "generation",
+      "tipo": "sust.",
+      "es": "generación",
+      "ejemplo": "My generation loves this song."
+    },
+    {
+      "palabra": "cold",
+      "tipo": "adj.",
+      "es": "frío",
+      "ejemplo": "It's cold outside."
+    },
+    {
+      "palabra": "fade",
+      "tipo": "verbo",
+      "es": "desvanecerse",
+      "ejemplo": "The light began to fade."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

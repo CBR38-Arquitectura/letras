@@ -1,0 +1,41 @@
+{
+  "artista": "Metallica",
+  "cancion": "Nothing Else Matters",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "nothing else matters",
+      "significado": "nada más importa"
+    },
+    {
+      "frase": "so close no matter how far",
+      "significado": "tan cerca, por lejos que estés",
+      "nota": "'no matter how' = por muy…"
+    },
+    {
+      "frase": "forever trusting who we are",
+      "significado": "confiando siempre en lo que somos"
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "trust",
+      "tipo": "verbo",
+      "es": "confiar",
+      "ejemplo": "Trust me."
+    },
+    {
+      "palabra": "open mind",
+      "tipo": "sust.",
+      "es": "mente abierta",
+      "ejemplo": "Keep an open mind."
+    },
+    {
+      "palabra": "matter",
+      "tipo": "verbo",
+      "es": "importar",
+      "ejemplo": "It matters."
+    }
+  ],
+  "traducciones": {}
+}

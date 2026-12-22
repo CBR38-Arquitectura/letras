@@ -1,0 +1,39 @@
+{
+  "artista": "Motörhead",
+  "cancion": "Ace of Spades",
+  "nivel": "B2",
+  "expresiones": [
+    {
+      "frase": "the ace of spades",
+      "significado": "el as de picas",
+      "nota": "Carta de póquer."
+    },
+    {
+      "frase": "born to lose",
+      "significado": "nacido para perder",
+      "nota": "'born to' + verbo."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "spades",
+      "tipo": "sust.",
+      "es": "picas (cartas)",
+      "ejemplo": "Queen of spades."
+    },
+    {
+      "palabra": "gamble",
+      "tipo": "verbo",
+      "es": "apostar",
+      "ejemplo": "Don't gamble."
+    },
+    {
+      "palabra": "dice",
+      "tipo": "sust.",
+      "es": "dados",
+      "ejemplo": "Roll the dice."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}

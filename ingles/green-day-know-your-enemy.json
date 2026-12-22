@@ -1,0 +1,39 @@
+{
+  "artista": "Green Day",
+  "cancion": "Know Your Enemy",
+  "nivel": "B1",
+  "expresiones": [
+    {
+      "frase": "know your enemy",
+      "significado": "conoce a tu enemigo",
+      "nota": "Imperativo."
+    },
+    {
+      "frase": "do you know",
+      "significado": "¿sabes…?",
+      "nota": "Pregunta con 'do'."
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "enemy",
+      "tipo": "sust.",
+      "es": "enemigo",
+      "ejemplo": "An old enemy."
+    },
+    {
+      "palabra": "silence",
+      "tipo": "sust.",
+      "es": "silencio",
+      "ejemplo": "Break the silence."
+    },
+    {
+      "palabra": "riot",
+      "tipo": "sust.",
+      "es": "disturbio",
+      "ejemplo": "A street riot."
+    }
+  ],
+  "traducciones": {},
+  "verificado": false
+}
