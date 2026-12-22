@@ -41,7 +41,8 @@ async function abre(enc,raw){const k=await crypto.subtle.importKey('raw',raw,'AE
 async function deriva(clave,enc){const m=await crypto.subtle.importKey('raw',new TextEncoder().encode(clave),'PBKDF2',false,['deriveBits']);
  return new Uint8Array(await crypto.subtle.deriveBits({name:'PBKDF2',hash:'SHA-256',salt:b64(enc.salt),iterations:enc.iter},m,256))}
 const usa=l=>{base=Array.isArray(l)?l:[];merge()};
-fetch('canciones.enc.json',{cache:'no-cache'}).then(r=>r.json()).then(async enc=>{
+if(!(window.crypto&&crypto.subtle))$('li').innerHTML='<p class="help">Este navegador no permite abrir la lista. Actualice el sistema o use Safari o Chrome.</p>';
+else fetch('canciones.enc.json',{cache:'no-cache'}).then(r=>r.json()).then(async enc=>{
  const g=LS.get('llave',null);if(g&&g.salt===enc.salt){try{return usa(await abre(enc,b64(g.k)))}catch(e){}}
  $('gate').style.display='flex';$('gk').focus();
  $('gf').onsubmit=async ev=>{ev.preventDefault();const c=$('gk').value;if(!c)return;$('gm').textContent='Comprobando…';
@@ -63,7 +64,7 @@ function play(v){
  if(!apiOk){want=v;return}
  pideLrc(find(v));if(find(v))prepara(v);
  if(player&&player.listo){player.loadVideoById(v)}else{if(player){try{player.destroy()}catch(e){}player=null;$('pw').querySelector('#player')||$('pw').insertAdjacentHTML('afterbegin','<div id="player"></div>')}crea(v)}
- clearTimeout(play.k);play.k=setTimeout(()=>{if(player&&player.getPlayerState&&![1,3].includes(player.getPlayerState())&&pend===v){$('tapa').style.display='none';say('Toque el vídeo para empezar')}},1800)}
+ clearTimeout(play.k);play.k=setTimeout(()=>{if(pend===v&&!(player&&player.getPlayerState&&player.getPlayerState()===1)){$('tapa').style.display='none';say('Si no arranca, toque el vídeo')}},1800)}
 function est(e){
  const s=e.data;$('pp').firstChild.textContent=s===1?'⏸':'▶';
  if(s===1||s===3)$('tapa').style.display='none';
